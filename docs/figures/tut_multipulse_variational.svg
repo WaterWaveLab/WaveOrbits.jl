@@ -1,0 +1,592 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 434.439452 226.405484" role="img" aria-label="Open markers compare measured Stuart–Landau adjoints against the two exact component curves. The sensitivity errors by arithmetic type are Float32 8.58e-06, Float64 1.78e-14, Double64 2.99e-24, BigFloat 2.99e-24." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="tut_multipulse_variational-figure_1">
+  <g id="tut_multipulse_variational-patch_1">
+   <path d="M 0 226.405484  L 434.439452 226.405484  L 434.439452 0  L 0 0  L 0 226.405484  z " fill="none" />
+  </g>
+  <g id="tut_multipulse_variational-axes_1">
+   <g id="tut_multipulse_variational-patch_2">
+    <path d="M 32.088281 183.037857  L 207.650245 183.037857  L 207.650245 40.765703  L 32.088281 40.765703  L 32.088281 183.037857  z " fill="none" />
+   </g>
+   <g id="tut_multipulse_variational-matplotlib.axis_1">
+    <g id="tut_multipulse_variational-xtick_1">
+     <g id="tut_multipulse_variational-line2d_1">
+      <defs>
+       <path id="tut_multipulse_variational-m9d2646fa72" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_multipulse_variational-m9d2646fa72" x="40.068371" y="183.037857" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_multipulse_variational-text_1">
+      <g transform="translate(38.188371 195.121607) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_multipulse_variational-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_multipulse_variational-xtick_2">
+     <g id="tut_multipulse_variational-line2d_2">
+      <g>
+       <use xlink:href="#tut_multipulse_variational-m9d2646fa72" x="90.871197" y="183.037857" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_multipulse_variational-text_2">
+      <g transform="translate(88.991197 195.121607) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_multipulse_variational-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_multipulse_variational-xtick_3">
+     <g id="tut_multipulse_variational-line2d_3">
+      <g>
+       <use xlink:href="#tut_multipulse_variational-m9d2646fa72" x="141.674023" y="183.037857" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_multipulse_variational-text_3">
+      <g transform="translate(139.794023 195.121607) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_multipulse_variational-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_multipulse_variational-xtick_4">
+     <g id="tut_multipulse_variational-line2d_4">
+      <g>
+       <use xlink:href="#tut_multipulse_variational-m9d2646fa72" x="192.476849" y="183.037857" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_multipulse_variational-text_4">
+      <g transform="translate(190.596849 195.121607) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_multipulse_variational-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-36" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_multipulse_variational-text_5">
+     <g transform="translate(106.729263 207.275825) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_multipulse_variational-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineOI-74" d="M 1190 2746  L 851 2726  C 730 2720 685 2669 672 2618  C 666 2598 646 2522 646 2509  C 646 2496 666 2496 685 2496  L 1133 2496  L 742 755  C 691 544 653 352 653 230  C 653 0 768 -64 966 -64  C 1248 -64 1670 198 1894 595  C 1875 678 1830 717 1754 717  C 1459 384 1344 320 1242 320  C 1222 320 1158 333 1158 410  C 1158 467 1178 595 1229 813  L 1606 2496  L 2234 2496  C 2310 2528 2368 2694 2298 2746  L 1664 2746  L 1728 3034  C 1754 3149 1811 3341 1811 3418  C 1811 3526 1760 3590 1555 3590  C 1325 3590 1331 3302 1274 3066  L 1190 2746  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-54" transform="translate(0 0.703125)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-69" transform="translate(59.699997 0.703125)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-6d" transform="translate(86.799988 0.703125)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-65" transform="translate(165.799973 0.703125)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-20" transform="translate(210.499969 0.703125)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-20" transform="translate(235.499954 0.703125)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineOI-74" transform="translate(260.499939 0.703125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_multipulse_variational-matplotlib.axis_2">
+    <g id="tut_multipulse_variational-ytick_1">
+     <g id="tut_multipulse_variational-line2d_5">
+      <defs>
+       <path id="tut_multipulse_variational-mb32ab138d6" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_multipulse_variational-mb32ab138d6" x="32.088281" y="176.570941" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_multipulse_variational-text_6">
+      <g transform="translate(17.428281 179.362816) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_multipulse_variational-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-2212" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_multipulse_variational-ytick_2">
+     <g id="tut_multipulse_variational-line2d_6">
+      <g>
+       <use xlink:href="#tut_multipulse_variational-mb32ab138d6" x="32.088281" y="111.90178" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_multipulse_variational-text_7">
+      <g transform="translate(21.828281 114.693655) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_multipulse_variational-ytick_3">
+     <g id="tut_multipulse_variational-line2d_7">
+      <g>
+       <use xlink:href="#tut_multipulse_variational-mb32ab138d6" x="32.088281" y="47.232619" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_multipulse_variational-text_8">
+      <g transform="translate(21.828281 50.024494) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_multipulse_variational-text_9">
+     <g transform="translate(11.321719 139.955764) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_multipulse_variational-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-50" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-68" transform="translate(54.099991 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-61" transform="translate(107.899979 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-73" transform="translate(153.599976 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-65" transform="translate(192.59996 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-20" transform="translate(237.299957 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-72" transform="translate(262.299942 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-65" transform="translate(299.499939 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-73" transform="translate(344.199936 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-70" transform="translate(383.199921 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-6f" transform="translate(435.099915 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-6e" transform="translate(485.499908 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-73" transform="translate(539.699905 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-65" transform="translate(578.69989 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_multipulse_variational-line2d_8">
+    <path d="M 40.068371 111.90178  L 40.84957 113.890314  L 42.445002 117.943595  L 44.341813 122.730238  L 45.937245 126.710699  L 46.718445 128.63939  L 47.499645 130.552252  L 49.095077 134.402128  L 50.991887 138.862569  L 52.587319 142.498949  L 53.368519 144.23636  L 54.149719 145.943191  L 55.745151 149.3273  L 57.641962 153.157567  L 59.237394 156.202053  L 60.018594 157.629782  L 60.799793 159.014264  L 62.395225 161.701984  L 64.292036 164.641052  L 65.887468 166.886166  L 66.668668 167.906916  L 67.449868 168.8747  L 69.0453 170.682867  L 70.942111 172.530442  L 72.537543 173.823184  L 73.318742 174.367392  L 74.099942 174.852525  L 75.695374 175.657916  L 77.592185 176.288089  L 79.187617 176.54036  L 79.968817 176.570941  L 80.750017 176.54036  L 82.345449 176.288089  L 84.242259 175.657916  L 85.837691 174.852525  L 86.618891 174.367392  L 87.400091 173.823184  L 88.995523 172.530442  L 90.892334 170.682867  L 92.487766 168.8747  L 93.268966 167.906916  L 94.050165 166.886166  L 95.645597 164.641052  L 97.542408 161.701984  L 99.13784 159.014264  L 99.91904 157.629782  L 100.70024 156.202053  L 102.295672 153.157567  L 104.192483 149.3273  L 105.787915 145.943191  L 106.569114 144.23636  L 107.350314 142.498949  L 108.945746 138.862569  L 110.842557 134.402128  L 112.437989 130.552252  L 113.219189 128.63939  L 114.000388 126.710699  L 115.59582 122.730238  L 117.492631 117.943595  L 119.088063 113.890314  L 119.869263 111.90178  L 120.650463 109.913246  L 122.245895 105.859965  L 124.142706 101.073322  L 125.738138 97.09286  L 126.519337 95.164169  L 127.300537 93.251308  L 128.895969 89.401432  L 130.79278 84.940991  L 132.388212 81.304611  L 133.169412 79.5672  L 133.950612 77.860369  L 135.546044 74.47626  L 137.442854 70.645992  L 139.038286 67.601507  L 139.819486 66.173778  L 140.600686 64.789296  L 142.196118 62.101576  L 144.092929 59.162508  L 145.688361 56.917394  L 146.469561 55.896644  L 147.25076 54.92886  L 148.846192 53.120693  L 150.743003 51.273118  L 152.338435 49.980376  L 153.119635 49.436167  L 153.900835 48.951035  L 155.496267 48.145644  L 157.393078 47.515471  L 158.98851 47.263199  L 159.769709 47.232619  L 160.550909 47.263199  L 162.146341 47.515471  L 164.043152 48.145644  L 165.638584 48.951035  L 166.419784 49.436167  L 167.200984 49.980376  L 168.796416 51.273118  L 170.693226 53.120693  L 172.288658 54.92886  L 173.069858 55.896644  L 173.851058 56.917394  L 175.44649 59.162508  L 177.343301 62.101576  L 178.938733 64.789296  L 179.719932 66.173778  L 180.501132 67.601507  L 182.096564 70.645992  L 183.993375 74.47626  L 185.588807 77.860369  L 186.370007 79.5672  L 187.151207 81.304611  L 188.746639 84.940991  L 190.643449 89.401432  L 192.238881 93.251308  L 193.020081 95.164169  L 193.801281 97.09286  L 195.396713 101.073322  L 197.293524 105.859965  L 198.888956 109.913246  L 199.670156 111.90178  " clip-path="url(#tut_multipulse_variational-p3bc3fe2831)" fill="none" stroke="#17365d" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="tut_multipulse_variational-line2d_9">
+    <defs>
+     <path id="tut_multipulse_variational-md823e7a8cc" d="M 0 1.625  C 0.430955 1.625 0.844317 1.45378 1.149049 1.149049  C 1.45378 0.844317 1.625 0.430955 1.625 0  C 1.625 -0.430955 1.45378 -0.844317 1.149049 -1.149049  C 0.844317 -1.45378 0.430955 -1.625 0 -1.625  C -0.430955 -1.625 -0.844317 -1.45378 -1.149049 -1.149049  C -1.45378 -0.844317 -1.625 -0.430955 -1.625 0  C -1.625 0.430955 -1.45378 0.844317 -1.149049 1.149049  C -0.844317 1.45378 -0.430955 1.625 0 1.625  z " stroke-width="0.85" />
+    </defs>
+    <g clip-path="url(#tut_multipulse_variational-p3bc3fe2831)">
+     <use xlink:href="#tut_multipulse_variational-md823e7a8cc" x="40.068371" y="111.90178" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#tut_multipulse_variational-md823e7a8cc" x="52.587319" y="142.498949" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#tut_multipulse_variational-md823e7a8cc" x="64.292036" y="164.641052" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#tut_multipulse_variational-md823e7a8cc" x="75.695374" y="175.657916" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#tut_multipulse_variational-md823e7a8cc" x="87.400091" y="173.823184" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#tut_multipulse_variational-md823e7a8cc" x="99.91904" y="157.629782" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#tut_multipulse_variational-md823e7a8cc" x="112.437989" y="130.552252" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#tut_multipulse_variational-md823e7a8cc" x="124.142706" y="101.073322" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#tut_multipulse_variational-md823e7a8cc" x="135.546044" y="74.47626" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#tut_multipulse_variational-md823e7a8cc" x="147.25076" y="54.92886" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#tut_multipulse_variational-md823e7a8cc" x="159.769709" y="47.232619" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#tut_multipulse_variational-md823e7a8cc" x="172.288658" y="54.92886" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#tut_multipulse_variational-md823e7a8cc" x="183.993375" y="74.47626" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#tut_multipulse_variational-md823e7a8cc" x="195.396713" y="101.073322" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+    </g>
+   </g>
+   <g id="tut_multipulse_variational-line2d_10">
+    <path d="M 40.068371 47.232619  L 40.84957 47.263199  L 42.445002 47.515471  L 44.341813 48.145644  L 45.937245 48.951035  L 46.718445 49.436167  L 47.499645 49.980376  L 49.095077 51.273118  L 50.991887 53.120693  L 52.587319 54.92886  L 53.368519 55.896644  L 54.149719 56.917394  L 55.745151 59.162508  L 57.641962 62.101576  L 59.237394 64.789296  L 60.018594 66.173778  L 60.799793 67.601507  L 62.395225 70.645992  L 64.292036 74.47626  L 65.887468 77.860369  L 66.668668 79.5672  L 67.449868 81.304611  L 69.0453 84.940991  L 70.942111 89.401432  L 72.537543 93.251308  L 73.318742 95.164169  L 74.099942 97.09286  L 75.695374 101.073322  L 77.592185 105.859965  L 79.187617 109.913246  L 79.968817 111.90178  L 80.750017 113.890314  L 82.345449 117.943595  L 84.242259 122.730238  L 85.837691 126.710699  L 86.618891 128.63939  L 87.400091 130.552252  L 88.995523 134.402128  L 90.892334 138.862569  L 92.487766 142.498949  L 93.268966 144.23636  L 94.050165 145.943191  L 95.645597 149.3273  L 97.542408 153.157567  L 99.13784 156.202053  L 99.91904 157.629782  L 100.70024 159.014264  L 102.295672 161.701984  L 104.192483 164.641052  L 105.787915 166.886166  L 106.569114 167.906916  L 107.350314 168.8747  L 108.945746 170.682867  L 110.842557 172.530442  L 112.437989 173.823184  L 113.219189 174.367392  L 114.000388 174.852525  L 115.59582 175.657916  L 117.492631 176.288089  L 119.088063 176.54036  L 119.869263 176.570941  L 120.650463 176.54036  L 122.245895 176.288089  L 124.142706 175.657916  L 125.738138 174.852525  L 126.519337 174.367392  L 127.300537 173.823184  L 128.895969 172.530442  L 130.79278 170.682867  L 132.388212 168.8747  L 133.169412 167.906916  L 133.950612 166.886166  L 135.546044 164.641052  L 137.442854 161.701984  L 139.038286 159.014264  L 139.819486 157.629782  L 140.600686 156.202053  L 142.196118 153.157567  L 144.092929 149.3273  L 145.688361 145.943191  L 146.469561 144.23636  L 147.25076 142.498949  L 148.846192 138.862569  L 150.743003 134.402128  L 152.338435 130.552252  L 153.119635 128.63939  L 153.900835 126.710699  L 155.496267 122.730238  L 157.393078 117.943595  L 158.98851 113.890314  L 159.769709 111.90178  L 160.550909 109.913246  L 162.146341 105.859965  L 164.043152 101.073322  L 165.638584 97.09286  L 166.419784 95.164169  L 167.200984 93.251308  L 168.796416 89.401432  L 170.693226 84.940991  L 172.288658 81.304611  L 173.069858 79.5672  L 173.851058 77.860369  L 175.44649 74.47626  L 177.343301 70.645992  L 178.938733 67.601507  L 179.719932 66.173778  L 180.501132 64.789296  L 182.096564 62.101576  L 183.993375 59.162508  L 185.588807 56.917394  L 186.370007 55.896644  L 187.151207 54.92886  L 188.746639 53.120693  L 190.643449 51.273118  L 192.238881 49.980376  L 193.020081 49.436167  L 193.801281 48.951035  L 195.396713 48.145644  L 197.293524 47.515471  L 198.888956 47.263199  L 199.670156 47.232619  " clip-path="url(#tut_multipulse_variational-p3bc3fe2831)" fill="none" stroke-dasharray="6.25,2.5" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.25" />
+   </g>
+   <g id="tut_multipulse_variational-line2d_11">
+    <defs>
+     <path id="tut_multipulse_variational-m78e9109770" d="M -1.625 1.625  L 1.625 1.625  L 1.625 -1.625  L -1.625 -1.625  z " stroke-width="0.85" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#tut_multipulse_variational-p3bc3fe2831)">
+     <use xlink:href="#tut_multipulse_variational-m78e9109770" x="40.84957" y="47.263199" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#tut_multipulse_variational-m78e9109770" x="53.368519" y="55.896644" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#tut_multipulse_variational-m78e9109770" x="65.887468" y="77.860369" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#tut_multipulse_variational-m78e9109770" x="77.592185" y="105.859965" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#tut_multipulse_variational-m78e9109770" x="88.995523" y="134.402128" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#tut_multipulse_variational-m78e9109770" x="100.70024" y="159.014264" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#tut_multipulse_variational-m78e9109770" x="113.219189" y="174.367392" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#tut_multipulse_variational-m78e9109770" x="125.738138" y="174.852525" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#tut_multipulse_variational-m78e9109770" x="137.442854" y="161.701984" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#tut_multipulse_variational-m78e9109770" x="148.846192" y="138.862569" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#tut_multipulse_variational-m78e9109770" x="160.550909" y="109.913246" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#tut_multipulse_variational-m78e9109770" x="173.069858" y="79.5672" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#tut_multipulse_variational-m78e9109770" x="185.588807" y="56.917394" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#tut_multipulse_variational-m78e9109770" x="197.293524" y="47.515471" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="tut_multipulse_variational-patch_3">
+    <path d="M 32.088281 183.037857  L 32.088281 40.765703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_multipulse_variational-patch_4">
+    <path d="M 32.088281 183.037857  L 207.650245 183.037857  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_multipulse_variational-text_10">
+    <g transform="translate(32.088281 11.765703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_multipulse_variational-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+      <path id="tut_multipulse_variational-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      <path id="tut_multipulse_variational-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+      <path id="tut_multipulse_variational-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+      <path id="tut_multipulse_variational-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+      <path id="tut_multipulse_variational-LinLibertineO-2013" d="M 422 1523  L 3008 1523  C 3091 1523 3174 1651 3174 1728  C 3174 1786 3155 1837 3085 1837  L 499 1837  C 422 1837 333 1709 333 1632  C 333 1581 352 1523 422 1523  z " transform="scale(0.015625)" />
+      <path id="tut_multipulse_variational-LinLibertineO-4c" d="M 954 0  L 2310 0  C 2490 0 3078 -13 3078 -13  C 3142 307 3206 723 3245 1056  C 3181 1082 3110 1094 3034 1088  C 2906 627 2669 250 1990 250  L 1587 250  C 1338 250 1222 371 1222 698  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1491 4134 1190 4128 947 4128  C 710 4128 416 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 736 0 954 0  z " transform="scale(0.015625)" />
+      <path id="tut_multipulse_variational-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-28" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-61" transform="translate(29.799988 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-29" transform="translate(75.499985 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-20" transform="translate(105.299973 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-20" transform="translate(130.299957 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-53" transform="translate(155.299942 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-74" transform="translate(203.799927 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-75" transform="translate(235.399918 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-61" transform="translate(288.499908 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-72" transform="translate(334.199905 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-74" transform="translate(371.399902 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-2013" transform="translate(402.999893 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-4c" transform="translate(457.799881 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-61" transform="translate(510.599869 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-6e" transform="translate(556.299866 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-64" transform="translate(610.499863 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-61" transform="translate(661.099854 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-75" transform="translate(706.79985 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-20" transform="translate(759.899841 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-70" transform="translate(784.899826 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-68" transform="translate(836.79982 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-61" transform="translate(890.599808 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-73" transform="translate(936.299805 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-65" transform="translate(975.299789 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-20" transform="translate(1019.999786 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-72" transform="translate(1044.999771 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-65" transform="translate(1082.199768 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-73" transform="translate(1126.899765 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-70" transform="translate(1165.89975 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-6f" transform="translate(1217.799744 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-6e" transform="translate(1268.199738 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-73" transform="translate(1322.399734 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-65" transform="translate(1361.399719 0)" />
+    </g>
+   </g>
+   <g id="tut_multipulse_variational-legend_1">
+    <g id="tut_multipulse_variational-line2d_12">
+     <path d="M 91.749263 28.222982  L 98.149263 28.222982  L 104.549263 28.222982  " fill="none" stroke="#17365d" stroke-width="1.25" stroke-linecap="square" />
+    </g>
+    <g id="tut_multipulse_variational-text_11">
+     <g transform="translate(108.149263 31.022982) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_multipulse_variational-LinLibertineOI-3c8" d="M 1920 109  C 1530 154 1395 480 1395 954  C 1395 1184 1427 1446 1472 1734  L 1658 2746  C 1664 2803 1626 2829 1562 2829  C 1370 2829 1235 2688 762 2592  L 749 2400  C 851 2426 909 2432 973 2432  C 1062 2432 1210 2419 1210 2259  C 1210 2240 1210 2221 1203 2202  L 1114 1683  C 1062 1395 1024 1120 1024 883  C 1024 333 1222 -51 1869 -64  C 1683 -742 1478 -1171 1350 -1389  L 1395 -1504  L 1830 -1306  C 2029 -826 2144 -109 2150 -64  C 2765 58 3238 595 3443 1094  L 3859 2125  C 3987 2432 4173 2573 4390 2790  L 4358 2803  C 4211 2758 4134 2746 4045 2746  C 4000 2746 3827 2765 3770 2790  C 3712 2618 3546 2170 3456 1946  L 3232 1402  C 2944 691 2630 250 2189 109  C 2381 1402 2886 3142 2995 3469  L 3334 4467  L 3040 4403  L 2854 4416  C 2438 2253 2150 960 1920 109  z " transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_multipulse_variational-LinLibertineOI-3c8" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-31" transform="translate(58.399994 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+    <g id="tut_multipulse_variational-line2d_13">
+     <path d="M 124.069263 28.222982  L 130.469263 28.222982  L 136.869263 28.222982  " fill="none" stroke-dasharray="6.25,2.5" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.25" />
+    </g>
+    <g id="tut_multipulse_variational-text_12">
+     <g transform="translate(140.469263 31.022982) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_multipulse_variational-LinLibertineOI-3c8" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-32" transform="translate(58.399994 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="tut_multipulse_variational-axes_2">
+   <g id="tut_multipulse_variational-patch_5">
+    <path d="M 253.837488 183.037857  L 429.399452 183.037857  L 429.399452 40.765703  L 253.837488 40.765703  L 253.837488 183.037857  z " fill="none" />
+   </g>
+   <g id="tut_multipulse_variational-matplotlib.axis_3">
+    <g id="tut_multipulse_variational-xtick_5">
+     <g id="tut_multipulse_variational-line2d_14">
+      <g>
+       <use xlink:href="#tut_multipulse_variational-m9d2646fa72" x="275.782734" y="183.037857" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_multipulse_variational-text_13">
+      <g transform="translate(253.416911 204.257679) rotate(-24) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_multipulse_variational-LinLibertineO-46" d="M 1811 2067  C 2355 2067 2374 1920 2394 1632  C 2432 1594 2566 1594 2605 1632  C 2598 1792 2592 1971 2592 2195  C 2592 2406 2598 2579 2605 2746  C 2566 2784 2432 2784 2394 2746  C 2374 2394 2355 2310 1811 2310  L 1216 2310  L 1216 3462  C 1216 3808 1293 3872 1574 3872  L 1862 3872  C 2541 3872 2701 3616 2842 3174  C 2918 3174 2989 3187 3040 3206  C 3002 3469 2906 4083 2899 4134  C 2893 4147 2886 4154 2874 4154  C 2758 4128 2733 4128 2573 4128  L 941 4128  C 736 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 339 -6 659 0 947 0  C 1235 0 1549 -6 1773 -13  C 1811 26 1811 160 1773 198  C 1325 218 1216 250 1216 781  L 1216 2067  L 1811 2067  z " transform="scale(0.015625)" />
+        <path id="tut_multipulse_variational-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+        <path id="tut_multipulse_variational-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-46" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-6c" transform="translate(48.499985 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-6f" transform="translate(74.899979 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-61" transform="translate(125.299973 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-74" transform="translate(170.999969 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-33" transform="translate(202.59996 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-32" transform="translate(249.099945 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_multipulse_variational-xtick_6">
+     <g id="tut_multipulse_variational-line2d_15">
+      <g>
+       <use xlink:href="#tut_multipulse_variational-m9d2646fa72" x="319.673225" y="183.037857" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_multipulse_variational-text_14">
+      <g transform="translate(297.307402 204.257679) rotate(-24) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-46" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-6c" transform="translate(48.499985 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-6f" transform="translate(74.899979 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-61" transform="translate(125.299973 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-74" transform="translate(170.999969 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-36" transform="translate(202.59996 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-34" transform="translate(249.099945 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_multipulse_variational-xtick_7">
+     <g id="tut_multipulse_variational-line2d_16">
+      <g>
+       <use xlink:href="#tut_multipulse_variational-m9d2646fa72" x="363.563716" y="183.037857" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_multipulse_variational-text_15">
+      <g transform="translate(334.518734 207.231433) rotate(-24) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_multipulse_variational-LinLibertineO-44" d="M 1222 538  L 1222 3610  C 1222 3834 1446 3923 1760 3923  C 3142 3923 3597 2803 3597 1818  C 3597 525 2822 205 1920 205  C 1293 205 1222 333 1222 538  z M 947 4128  C 717 4128 378 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1190 0 1459 -13 2118 -13  C 3021 -13 4211 397 4211 1971  C 4211 3162 3232 4141 2003 4141  C 1549 4141 1197 4128 947 4128  z " transform="scale(0.015625)" />
+        <path id="tut_multipulse_variational-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-44" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-6f" transform="translate(70.099991 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-75" transform="translate(120.499985 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-62" transform="translate(173.599976 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-6c" transform="translate(222.899963 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-65" transform="translate(249.299957 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-36" transform="translate(293.999954 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-34" transform="translate(340.499939 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_multipulse_variational-xtick_8">
+     <g id="tut_multipulse_variational-line2d_17">
+      <g>
+       <use xlink:href="#tut_multipulse_variational-m9d2646fa72" x="407.454206" y="183.037857" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_multipulse_variational-text_16">
+      <g transform="translate(381.941071 205.653294) rotate(-24) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_multipulse_variational-LinLibertineO-42" d="M 1222 3520  C 1222 3859 1222 3923 1779 3923  C 2138 3923 2605 3731 2605 3078  C 2605 2534 2227 2342 1696 2342  L 1222 2342  L 1222 3520  z M 1222 2125  L 1664 2125  C 2541 2125 2906 1632 2906 1056  C 2906 589 2726 198 1754 198  C 1306 198 1222 365 1222 755  L 1222 2125  z M 947 4128  C 717 4128 371 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1178 0 1350 -13 1888 -13  C 3162 -13 3501 627 3501 1178  C 3501 1792 3072 2144 2515 2304  L 2515 2317  C 2835 2477 3123 2803 3123 3155  C 3123 3584 2938 4141 1747 4141  C 1523 4141 1178 4128 947 4128  z " transform="scale(0.015625)" />
+        <path id="tut_multipulse_variational-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-42" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-69" transform="translate(58.799988 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-67" transform="translate(85.899979 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-46" transform="translate(135.899963 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-6c" transform="translate(184.399948 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-6f" transform="translate(210.799942 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-61" transform="translate(261.199936 0)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-74" transform="translate(306.899933 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_multipulse_variational-text_17">
+     <g transform="translate(307.211048 219.223765) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_multipulse_variational-LinLibertineO-57" d="M 5184 3616  L 4179 832  L 4160 845  L 3283 3546  C 3168 3885 3398 3910 3616 3930  C 3654 3968 3654 4102 3616 4141  C 3354 4134 3072 4128 2816 4128  C 2605 4128 2381 4134 2176 4141  C 2138 4102 2138 3968 2176 3930  C 2515 3910 2656 3706 2714 3546  L 2861 3123  C 2880 3046 2906 2982 2906 2925  C 2906 2854 2893 2803 2848 2701  L 2016 819  L 1990 826  L 1056 3661  C 979 3885 1152 3917 1376 3930  C 1414 3968 1414 4102 1376 4141  C 1165 4134 883 4128 634 4128  C 410 4128 224 4134 38 4141  C 0 4102 0 3968 38 3930  C 326 3910 371 3898 493 3558  L 1696 96  C 1728 -6 1760 -77 1837 -77  C 1920 -77 1952 -13 2003 96  L 2957 2240  C 3008 2368 3034 2400 3066 2400  C 3091 2400 3117 2330 3155 2221  L 3891 96  C 3923 -13 3962 -77 4038 -77  C 4109 -77 4154 -6 4186 90  L 5472 3539  C 5549 3757 5670 3910 6022 3930  C 6061 3968 6061 4102 6022 4141  C 5837 4134 5632 4128 5466 4128  C 5299 4128 5018 4134 4762 4141  C 4723 4102 4723 3968 4762 3930  C 5024 3910 5280 3885 5184 3616  z " transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineO-6b" d="M 550 781  C 550 250 480 224 122 198  C 83 160 83 26 122 -13  C 333 -6 550 0 806 0  C 1030 0 1242 -6 1389 -13  C 1427 26 1427 160 1389 198  C 1126 224 1056 250 1056 781  L 1056 1331  C 1178 1331 1267 1318 1331 1299  C 1402 1254 1459 1197 1536 1094  L 2003 467  C 2189 211 2259 90 2272 19  C 2272 0 2278 -13 2298 -13  C 2426 -6 2566 0 2694 0  C 2893 0 3091 -6 3219 -13  C 3258 26 3258 160 3219 198  C 3002 224 2835 250 2669 467  L 1824 1530  C 1798 1555 1779 1587 1779 1619  C 1779 1645 1779 1658 1805 1683  L 2368 2266  C 2560 2470 2784 2522 3040 2547  C 3078 2586 3078 2720 3040 2758  C 2893 2752 2714 2746 2483 2746  C 2240 2746 2003 2752 1856 2758  C 1818 2720 1818 2586 1856 2547  C 2214 2522 2061 2291 2003 2221  C 1856 2035 1651 1818 1491 1696  C 1344 1587 1171 1510 1056 1498  L 1056 3731  C 1056 4147 1082 4403 1082 4403  C 1082 4448 1056 4467 998 4467  C 838 4403 358 4314 102 4294  C 90 4243 102 4141 141 4102  C 474 4083 550 4115 550 3578  L 550 781  z " transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-57" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-6f" transform="translate(95.099991 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-72" transform="translate(145.499985 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-6b" transform="translate(182.699982 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-69" transform="translate(233.899979 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-6e" transform="translate(260.999969 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-67" transform="translate(315.199966 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-20" transform="translate(365.199951 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-70" transform="translate(390.199936 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-72" transform="translate(442.09993 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-65" transform="translate(479.299927 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-63" transform="translate(523.999924 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-69" transform="translate(566.799911 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-73" transform="translate(593.899902 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-69" transform="translate(632.899887 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-6f" transform="translate(659.999878 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-6e" transform="translate(710.399872 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_multipulse_variational-matplotlib.axis_4">
+    <g id="tut_multipulse_variational-ytick_4">
+     <g id="tut_multipulse_variational-line2d_18">
+      <path d="M 253.837488 150.816159  L 429.399452 150.816159  " clip-path="url(#tut_multipulse_variational-pb1d0adf9a5)" fill="none" stroke="#c7cdd4" stroke-width="0.5" stroke-linecap="square" />
+     </g>
+     <g id="tut_multipulse_variational-line2d_19">
+      <g>
+       <use xlink:href="#tut_multipulse_variational-mb32ab138d6" x="253.837488" y="150.816159" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_multipulse_variational-text_18">
+      <g transform="translate(231.337488 153.608034) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-31" transform="translate(0 0.565625)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-30" transform="translate(46.499985 0.565625)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-2212" transform="translate(93.768329 31.3) scale(0.7)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-32" transform="translate(132.268318 31.3) scale(0.7)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-30" transform="translate(164.818307 31.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_multipulse_variational-ytick_5">
+     <g id="tut_multipulse_variational-line2d_20">
+      <path d="M 253.837488 116.709725  L 429.399452 116.709725  " clip-path="url(#tut_multipulse_variational-pb1d0adf9a5)" fill="none" stroke="#c7cdd4" stroke-width="0.5" stroke-linecap="square" />
+     </g>
+     <g id="tut_multipulse_variational-line2d_21">
+      <g>
+       <use xlink:href="#tut_multipulse_variational-mb32ab138d6" x="253.837488" y="116.709725" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_multipulse_variational-text_19">
+      <g transform="translate(231.337488 119.5016) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_multipulse_variational-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-31" transform="translate(0 0.5)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-30" transform="translate(46.499985 0.5)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-2212" transform="translate(93.768329 31.234375) scale(0.7)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-31" transform="translate(132.268318 31.234375) scale(0.7)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-35" transform="translate(164.818307 31.234375) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_multipulse_variational-ytick_6">
+     <g id="tut_multipulse_variational-line2d_22">
+      <path d="M 253.837488 82.603291  L 429.399452 82.603291  " clip-path="url(#tut_multipulse_variational-pb1d0adf9a5)" fill="none" stroke="#c7cdd4" stroke-width="0.5" stroke-linecap="square" />
+     </g>
+     <g id="tut_multipulse_variational-line2d_23">
+      <g>
+       <use xlink:href="#tut_multipulse_variational-mb32ab138d6" x="253.837488" y="82.603291" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_multipulse_variational-text_20">
+      <g transform="translate(231.337488 85.395166) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-31" transform="translate(0 0.565625)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-30" transform="translate(46.499985 0.565625)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-2212" transform="translate(93.768329 31.3) scale(0.7)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-31" transform="translate(132.268318 31.3) scale(0.7)" />
+       <use xlink:href="#tut_multipulse_variational-LinLibertineO-30" transform="translate(164.818307 31.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_multipulse_variational-text_21">
+     <g transform="translate(225.230926 141.772639) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_multipulse_variational-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+       <path id="tut_multipulse_variational-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-53" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-65" transform="translate(48.499985 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-6e" transform="translate(93.199982 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-73" transform="translate(147.399979 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-69" transform="translate(186.399963 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-74" transform="translate(213.499954 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-69" transform="translate(245.099945 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-76" transform="translate(272.199936 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-69" transform="translate(321.899933 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-74" transform="translate(348.999924 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-79" transform="translate(380.599915 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-20" transform="translate(432.099899 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-65" transform="translate(457.099884 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-72" transform="translate(501.799881 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-72" transform="translate(538.999878 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-6f" transform="translate(576.199875 0)" />
+      <use xlink:href="#tut_multipulse_variational-LinLibertineO-72" transform="translate(626.599869 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_multipulse_variational-LineCollection_1">
+    <path d="M 275.782734 183.037857  L 275.782734 48.9495  " clip-path="url(#tut_multipulse_variational-pb1d0adf9a5)" fill="none" stroke="#8e2a3f" stroke-width="1.5" />
+   </g>
+   <g id="tut_multipulse_variational-line2d_24">
+    <defs>
+     <path id="tut_multipulse_variational-mcb8cc111d1" d="M 0 2.6  C 0.689528 2.6 1.350908 2.326048 1.838478 1.838478  C 2.326048 1.350908 2.6 0.689528 2.6 0  C 2.6 -0.689528 2.326048 -1.350908 1.838478 -1.838478  C 1.350908 -2.326048 0.689528 -2.6 0 -2.6  C -0.689528 -2.6 -1.350908 -2.326048 -1.838478 -1.838478  C -2.326048 -1.350908 -2.6 -0.689528 -2.6 0  C -2.6 0.689528 -2.326048 1.350908 -1.838478 1.838478  C -1.350908 2.326048 -0.689528 2.6 0 2.6  z " stroke-width="1.3" />
+    </defs>
+    <g clip-path="url(#tut_multipulse_variational-pb1d0adf9a5)">
+     <use xlink:href="#tut_multipulse_variational-mcb8cc111d1" x="275.782734" y="48.9495" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.3" />
+    </g>
+   </g>
+   <g id="tut_multipulse_variational-LineCollection_2">
+    <path d="M 319.673225 183.037857  L 319.673225 108.186321  " clip-path="url(#tut_multipulse_variational-pb1d0adf9a5)" fill="none" stroke="#b66a19" stroke-width="1.5" />
+   </g>
+   <g id="tut_multipulse_variational-line2d_25">
+    <defs>
+     <path id="tut_multipulse_variational-m1794a8e2e0" d="M -2.6 2.6  L 2.6 2.6  L 2.6 -2.6  L -2.6 -2.6  z " stroke-width="1.3" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#tut_multipulse_variational-pb1d0adf9a5)">
+     <use xlink:href="#tut_multipulse_variational-m1794a8e2e0" x="319.673225" y="108.186321" fill="#ffffff" stroke="#b66a19" stroke-width="1.3" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="tut_multipulse_variational-LineCollection_3">
+    <path d="M 363.563716 183.037857  L 363.563716 174.85406  " clip-path="url(#tut_multipulse_variational-pb1d0adf9a5)" fill="none" stroke="#007f86" stroke-width="1.5" />
+   </g>
+   <g id="tut_multipulse_variational-line2d_26">
+    <defs>
+     <path id="tut_multipulse_variational-m55923024a6" d="M -0 3.676955  L 3.676955 0  L 0 -3.676955  L -3.676955 -0  z " stroke-width="1.3" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#tut_multipulse_variational-pb1d0adf9a5)">
+     <use xlink:href="#tut_multipulse_variational-m55923024a6" x="363.563716" y="174.85406" fill="#ffffff" stroke="#007f86" stroke-width="1.3" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="tut_multipulse_variational-LineCollection_4">
+    <path d="M 407.454206 183.037857  L 407.454206 174.854058  " clip-path="url(#tut_multipulse_variational-pb1d0adf9a5)" fill="none" stroke="#17365d" stroke-width="1.5" />
+   </g>
+   <g id="tut_multipulse_variational-line2d_27">
+    <defs>
+     <path id="tut_multipulse_variational-m3c450de3b1" d="M 0 -2.6  L -2.6 2.6  L 2.6 2.6  z " stroke-width="1.3" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#tut_multipulse_variational-pb1d0adf9a5)">
+     <use xlink:href="#tut_multipulse_variational-m3c450de3b1" x="407.454206" y="174.854058" fill="#ffffff" stroke="#17365d" stroke-width="1.3" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="tut_multipulse_variational-patch_6">
+    <path d="M 253.837488 183.037857  L 253.837488 40.765703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_multipulse_variational-patch_7">
+    <path d="M 253.837488 183.037857  L 429.399452 183.037857  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_multipulse_variational-text_22">
+    <g transform="translate(253.837488 11.765703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-28" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-62" transform="translate(29.799988 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-29" transform="translate(79.099976 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-20" transform="translate(108.899963 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-20" transform="translate(133.899948 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-50" transform="translate(158.899933 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-61" transform="translate(212.999924 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-72" transform="translate(258.699921 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-61" transform="translate(295.899918 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-6d" transform="translate(341.599915 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-65" transform="translate(420.599899 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-74" transform="translate(465.299896 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-65" transform="translate(496.899887 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-72" transform="translate(541.599884 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-20" transform="translate(578.799881 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-73" transform="translate(603.799866 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-65" transform="translate(642.79985 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-6e" transform="translate(687.499847 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-73" transform="translate(741.699844 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-69" transform="translate(780.699829 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-74" transform="translate(807.79982 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-69" transform="translate(839.399811 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-76" transform="translate(866.499802 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-69" transform="translate(916.199799 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-74" transform="translate(943.299789 0)" />
+     <use xlink:href="#tut_multipulse_variational-LinLibertineO-79" transform="translate(974.89978 0)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="tut_multipulse_variational-p3bc3fe2831">
+   <rect x="32.088281" y="40.765703" width="175.561964" height="142.272154" />
+  </clipPath>
+  <clipPath id="tut_multipulse_variational-pb1d0adf9a5">
+   <rect x="253.837488" y="40.765703" width="175.561964" height="142.272154" />
+  </clipPath>
+ </defs>
+</svg>

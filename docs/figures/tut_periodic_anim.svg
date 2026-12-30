@@ -1,0 +1,1524 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 420.55785 355.320081" role="img" aria-label="Four measured Van der Pol cycles on fixed phase axes. The open circles mark mesh boundaries. The lower dot follows the period as the parameter increases." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="tut_periodic_anim-figure_1">
+  <g id="tut_periodic_anim-patch_1">
+   <path d="M 0 355.320081  L 420.55785 355.320081  L 420.55785 0  L 0 0  L 0 355.320081  z " fill="none" />
+  </g>
+  <g id="tut_periodic_anim-axes_1">
+   <g id="tut_periodic_anim-patch_2">
+    <path d="M 30.66525 86.199078  L 197.71785 86.199078  L 197.71785 25.960998  L 30.66525 25.960998  L 30.66525 86.199078  z " fill="none" />
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_1">
+    <g id="tut_periodic_anim-xtick_1">
+     <g id="tut_periodic_anim-line2d_1">
+      <defs>
+       <path id="tut_periodic_anim-m74918efaec" d="M 0 0  L 0 2.4  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="41.770587" y="86.199078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_1">
+      <g transform="translate(37.971087 95.498946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_periodic_anim-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="tut_periodic_anim-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-xtick_2">
+     <g id="tut_periodic_anim-line2d_2">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="114.191601" y="86.199078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_2">
+      <g transform="translate(112.440851 95.498946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_periodic_anim-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-xtick_3">
+     <g id="tut_periodic_anim-line2d_3">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="186.612615" y="86.199078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_3">
+      <g transform="translate(184.861865 95.498946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_4">
+     <g transform="translate(86.39155 103.842711) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_periodic_anim-LinLibertineO-44" d="M 1222 538  L 1222 3610  C 1222 3834 1446 3923 1760 3923  C 3142 3923 3597 2803 3597 1818  C 3597 525 2822 205 1920 205  C 1293 205 1222 333 1222 538  z M 947 4128  C 717 4128 378 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1190 0 1459 -13 2118 -13  C 3021 -13 4211 397 4211 1971  C 4211 3162 3232 4141 2003 4141  C 1549 4141 1197 4128 947 4128  z " transform="scale(0.015625)" />
+       <path id="tut_periodic_anim-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="tut_periodic_anim-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="tut_periodic_anim-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="tut_periodic_anim-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="tut_periodic_anim-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="tut_periodic_anim-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+       <path id="tut_periodic_anim-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="tut_periodic_anim-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="tut_periodic_anim-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="tut_periodic_anim-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="tut_periodic_anim-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="tut_periodic_anim-LinLibertineOI-75" d="M 3238 2253  C 3258 2362 3322 2560 3322 2637  C 3322 2746 3258 2810 3053 2810  C 2810 2810 2822 2528 2758 2285  L 2573 1581  C 2099 774 1786 320 1466 320  C 1350 320 1274 384 1274 557  C 1274 659 1286 794 1331 966  L 1606 2010  C 1658 2214 1741 2477 1741 2598  C 1741 2720 1702 2810 1510 2810  C 1203 2810 838 2592 544 2214  C 563 2157 602 2106 691 2106  C 858 2298 1069 2426 1133 2426  C 1178 2426 1197 2394 1197 2317  C 1197 2259 1158 2118 1114 1952  L 832 877  C 787 710 768 570 768 448  C 768 83 973 -64 1197 -64  C 1696 -64 2016 333 2470 998  L 2490 986  L 2419 736  C 2362 531 2310 269 2310 147  C 2310 26 2355 -64 2547 -64  C 2854 -64 3142 154 3437 531  C 3418 589 3379 640 3290 640  C 3123 448 2938 320 2874 320  C 2829 320 2810 352 2810 429  C 2810 486 2842 627 2880 794  L 3238 2253  z " transform="scale(0.015625)" />
+       <path id="tut_periodic_anim-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-44" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-69" transform="translate(70.099991 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-73" transform="translate(97.199982 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-70" transform="translate(136.199966 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(188.09996 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(214.499954 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(260.199951 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(302.999939 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6d" transform="translate(347.699936 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(426.699921 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6e" transform="translate(471.399918 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-74" transform="translate(525.599915 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(557.199905 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(582.19989 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-75" transform="translate(607.199875 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-31" transform="translate(659.299866 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_2">
+    <g id="tut_periodic_anim-ytick_1">
+     <g id="tut_periodic_anim-line2d_4">
+      <defs>
+       <path id="tut_periodic_anim-md7f4e9370e" d="M 0 0  L -2.4 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="30.66525" y="73.377171" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_5">
+      <g transform="translate(18.96625 75.977105) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_periodic_anim-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-35" transform="translate(54.999985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-ytick_2">
+     <g id="tut_periodic_anim-line2d_5">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="30.66525" y="56.079858" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_6">
+      <g transform="translate(23.06375 58.679792) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-ytick_3">
+     <g id="tut_periodic_anim-line2d_6">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="30.66525" y="38.782545" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_7">
+      <g transform="translate(23.06375 41.382479) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-35" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_8">
+     <g transform="translate(15.04625 75.160038) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_periodic_anim-LinLibertineO-56" d="M 2867 3930  C 3341 3898 3341 3725 3206 3379  L 2195 813  L 2163 813  L 1146 3418  C 998 3795 1037 3885 1472 3930  C 1510 3968 1510 4102 1472 4141  C 1216 4134 928 4128 698 4128  C 461 4128 243 4134 32 4141  C -6 4102 0 3968 38 3930  C 390 3898 435 3789 608 3347  L 1875 70  C 1914 -32 1958 -77 2022 -77  C 2093 -77 2138 -26 2176 70  L 3494 3334  C 3616 3635 3725 3885 4128 3930  C 4166 3968 4166 4102 4128 4141  C 3936 4134 3712 4128 3565 4128  C 3418 4128 3130 4134 2867 4141  C 2829 4102 2829 3968 2867 3930  z " transform="scale(0.015625)" />
+       <path id="tut_periodic_anim-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="tut_periodic_anim-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-56" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(65.199997 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(109.899994 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6f" transform="translate(136.299988 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(186.699982 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-69" transform="translate(229.499969 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-74" transform="translate(256.59996 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-79" transform="translate(288.199951 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(339.699936 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(364.699921 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-75" transform="translate(389.699905 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-32" transform="translate(441.799896 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-line2d_7">
+    <path d="M 186.426319 56.587759  L 185.991712 56.970978  L 185.005162 57.477006  L 183.482071 57.986146  L 180.88129 58.590693  L 177.023086 59.233351  L 170.945127 59.973929  L 163.28816 60.678832  L 152.674305 61.437273  L 139.364936 62.169689  L 124.518416 62.759494  L 111.056889 63.076594  L 98.89217 63.146804  L 87.952296 62.989234  L 78.549397 62.642978  L 70.328937 62.137851  L 63.055181 61.487504  L 56.358745 60.658745  L 51.289982 59.814298  L 47.369286 58.944901  L 44.725757 58.149357  L 43.131577 57.473916  L 42.147213 56.813413  L 41.791515 56.299105  L 41.776232 55.915517  L 42.007561 55.512704  L 42.585281 55.066387  L 43.659463 54.572808  L 45.491972 54.015851  L 48.32344 53.413918  L 52.7549 52.73475  L 59.316849 51.995258  L 67.626675 51.281681  L 79.606853 50.486404  L 94.166625 49.758925  L 109.041096 49.251819  L 121.861218 49.030324  L 133.159301 49.039886  L 143.894302 49.272749  L 153.276829 49.702491  L 161.258025 50.281425  L 168.127219 50.986974  L 174.087156 51.816387  L 178.630603 52.656526  L 182.077635 53.505279  L 184.259035 54.237417  L 185.678057 54.927131  L 186.342461 55.455547  L 186.587499 55.8481  L 186.610253 56.230612  L 186.426319 56.587759  L 186.426319 56.587759  " clip-path="url(#tut_periodic_anim-p18b8e75832)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-line2d_8">
+    <defs>
+     <path id="tut_periodic_anim-m78ba1df9f7" d="M 0 1.325  C 0.351394 1.325 0.688443 1.18539 0.936916 0.936916  C 1.18539 0.688443 1.325 0.351394 1.325 0  C 1.325 -0.351394 1.18539 -0.688443 0.936916 -0.936916  C 0.688443 -1.18539 0.351394 -1.325 0 -1.325  C -0.351394 -1.325 -0.688443 -1.18539 -0.936916 -0.936916  C -1.18539 -0.688443 -1.325 -0.351394 -1.325 0  C -1.325 0.351394 -1.18539 0.688443 -0.936916 0.936916  C -0.688443 1.18539 -0.351394 1.325 0 1.325  z " stroke-width="0.7" />
+    </defs>
+    <g clip-path="url(#tut_periodic_anim-p18b8e75832)">
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="186.426319" y="56.587759" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="185.776725" y="57.105734" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="184.668737" y="57.607303" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="182.989439" y="58.118713" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="180.663865" y="58.632987" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="177.837844" y="59.113241" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="174.608119" y="59.555622" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="170.945127" y="59.973929" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="166.784263" y="60.37905" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="161.966574" y="60.784502" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="156.599644" y="61.178676" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="151.207586" y="61.528375" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="145.963596" y="61.832081" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="140.744846" y="62.10299" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="135.471541" y="62.347028" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="130.081159" y="62.566171" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="124.518416" y="62.759494" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="118.659861" y="62.925084" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="112.591387" y="63.052149" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="106.789458" y="63.127113" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="101.42763" y="63.151581" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="96.360417" y="63.130812" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="91.46912" y="63.065889" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="86.691041" y="62.955182" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="81.995512" y="62.795623" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="77.32378" y="62.580829" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="72.625369" y="62.300863" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="68.096045" y="61.961122" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="64.037023" y="61.588597" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="60.437342" y="61.194403" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="57.175738" y="60.774744" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="54.207581" y="60.329016" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="51.511602" y="59.856616" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="49.060864" y="59.351912" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="46.812964" y="58.79695" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="44.865838" y="58.198878" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="43.425077" y="57.619343" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="42.470381" y="57.076758" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="41.921634" y="56.554486" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="41.756336" y="56.04886" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="41.970625" y="55.555191" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="42.585281" y="55.066387" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="43.659463" y="54.572808" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="45.316546" y="54.06106" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="47.624369" y="53.545086" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="50.436745" y="53.063003" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="53.651292" y="52.619565" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="57.297743" y="52.200592" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="61.43871" y="51.795198" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="66.242003" y="51.38896" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="71.616454" y="50.992561" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="77.019399" y="50.64091" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="82.265806" y="50.336078" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="87.483928" y="50.064317" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="92.754505" y="49.819537" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="98.14054" y="49.599662" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="103.697268" y="49.405543" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="109.542729" y="49.239127" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="115.59868" y="49.11087" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="121.405989" y="49.034267" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="126.779959" y="49.008207" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="131.855001" y="49.027485" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="136.750916" y="49.0909" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="141.531913" y="49.200009" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="146.229459" y="49.357834" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="150.900254" y="49.570573" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="155.602159" y="49.848455" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="160.149411" y="50.187144" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="164.227163" y="50.559173" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="167.838821" y="50.952615" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="171.110056" y="51.371454" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="174.087156" y="51.816387" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="176.791338" y="52.287918" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="179.249193" y="52.791436" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="181.508358" y="53.345902" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="183.473959" y="53.945718" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="184.929352" y="54.526807" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="185.894523" y="55.07" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="186.452723" y="55.592596" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="186.627331" y="56.098486" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="186.426319" y="56.587759" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+    </g>
+   </g>
+   <g id="tut_periodic_anim-patch_3">
+    <path d="M 30.66525 86.199078  L 30.66525 25.960998  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-patch_4">
+    <path d="M 30.66525 86.199078  L 197.71785 86.199078  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-text_9">
+    <g transform="translate(30.66525 11.112328) scale(0.087 -0.087)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_periodic_anim-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+      <path id="tut_periodic_anim-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+      <path id="tut_periodic_anim-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-56" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(65.199997 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6e" transform="translate(110.899994 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(165.099991 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-64" transform="translate(190.099976 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(240.699966 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(285.399963 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(322.59996 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-50" transform="translate(347.599945 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6f" transform="translate(401.699936 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(452.09993 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(478.499924 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(503.499908 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-79" transform="translate(546.299896 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(597.799881 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(640.599869 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(666.999863 0)" />
+    </g>
+   </g>
+   <g id="tut_periodic_anim-text_10">
+    <g id="tut_periodic_anim-patch_5">
+     <path d="M 173.39885 15.286266  L 197.71785 15.286266  Q 200.04185 15.286266 200.04185 12.962266  L 200.04185 5.226406  Q 200.04185 2.902406 197.71785 2.902406  L 173.39885 2.902406  Q 171.07485 2.902406 171.07485 5.226406  L 171.07485 12.962266  Q 171.07485 15.286266 173.39885 15.286266  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(173.39885 10.970266) scale(0.083 -0.083)" fill="#17365d">
+     <defs>
+      <path id="tut_periodic_anim-LinLibertineOI-3bc" d="M 2874 2195  C 2925 2400 3040 2810 3040 2810  C 2938 2771 2842 2746 2726 2746  C 2656 2746 2560 2752 2528 2758  C 2515 2554 2445 2240 2400 2061  L 2074 634  C 1894 422 1549 211 1222 211  C 1011 211 934 352 934 570  C 934 678 954 806 986 941  L 1408 2810  C 1306 2771 1210 2746 1094 2746  C 1024 2746 928 2752 896 2758  L 896 2714  C 896 2515 838 2227 800 2061  L 493 717  C 461 595 448 448 429 378  C 397 243 352 128 314 -45  C 134 -838 51 -1171 -83 -1389  L -38 -1504  L 467 -1306  C 678 -813 723 -45 768 0  C 826 -45 934 -77 1043 -77  C 1408 -77 1715 102 2016 384  C 2003 326 1997 275 1997 230  C 1997 26 2118 -77 2278 -77  C 2509 -77 2739 83 2950 416  L 2842 506  C 2701 288 2624 224 2547 224  C 2496 224 2470 262 2470 346  C 2470 435 2502 582 2547 794  L 2874 2195  z " transform="scale(0.015625)" />
+      <path id="tut_periodic_anim-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+      <path id="tut_periodic_anim-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_periodic_anim-LinLibertineOI-3bc" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-3d" transform="translate(60.759988 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-30" transform="translate(131.419971 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-2e" transform="translate(177.919955 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-32" transform="translate(199.91994 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-30" transform="translate(246.419925 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_periodic_anim-axes_2">
+   <g id="tut_periodic_anim-patch_6">
+    <path d="M 30.66525 149.340198  L 197.71785 149.340198  L 197.71785 123.757158  L 30.66525 123.757158  L 30.66525 149.340198  z " fill="none" />
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_3">
+    <g id="tut_periodic_anim-xtick_4">
+     <g id="tut_periodic_anim-line2d_9">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="94.676059" y="149.340198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_11">
+      <g transform="translate(92.925309 158.640066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-xtick_5">
+     <g id="tut_periodic_anim-line2d_10">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="159.727695" y="149.340198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_12">
+      <g transform="translate(157.976945 158.640066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_periodic_anim-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_13">
+     <g transform="translate(93.59155 166.920081) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(99.799988 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(136.999985 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6d" transform="translate(182.699982 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(261.699966 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-74" transform="translate(306.399963 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(337.999954 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(382.699951 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(419.899948 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(444.899933 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-3bc" transform="translate(469.899918 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_4">
+    <g id="tut_periodic_anim-ytick_4">
+     <g id="tut_periodic_anim-line2d_11">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="30.66525" y="141.857984" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_14">
+      <g transform="translate(17.99775 144.457917) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_periodic_anim-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-37" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-35" transform="translate(68.499969 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-ytick_5">
+     <g id="tut_periodic_anim-line2d_12">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="30.66525" y="132.738936" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_15">
+      <g transform="translate(14.49625 135.33887) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2e" transform="translate(92.999969 0)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_16">
+     <g transform="translate(10.62375 151.308678) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_periodic_anim-LinLibertineOI-54" d="M 1466 4128  C 1293 4128 1158 4186 1011 4211  C 928 3898 851 3712 710 3373  C 755 3341 845 3328 902 3328  C 1088 3750 1248 3878 1587 3878  L 2029 3878  C 2278 3878 2310 3808 2285 3629  L 1677 486  C 1638 307 1542 218 1280 192  L 1082 173  C 1056 147 1043 45 1069 -13  C 1357 -6 1587 0 1837 0  C 2080 0 2368 -6 2650 -13  C 2669 13 2688 141 2669 173  L 2451 192  C 2202 211 2131 288 2170 486  L 2778 3610  C 2822 3827 2906 3878 3123 3878  L 3469 3878  C 3802 3878 3898 3712 4006 3283  C 4070 3283 4122 3283 4198 3315  C 4128 3680 4109 3955 4128 4211  C 3917 4173 3827 4128 3603 4128  L 1466 4128  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-50" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(54.099991 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(98.799988 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-69" transform="translate(135.999985 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6f" transform="translate(163.099976 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-64" transform="translate(213.499969 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(264.09996 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(289.099945 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-54" transform="translate(314.09993 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-line2d_13">
+    <path d="M 36.129587 146.239224  L 42.634751 146.068272  L 49.139914 145.786103  L 55.645078 145.397494  L 62.150242 144.909994  L 68.655405 144.333879  L 75.160569 143.681287  L 81.665732 142.964766  L 88.170896 142.195858  L 94.676059 141.384251  L 101.181223 140.537611  L 107.686386 139.661846  L 114.19155 138.761501  L 120.696714 137.840121  L 127.201877 136.900521  L 133.707041 135.94498  L 140.212204 134.97537  L 146.717368 133.993252  L 153.222531 132.999942  L 159.727695 131.996559  L 166.232858 130.984067  L 172.738022 129.963296  L 179.243186 128.934973  L 185.748349 127.899731  L 192.253513 126.858133  " clip-path="url(#tut_periodic_anim-pb102f7cafd)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-line2d_14">
+    <path d="M 36.129587 146.239224  " clip-path="url(#tut_periodic_anim-pb102f7cafd)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-line2d_15">
+    <defs>
+     <path id="tut_periodic_anim-mca499d2a9d" d="M 0 2.5  C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767  C 2.236584 1.29895 2.5 0.663008 2.5 0  C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767  C 1.29895 -2.236584 0.663008 -2.5 0 -2.5  C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767  C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0  C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767  C -1.29895 2.236584 -0.663008 2.5 0 2.5  z " stroke-width="0.75" />
+    </defs>
+    <g clip-path="url(#tut_periodic_anim-pb102f7cafd)">
+     <use xlink:href="#tut_periodic_anim-mca499d2a9d" x="36.129587" y="146.239224" fill="#007f86" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_periodic_anim-patch_7">
+    <path d="M 30.66525 149.340198  L 30.66525 123.757158  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-patch_8">
+    <path d="M 30.66525 149.340198  L 197.71785 149.340198  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="tut_periodic_anim-axes_3">
+   <g id="tut_periodic_anim-patch_9">
+    <path d="M 248.46525 86.199078  L 415.51785 86.199078  L 415.51785 25.960998  L 248.46525 25.960998  L 248.46525 86.199078  z " fill="none" />
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_5">
+    <g id="tut_periodic_anim-xtick_6">
+     <g id="tut_periodic_anim-line2d_16">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="259.570587" y="86.199078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_17">
+      <g transform="translate(255.771087 95.498946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-xtick_7">
+     <g id="tut_periodic_anim-line2d_17">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="331.991601" y="86.199078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_18">
+      <g transform="translate(330.240851 95.498946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-xtick_8">
+     <g id="tut_periodic_anim-line2d_18">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="404.412615" y="86.199078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_19">
+      <g transform="translate(402.661865 95.498946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_20">
+     <g transform="translate(304.19155 103.842711) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-44" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-69" transform="translate(70.099991 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-73" transform="translate(97.199982 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-70" transform="translate(136.199966 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(188.09996 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(214.499954 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(260.199951 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(302.999939 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6d" transform="translate(347.699936 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(426.699921 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6e" transform="translate(471.399918 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-74" transform="translate(525.599915 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(557.199905 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(582.19989 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-75" transform="translate(607.199875 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-31" transform="translate(659.299866 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_6">
+    <g id="tut_periodic_anim-ytick_6">
+     <g id="tut_periodic_anim-line2d_19">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="248.46525" y="73.377171" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_21">
+      <g transform="translate(236.76625 75.977105) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-35" transform="translate(54.999985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-ytick_7">
+     <g id="tut_periodic_anim-line2d_20">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="248.46525" y="56.079858" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_22">
+      <g transform="translate(240.86375 58.679792) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-ytick_8">
+     <g id="tut_periodic_anim-line2d_21">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="248.46525" y="38.782545" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_23">
+      <g transform="translate(240.86375 41.382479) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-35" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_24">
+     <g transform="translate(232.84625 75.160038) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-56" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(65.199997 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(109.899994 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6f" transform="translate(136.299988 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(186.699982 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-69" transform="translate(229.499969 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-74" transform="translate(256.59996 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-79" transform="translate(288.199951 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(339.699936 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(364.699921 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-75" transform="translate(389.699905 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-32" transform="translate(441.799896 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-line2d_22">
+    <path d="M 398.826843 57.412585  L 379.387681 58.352111  L 370.853353 59.037963  L 362.671088 59.918382  L 354.485429 61.020906  L 344.496117 62.611245  L 319.284122 66.797343  L 313.046403 67.581628  L 306.79199 68.148248  L 300.798921 68.425559  L 296.344144 68.428197  L 291.651338 68.212858  L 287.001796 67.749377  L 282.701605 67.071625  L 279.010739 66.27755  L 275.633609 65.361158  L 271.65155 64.020884  L 268.154788 62.579038  L 265.257994 61.158673  L 262.556815 59.587093  L 260.645714 58.234919  L 259.465743 57.145874  L 258.990583 56.442754  L 258.910433 56.017416  L 259.037153 55.708286  L 259.341009 55.463647  L 260.02549 55.213447  L 261.370504 54.992441  L 264.440075 54.779843  L 286.766821 53.653934  L 295.671939 52.87251  L 303.924701 51.912609  L 312.1947 50.732043  L 322.710197 48.997519  L 341.795642 45.784795  L 349.013765 44.799439  L 355.30022 44.155802  L 361.365756 43.787295  L 366.158587 43.711318  L 370.931145 43.857431  L 374.25065 44.106198  L 378.44407 44.61261  L 382.641304 45.356691  L 386.86391 46.371902  L 390.659669 47.539675  L 393.753571 48.692822  L 397.035251 50.144635  L 400.085656 51.756288  L 402.288859 53.147559  L 403.877231 54.378495  L 404.70131 55.237322  L 405.048558 55.879552  L 405.047468 56.264386  L 404.801697 56.592038  L 404.293933 56.847488  L 403.316935 57.073953  L 401.297217 57.280933  L 398.826843 57.412585  L 398.826843 57.412585  " clip-path="url(#tut_periodic_anim-p4c4865811d)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-line2d_23">
+    <g clip-path="url(#tut_periodic_anim-p4c4865811d)">
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="398.826843" y="57.412585" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="396.471413" y="57.508161" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="393.856318" y="57.609277" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="390.72693" y="57.737288" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="386.937291" y="57.912288" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="382.701673" y="58.142154" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="378.104561" y="58.441306" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="373.17376" y="58.8291" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="368.348598" y="59.283388" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="363.790414" y="59.784525" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="359.35268" y="60.339759" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="354.861702" y="60.965734" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="350.141149" y="61.685263" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="344.946129" y="62.53537" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="339.291098" y="63.505768" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="333.58861" y="64.499239" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="327.98904" y="65.452576" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="322.273819" y="66.361912" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="316.173126" y="67.211962" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="309.823621" y="67.905058" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="303.706557" y="68.327219" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="297.876763" y="68.448716" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="292.135839" y="68.246304" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="286.537664" y="67.688248" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="281.369881" y="66.808829" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="276.777544" y="65.693014" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="272.685755" y="64.397934" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="269.042707" y="62.971081" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="265.965718" y="61.52745" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="263.550376" y="60.199681" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="261.716181" y="59.027316" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="260.336799" y="57.98145" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="259.40875" y="57.079784" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="258.970843" y="56.393443" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="258.932768" y="55.904764" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="259.208764" y="55.547267" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="259.795073" y="55.277601" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="260.742987" y="55.07379" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="262.041423" y="54.927756" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="263.575439" y="54.824153" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="265.333243" y="54.739441" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="267.407457" y="54.6556" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="269.913702" y="54.558782" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="273.003658" y="54.433234" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="276.747743" y="54.262158" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="280.956916" y="54.036632" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="285.530818" y="53.743045" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="290.450863" y="53.361342" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="295.308238" y="52.9095" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="299.886689" y="52.411059" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="304.326615" y="51.860048" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="308.809134" y="51.239477" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="313.506022" y="50.527522" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="318.656623" y="49.688255" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="324.282335" y="48.725186" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="329.992948" y="47.730162" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="335.59622" y="46.773338" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="341.299252" y="45.859991" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="347.37322" y="45.003333" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="353.697012" y="44.297163" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="359.820531" y="43.854297" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="365.668441" y="43.709366" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="371.414901" y="43.885814" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="377.024216" y="44.41586" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="382.229129" y="45.272389" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="386.86391" y="46.371902" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="390.986744" y="47.652604" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="394.664193" y="49.070394" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="397.796917" y="50.520396" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="400.269531" y="51.863591" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="402.144421" y="53.04793" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="403.560607" y="54.10637" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="404.528401" y="55.026344" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="404.997514" y="55.728676" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="405.058045" y="56.227531" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="404.801697" y="56.592038" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="404.237479" y="56.86644" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="403.316935" y="57.073953" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="402.040172" y="57.223506" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="400.520987" y="57.32922" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="398.826843" y="57.412585" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+    </g>
+   </g>
+   <g id="tut_periodic_anim-patch_10">
+    <path d="M 248.46525 86.199078  L 248.46525 25.960998  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-patch_11">
+    <path d="M 248.46525 86.199078  L 415.51785 86.199078  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-text_25">
+    <g transform="translate(248.46525 11.112328) scale(0.087 -0.087)" fill="#1c1c1c">
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-56" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(65.199997 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6e" transform="translate(110.899994 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(165.099991 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-64" transform="translate(190.099976 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(240.699966 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(285.399963 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(322.59996 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-50" transform="translate(347.599945 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6f" transform="translate(401.699936 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(452.09993 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(478.499924 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(503.499908 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-79" transform="translate(546.299896 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(597.799881 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(640.599869 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(666.999863 0)" />
+    </g>
+   </g>
+   <g id="tut_periodic_anim-text_26">
+    <g id="tut_periodic_anim-patch_12">
+     <path d="M 391.19885 15.286266  L 415.51785 15.286266  Q 417.84185 15.286266 417.84185 12.962266  L 417.84185 5.226406  Q 417.84185 2.902406 415.51785 2.902406  L 391.19885 2.902406  Q 388.87485 2.902406 388.87485 5.226406  L 388.87485 12.962266  Q 388.87485 15.286266 391.19885 15.286266  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(391.19885 10.970266) scale(0.083 -0.083)" fill="#17365d">
+     <defs>
+      <path id="tut_periodic_anim-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_periodic_anim-LinLibertineOI-3bc" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-3d" transform="translate(60.759988 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-31" transform="translate(131.419971 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-2e" transform="translate(177.919955 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-38" transform="translate(199.91994 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-30" transform="translate(246.419925 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_periodic_anim-axes_4">
+   <g id="tut_periodic_anim-patch_13">
+    <path d="M 248.46525 149.340198  L 415.51785 149.340198  L 415.51785 123.757158  L 248.46525 123.757158  L 248.46525 149.340198  z " fill="none" />
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_7">
+    <g id="tut_periodic_anim-xtick_9">
+     <g id="tut_periodic_anim-line2d_24">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="312.476059" y="149.340198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_27">
+      <g transform="translate(310.725309 158.640066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-xtick_10">
+     <g id="tut_periodic_anim-line2d_25">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="377.527695" y="149.340198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_28">
+      <g transform="translate(375.776945 158.640066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_29">
+     <g transform="translate(311.39155 166.920081) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(99.799988 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(136.999985 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6d" transform="translate(182.699982 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(261.699966 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-74" transform="translate(306.399963 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(337.999954 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(382.699951 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(419.899948 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(444.899933 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-3bc" transform="translate(469.899918 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_8">
+    <g id="tut_periodic_anim-ytick_9">
+     <g id="tut_periodic_anim-line2d_26">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="248.46525" y="141.857984" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_30">
+      <g transform="translate(235.79775 144.457917) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-37" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-35" transform="translate(68.499969 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-ytick_10">
+     <g id="tut_periodic_anim-line2d_27">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="248.46525" y="132.738936" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_31">
+      <g transform="translate(232.29625 135.33887) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2e" transform="translate(92.999969 0)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_32">
+     <g transform="translate(228.42375 151.308678) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-50" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(54.099991 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(98.799988 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-69" transform="translate(135.999985 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6f" transform="translate(163.099976 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-64" transform="translate(213.499969 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(264.09996 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(289.099945 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-54" transform="translate(314.09993 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-line2d_28">
+    <path d="M 253.929587 146.239224  L 260.434751 146.068272  L 266.939914 145.786103  L 273.445078 145.397494  L 279.950242 144.909994  L 286.455405 144.333879  L 292.960569 143.681287  L 299.465732 142.964766  L 305.970896 142.195858  L 312.476059 141.384251  L 318.981223 140.537611  L 325.486386 139.661846  L 331.99155 138.761501  L 338.496714 137.840121  L 345.001877 136.900521  L 351.507041 135.94498  L 358.012204 134.97537  L 364.517368 133.993252  L 371.022531 132.999942  L 377.527695 131.996559  L 384.032858 130.984067  L 390.538022 129.963296  L 397.043186 128.934973  L 403.548349 127.899731  L 410.053513 126.858133  " clip-path="url(#tut_periodic_anim-pa1ca19fa5b)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-line2d_29">
+    <path d="M 253.929587 146.239224  L 260.434751 146.068272  L 266.939914 145.786103  L 273.445078 145.397494  L 279.950242 144.909994  L 286.455405 144.333879  L 292.960569 143.681287  L 299.465732 142.964766  L 305.970896 142.195858  " clip-path="url(#tut_periodic_anim-pa1ca19fa5b)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-line2d_30">
+    <g clip-path="url(#tut_periodic_anim-pa1ca19fa5b)">
+     <use xlink:href="#tut_periodic_anim-mca499d2a9d" x="305.970896" y="142.195858" fill="#007f86" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_periodic_anim-patch_14">
+    <path d="M 248.46525 149.340198  L 248.46525 123.757158  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-patch_15">
+    <path d="M 248.46525 149.340198  L 415.51785 149.340198  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="tut_periodic_anim-axes_5">
+   <g id="tut_periodic_anim-patch_16">
+    <path d="M 30.66525 267.639078  L 197.71785 267.639078  L 197.71785 207.400998  L 30.66525 207.400998  L 30.66525 267.639078  z " fill="none" />
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_9">
+    <g id="tut_periodic_anim-xtick_11">
+     <g id="tut_periodic_anim-line2d_31">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="41.770587" y="267.639078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_33">
+      <g transform="translate(37.971087 276.938946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-xtick_12">
+     <g id="tut_periodic_anim-line2d_32">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="114.191601" y="267.639078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_34">
+      <g transform="translate(112.440851 276.938946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-xtick_13">
+     <g id="tut_periodic_anim-line2d_33">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="186.612615" y="267.639078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_35">
+      <g transform="translate(184.861865 276.938946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_36">
+     <g transform="translate(86.39155 285.282711) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-44" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-69" transform="translate(70.099991 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-73" transform="translate(97.199982 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-70" transform="translate(136.199966 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(188.09996 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(214.499954 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(260.199951 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(302.999939 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6d" transform="translate(347.699936 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(426.699921 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6e" transform="translate(471.399918 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-74" transform="translate(525.599915 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(557.199905 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(582.19989 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-75" transform="translate(607.199875 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-31" transform="translate(659.299866 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_10">
+    <g id="tut_periodic_anim-ytick_11">
+     <g id="tut_periodic_anim-line2d_34">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="30.66525" y="254.817171" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_37">
+      <g transform="translate(18.96625 257.417105) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-35" transform="translate(54.999985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-ytick_12">
+     <g id="tut_periodic_anim-line2d_35">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="30.66525" y="237.519858" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_38">
+      <g transform="translate(23.06375 240.119792) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-ytick_13">
+     <g id="tut_periodic_anim-line2d_36">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="30.66525" y="220.222545" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_39">
+      <g transform="translate(23.06375 222.822479) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-35" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_40">
+     <g transform="translate(15.04625 256.600038) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-56" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(65.199997 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(109.899994 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6f" transform="translate(136.299988 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(186.699982 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-69" transform="translate(229.499969 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-74" transform="translate(256.59996 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-79" transform="translate(288.199951 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(339.699936 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(364.699921 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-75" transform="translate(389.699905 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-32" transform="translate(441.799896 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-line2d_37">
+    <path d="M 179.816782 238.305417  L 167.933307 238.654638  L 160.065083 239.086164  L 153.537699 239.665158  L 148.173451 240.351736  L 142.702987 241.283394  L 137.148104 242.47696  L 131.32131 243.975432  L 124.930299 245.850485  L 113.67571 249.459928  L 104.588791 252.308038  L 99.363657 253.771808  L 93.457188 255.16714  L 88.751349 256.017408  L 84.921709 256.499319  L 80.338973 256.786126  L 77.892116 256.794212  L 74.648435 256.633149  L 71.030227 256.202506  L 67.925042 255.603646  L 64.601995 254.708906  L 61.866741 253.761379  L 58.967097 252.534501  L 55.745051 250.884212  L 53.063874 249.263912  L 50.019199 247.12847  L 47.346128 244.966478  L 44.856612 242.667734  L 42.764502 240.439852  L 41.494281 238.805523  L 40.982373 237.842886  L 40.941869 237.373127  L 41.10439 237.140428  L 41.528533 236.969303  L 42.647761 236.857989  L 48.05076 236.744691  L 60.517829 236.382246  L 68.383549 235.948908  L 74.91471 235.367018  L 80.519137 234.641726  L 85.995218 233.69525  L 91.737013 232.443089  L 97.457149 230.954584  L 103.793423 229.084125  L 114.616889 225.609181  L 124.08706 222.645265  L 129.370685 221.176381  L 134.944048 219.868834  L 139.786893 218.998908  L 143.961909 218.492977  L 148.137228 218.25135  L 151.021438 218.258079  L 155.054118 218.531735  L 157.846341 218.917738  L 161.643002 219.72399  L 164.160933 220.450645  L 167.511135 221.672687  L 170.912394 223.23274  L 173.473397 224.635367  L 176.632867 226.656908  L 179.367533 228.689432  L 181.68696 230.644205  L 184.027267 232.874928  L 186.017131 235.074111  L 187.136111 236.63076  L 187.450973 237.402007  L 187.383279 237.791377  L 187.053603 238.014766  L 186.228304 238.15318  L 183.555181 238.235024  L 179.816782 238.305417  L 179.816782 238.305417  " clip-path="url(#tut_periodic_anim-p3a14f7e81f)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-line2d_38">
+    <g clip-path="url(#tut_periodic_anim-p3a14f7e81f)">
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="179.816782" y="238.305417" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="175.591801" y="238.40249" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="171.461053" y="238.523482" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="167.582495" y="238.6694" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="163.903729" y="238.846961" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="160.343241" y="239.066649" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="156.814953" y="239.34353" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="153.204597" y="239.701747" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="149.250793" y="240.196529" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="144.83296" y="240.891723" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="140.312475" y="241.76699" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="135.873645" y="242.784458" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="131.32131" y="243.975432" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="126.351154" y="245.416836" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="120.572974" y="247.223154" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="114.179995" y="249.296236" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="107.778318" y="251.339596" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="101.182049" y="253.282965" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="94.054981" y="255.04115" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="86.768966" y="256.29243" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="79.736235" y="256.79798" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="72.828565" y="256.451071" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="66.216245" y="255.177545" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="60.389652" y="253.165907" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="55.352033" y="250.661167" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="51.032483" y="247.875832" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="47.599334" y="245.183865" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="45.049883" y="242.857786" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="43.177329" y="240.909696" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="41.907783" y="239.384548" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="41.216366" y="238.354678" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="40.944414" y="237.704059" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="40.975674" y="237.288362" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="41.283351" y="237.042372" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="41.801665" y="236.922416" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="42.445824" y="236.867747" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="43.219115" y="236.838408" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="44.167863" y="236.817029" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="45.366654" y="236.79498" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="46.951337" y="236.765969" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="49.182114" y="236.721517" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="52.379042" y="236.64775" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="56.309743" y="236.536152" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="60.222779" y="236.394455" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="63.927102" y="236.222308" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="67.500891" y="236.009852" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="71.028646" y="235.742881" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="74.614583" y="235.399482" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="78.482198" y="234.932515" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="82.799395" y="234.277225" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="87.293225" y="233.435083" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="91.737013" y="232.443089" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="96.256001" y="231.285009" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="101.131208" y="229.89336" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="106.743339" y="228.157522" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="113.030877" y="226.12469" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="119.383714" y="224.081822" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="125.906315" y="222.118909" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="133.0361" y="220.283412" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="140.435989" y="218.904372" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="147.547942" y="218.268052" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="154.476756" y="218.472567" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="161.115724" y="219.591689" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="167.041252" y="221.483007" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="172.19864" y="223.9118" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="176.632867" y="226.656908" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="180.220395" y="229.381913" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="182.91865" y="231.781345" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="184.9185" y="233.813378" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="186.311787" y="235.44225" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="187.092051" y="236.555376" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="187.418524" y="237.254842" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="187.43093" y="237.698806" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="187.170005" y="237.965969" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="186.682521" y="238.102667" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="186.056318" y="238.165098" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="185.308564" y="238.197133" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="184.39466" y="238.219129" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="183.247058" y="238.240592" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="181.747013" y="238.267847" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="179.816782" y="238.305417" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+    </g>
+   </g>
+   <g id="tut_periodic_anim-patch_17">
+    <path d="M 30.66525 267.639078  L 30.66525 207.400998  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-patch_18">
+    <path d="M 30.66525 267.639078  L 197.71785 267.639078  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-text_41">
+    <g transform="translate(30.66525 192.552328) scale(0.087 -0.087)" fill="#1c1c1c">
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-56" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(65.199997 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6e" transform="translate(110.899994 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(165.099991 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-64" transform="translate(190.099976 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(240.699966 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(285.399963 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(322.59996 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-50" transform="translate(347.599945 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6f" transform="translate(401.699936 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(452.09993 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(478.499924 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(503.499908 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-79" transform="translate(546.299896 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(597.799881 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(640.599869 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(666.999863 0)" />
+    </g>
+   </g>
+   <g id="tut_periodic_anim-text_42">
+    <g id="tut_periodic_anim-patch_19">
+     <path d="M 173.39885 196.726266  L 197.71785 196.726266  Q 200.04185 196.726266 200.04185 194.402266  L 200.04185 186.666406  Q 200.04185 184.342406 197.71785 184.342406  L 173.39885 184.342406  Q 171.07485 184.342406 171.07485 186.666406  L 171.07485 194.402266  Q 171.07485 196.726266 173.39885 196.726266  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(173.39885 192.410266) scale(0.083 -0.083)" fill="#17365d">
+     <defs>
+      <path id="tut_periodic_anim-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_periodic_anim-LinLibertineOI-3bc" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-3d" transform="translate(60.759988 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-33" transform="translate(131.419971 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-2e" transform="translate(177.919955 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-34" transform="translate(199.91994 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-30" transform="translate(246.419925 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_periodic_anim-axes_6">
+   <g id="tut_periodic_anim-patch_20">
+    <path d="M 30.66525 330.780198  L 197.71785 330.780198  L 197.71785 305.197158  L 30.66525 305.197158  L 30.66525 330.780198  z " fill="none" />
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_11">
+    <g id="tut_periodic_anim-xtick_14">
+     <g id="tut_periodic_anim-line2d_39">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="94.676059" y="330.780198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_43">
+      <g transform="translate(92.925309 340.080066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-xtick_15">
+     <g id="tut_periodic_anim-line2d_40">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="159.727695" y="330.780198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_44">
+      <g transform="translate(157.976945 340.080066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_45">
+     <g transform="translate(93.59155 348.360081) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(99.799988 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(136.999985 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6d" transform="translate(182.699982 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(261.699966 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-74" transform="translate(306.399963 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(337.999954 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(382.699951 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(419.899948 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(444.899933 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-3bc" transform="translate(469.899918 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_12">
+    <g id="tut_periodic_anim-ytick_14">
+     <g id="tut_periodic_anim-line2d_41">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="30.66525" y="323.297984" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_46">
+      <g transform="translate(17.99775 325.897917) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-37" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-35" transform="translate(68.499969 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-ytick_15">
+     <g id="tut_periodic_anim-line2d_42">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="30.66525" y="314.178936" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_47">
+      <g transform="translate(14.49625 316.77887) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2e" transform="translate(92.999969 0)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_48">
+     <g transform="translate(10.62375 332.748678) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-50" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(54.099991 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(98.799988 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-69" transform="translate(135.999985 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6f" transform="translate(163.099976 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-64" transform="translate(213.499969 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(264.09996 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(289.099945 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-54" transform="translate(314.09993 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-line2d_43">
+    <path d="M 36.129587 327.679224  L 42.634751 327.508272  L 49.139914 327.226103  L 55.645078 326.837494  L 62.150242 326.349994  L 68.655405 325.773879  L 75.160569 325.121287  L 81.665732 324.404766  L 88.170896 323.635858  L 94.676059 322.824251  L 101.181223 321.977611  L 107.686386 321.101846  L 114.19155 320.201501  L 120.696714 319.280121  L 127.201877 318.340521  L 133.707041 317.38498  L 140.212204 316.41537  L 146.717368 315.433252  L 153.222531 314.439942  L 159.727695 313.436559  L 166.232858 312.424067  L 172.738022 311.403296  L 179.243186 310.374973  L 185.748349 309.339731  L 192.253513 308.298133  " clip-path="url(#tut_periodic_anim-pcaa705abe1)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-line2d_44">
+    <path d="M 36.129587 327.679224  L 42.634751 327.508272  L 49.139914 327.226103  L 55.645078 326.837494  L 62.150242 326.349994  L 68.655405 325.773879  L 75.160569 325.121287  L 81.665732 324.404766  L 88.170896 323.635858  L 94.676059 322.824251  L 101.181223 321.977611  L 107.686386 321.101846  L 114.19155 320.201501  L 120.696714 319.280121  L 127.201877 318.340521  L 133.707041 317.38498  L 140.212204 316.41537  " clip-path="url(#tut_periodic_anim-pcaa705abe1)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-line2d_45">
+    <g clip-path="url(#tut_periodic_anim-pcaa705abe1)">
+     <use xlink:href="#tut_periodic_anim-mca499d2a9d" x="140.212204" y="316.41537" fill="#007f86" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_periodic_anim-patch_21">
+    <path d="M 30.66525 330.780198  L 30.66525 305.197158  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-patch_22">
+    <path d="M 30.66525 330.780198  L 197.71785 330.780198  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="tut_periodic_anim-axes_7">
+   <g id="tut_periodic_anim-patch_23">
+    <path d="M 248.46525 267.639078  L 415.51785 267.639078  L 415.51785 207.400998  L 248.46525 207.400998  L 248.46525 267.639078  z " fill="none" />
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_13">
+    <g id="tut_periodic_anim-xtick_16">
+     <g id="tut_periodic_anim-line2d_46">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="259.570587" y="267.639078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_49">
+      <g transform="translate(255.771087 276.938946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-xtick_17">
+     <g id="tut_periodic_anim-line2d_47">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="331.991601" y="267.639078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_50">
+      <g transform="translate(330.240851 276.938946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-xtick_18">
+     <g id="tut_periodic_anim-line2d_48">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="404.412615" y="267.639078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_51">
+      <g transform="translate(402.661865 276.938946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_52">
+     <g transform="translate(304.19155 285.282711) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-44" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-69" transform="translate(70.099991 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-73" transform="translate(97.199982 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-70" transform="translate(136.199966 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(188.09996 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(214.499954 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(260.199951 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(302.999939 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6d" transform="translate(347.699936 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(426.699921 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6e" transform="translate(471.399918 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-74" transform="translate(525.599915 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(557.199905 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(582.19989 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-75" transform="translate(607.199875 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-31" transform="translate(659.299866 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_14">
+    <g id="tut_periodic_anim-ytick_16">
+     <g id="tut_periodic_anim-line2d_49">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="248.46525" y="254.817171" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_53">
+      <g transform="translate(236.76625 257.417105) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-35" transform="translate(54.999985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-ytick_17">
+     <g id="tut_periodic_anim-line2d_50">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="248.46525" y="237.519858" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_54">
+      <g transform="translate(240.86375 240.119792) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-ytick_18">
+     <g id="tut_periodic_anim-line2d_51">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="248.46525" y="220.222545" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_55">
+      <g transform="translate(240.86375 222.822479) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-35" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_56">
+     <g transform="translate(232.84625 256.600038) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-56" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(65.199997 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(109.899994 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6f" transform="translate(136.299988 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(186.699982 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-69" transform="translate(229.499969 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-74" transform="translate(256.59996 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-79" transform="translate(288.199951 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(339.699936 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(364.699921 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-75" transform="translate(389.699905 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-32" transform="translate(441.799896 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-line2d_52">
+    <path d="M 397.46256 238.063709  L 384.580018 238.367129  L 377.324798 238.736608  L 371.634604 239.248973  L 367.149672 239.869097  L 362.614817 240.743701  L 358.342788 241.819081  L 353.853943 243.211011  L 349.275723 244.883083  L 344.32463 246.929842  L 337.409648 250.076974  L 321.305842 257.583747  L 315.811047 259.810587  L 312.004427 261.14644  L 307.342966 262.485209  L 304.129889 263.181747  L 300.161473 263.746059  L 298.128424 263.894692  L 294.525986 263.900378  L 291.858499 263.675147  L 288.790331 263.154242  L 285.201344 262.161458  L 283.398676 261.496383  L 280.349196 260.101834  L 278.18979 258.89906  L 275.765225 257.324346  L 272.65088 254.934496  L 270.591795 253.115084  L 268.056746 250.597307  L 265.664749 247.921383  L 263.4253 245.125342  L 261.289285 242.146341  L 259.476986 239.227664  L 258.885246 237.970246  L 258.811414 237.376549  L 259.000403 237.173462  L 259.541887 237.077436  L 262.483449 237.029704  L 277.090707 236.749967  L 285.529538 236.377227  L 291.174991 235.918459  L 296.020155 235.299987  L 300.369219 234.511862  L 304.498165 233.532426  L 308.967252 232.213831  L 313.518518 230.613296  L 318.342966 228.674474  L 323.854606 226.229611  L 335.528544 220.703247  L 342.591298 217.493112  L 348.079073 215.264151  L 351.881463 213.924917  L 356.539185 212.579593  L 359.75122 211.87696  L 363.719576 211.30374  L 365.750108 211.150206  L 369.349097 211.134456  L 372.014655 211.351201  L 375.080574 211.861237  L 378.668763 212.840339  L 380.474474 213.499415  L 383.530341 214.884723  L 385.69488 216.081749  L 388.124976 217.650455  L 391.247267 220.034254  L 393.308897 221.84792  L 395.849816 224.361618  L 398.251177 227.038857  L 400.502763 229.841836  L 402.654554 232.835078  L 404.489431 235.781476  L 405.092719 237.054147  L 405.174021 237.655775  L 404.989627 237.863053  L 404.452193 237.961616  L 401.674185 238.007946  L 397.46256 238.063709  L 397.46256 238.063709  " clip-path="url(#tut_periodic_anim-p6d84047795)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-line2d_53">
+    <g clip-path="url(#tut_periodic_anim-p6d84047795)">
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="397.46256" y="238.063709" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="392.909668" y="238.141783" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="388.665091" y="238.239228" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="384.855695" y="238.357129" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="381.368513" y="238.502369" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="378.103436" y="238.684684" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="374.969361" y="238.917824" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="371.877428" y="239.221478" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="368.729711" y="239.624956" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="365.373659" y="240.179915" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="361.471225" y="241.007277" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="357.031262" y="242.198655" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="352.536342" y="243.667661" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="347.939547" y="245.41348" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="342.849267" y="247.578301" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="336.84041" y="250.345523" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="330.086291" y="253.564052" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="323.14986" y="256.77547" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="315.811047" y="259.810587" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="307.98849" y="262.321781" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="300.161473" y="263.746059" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="292.49256" y="263.747273" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="285.201344" y="262.161458" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="278.707991" y="259.204507" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="273.099904" y="255.305457" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="268.410687" y="250.967936" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="264.838352" y="246.924236" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="262.29025" y="243.585977" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="260.531723" y="240.991683" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="259.476986" y="239.227664" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="258.963496" y="238.179691" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="258.793773" y="237.573591" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="258.881011" y="237.256058" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="259.144237" y="237.126173" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="259.504466" y="237.07981" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="259.954497" y="237.062013" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="260.525125" y="237.052573" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="261.278799" y="237.043666" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="262.344776" y="237.031348" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="264.009192" y="237.010801" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="266.829441" y="236.971372" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="271.005588" y="236.899272" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="275.255139" y="236.802161" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="279.070518" y="236.684627" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="282.56203" y="236.539878" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="285.829947" y="236.358232" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="288.965479" y="236.126012" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="292.057475" y="235.823639" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="295.203583" y="235.421996" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="298.554887" y="234.869962" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="302.445835" y="234.048167" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="306.874928" y="232.86398" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="311.366088" y="231.400644" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="315.958001" y="229.66076" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="321.035448" y="227.50517" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="327.039294" y="224.743088" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="333.807769" y="221.518039" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="340.749955" y="218.301379" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="348.079073" y="215.264151" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="355.893971" y="212.744112" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="363.719576" y="211.30374" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="371.38122" y="211.281188" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="378.668763" y="212.840339" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="385.175657" y="215.777757" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="390.797909" y="219.66474" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="395.49477" y="223.991216" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="399.081684" y="228.03788" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="401.645733" y="231.387854" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="403.419418" y="233.997753" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="404.489431" y="235.781476" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="405.012609" y="236.842553" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="405.188622" y="237.455785" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="405.106968" y="237.778476" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="404.847334" y="237.911555" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="404.489364" y="237.959183" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="404.042119" y="237.977387" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="403.475477" y="237.986918" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="402.728269" y="237.995778" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="401.674185" y="238.007946" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="400.041012" y="238.028052" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+     <use xlink:href="#tut_periodic_anim-m78ba1df9f7" x="397.46256" y="238.063709" fill="#fbf9f4" stroke="#007f86" stroke-width="0.7" />
+    </g>
+   </g>
+   <g id="tut_periodic_anim-patch_24">
+    <path d="M 248.46525 267.639078  L 248.46525 207.400998  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-patch_25">
+    <path d="M 248.46525 267.639078  L 415.51785 267.639078  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-text_57">
+    <g transform="translate(248.46525 192.552328) scale(0.087 -0.087)" fill="#1c1c1c">
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-56" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(65.199997 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6e" transform="translate(110.899994 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(165.099991 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-64" transform="translate(190.099976 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(240.699966 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(285.399963 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(322.59996 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-50" transform="translate(347.599945 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6f" transform="translate(401.699936 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(452.09993 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(478.499924 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(503.499908 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-79" transform="translate(546.299896 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-63" transform="translate(597.799881 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-6c" transform="translate(640.599869 0)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(666.999863 0)" />
+    </g>
+   </g>
+   <g id="tut_periodic_anim-text_58">
+    <g id="tut_periodic_anim-patch_26">
+     <path d="M 391.19885 196.726266  L 415.51785 196.726266  Q 417.84185 196.726266 417.84185 194.402266  L 417.84185 186.666406  Q 417.84185 184.342406 415.51785 184.342406  L 391.19885 184.342406  Q 388.87485 184.342406 388.87485 186.666406  L 388.87485 194.402266  Q 388.87485 196.726266 391.19885 196.726266  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(391.19885 192.410266) scale(0.083 -0.083)" fill="#17365d">
+     <use xlink:href="#tut_periodic_anim-LinLibertineOI-3bc" transform="translate(0 0.90625)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-3d" transform="translate(60.759988 0.90625)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-35" transform="translate(131.419971 0.90625)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-2e" transform="translate(177.919955 0.90625)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-30" transform="translate(199.91994 0.90625)" />
+     <use xlink:href="#tut_periodic_anim-LinLibertineO-30" transform="translate(246.419925 0.90625)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_periodic_anim-axes_8">
+   <g id="tut_periodic_anim-patch_27">
+    <path d="M 248.46525 330.780198  L 415.51785 330.780198  L 415.51785 305.197158  L 248.46525 305.197158  L 248.46525 330.780198  z " fill="none" />
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_15">
+    <g id="tut_periodic_anim-xtick_19">
+     <g id="tut_periodic_anim-line2d_54">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="312.476059" y="330.780198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_59">
+      <g transform="translate(310.725309 340.080066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-xtick_20">
+     <g id="tut_periodic_anim-line2d_55">
+      <g>
+       <use xlink:href="#tut_periodic_anim-m74918efaec" x="377.527695" y="330.780198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_60">
+      <g transform="translate(375.776945 340.080066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_61">
+     <g transform="translate(311.39155 348.360081) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(99.799988 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-61" transform="translate(136.999985 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6d" transform="translate(182.699982 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(261.699966 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-74" transform="translate(306.399963 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(337.999954 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(382.699951 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(419.899948 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(444.899933 0.796875)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-3bc" transform="translate(469.899918 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-matplotlib.axis_16">
+    <g id="tut_periodic_anim-ytick_19">
+     <g id="tut_periodic_anim-line2d_56">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="248.46525" y="323.297984" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_62">
+      <g transform="translate(235.79775 325.897917) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-37" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-35" transform="translate(68.499969 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-ytick_20">
+     <g id="tut_periodic_anim-line2d_57">
+      <g>
+       <use xlink:href="#tut_periodic_anim-md7f4e9370e" x="248.46525" y="314.178936" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_periodic_anim-text_63">
+      <g transform="translate(232.29625 316.77887) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-2e" transform="translate(92.999969 0)" />
+       <use xlink:href="#tut_periodic_anim-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_periodic_anim-text_64">
+     <g transform="translate(228.42375 332.748678) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-50" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-65" transform="translate(54.099991 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-72" transform="translate(98.799988 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-69" transform="translate(135.999985 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-6f" transform="translate(163.099976 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-64" transform="translate(213.499969 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(264.09996 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineO-20" transform="translate(289.099945 0.203125)" />
+      <use xlink:href="#tut_periodic_anim-LinLibertineOI-54" transform="translate(314.09993 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_periodic_anim-line2d_58">
+    <path d="M 253.929587 327.679224  L 260.434751 327.508272  L 266.939914 327.226103  L 273.445078 326.837494  L 279.950242 326.349994  L 286.455405 325.773879  L 292.960569 325.121287  L 299.465732 324.404766  L 305.970896 323.635858  L 312.476059 322.824251  L 318.981223 321.977611  L 325.486386 321.101846  L 331.99155 320.201501  L 338.496714 319.280121  L 345.001877 318.340521  L 351.507041 317.38498  L 358.012204 316.41537  L 364.517368 315.433252  L 371.022531 314.439942  L 377.527695 313.436559  L 384.032858 312.424067  L 390.538022 311.403296  L 397.043186 310.374973  L 403.548349 309.339731  L 410.053513 308.298133  " clip-path="url(#tut_periodic_anim-pe99544c7fd)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-line2d_59">
+    <path d="M 253.929587 327.679224  L 260.434751 327.508272  L 266.939914 327.226103  L 273.445078 326.837494  L 279.950242 326.349994  L 286.455405 325.773879  L 292.960569 325.121287  L 299.465732 324.404766  L 305.970896 323.635858  L 312.476059 322.824251  L 318.981223 321.977611  L 325.486386 321.101846  L 331.99155 320.201501  L 338.496714 319.280121  L 345.001877 318.340521  L 351.507041 317.38498  L 358.012204 316.41537  L 364.517368 315.433252  L 371.022531 314.439942  L 377.527695 313.436559  L 384.032858 312.424067  L 390.538022 311.403296  L 397.043186 310.374973  L 403.548349 309.339731  L 410.053513 308.298133  " clip-path="url(#tut_periodic_anim-pe99544c7fd)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-line2d_60">
+    <g clip-path="url(#tut_periodic_anim-pe99544c7fd)">
+     <use xlink:href="#tut_periodic_anim-mca499d2a9d" x="410.053513" y="308.298133" fill="#007f86" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_periodic_anim-patch_28">
+    <path d="M 248.46525 330.780198  L 248.46525 305.197158  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_periodic_anim-patch_29">
+    <path d="M 248.46525 330.780198  L 415.51785 330.780198  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="tut_periodic_anim-p18b8e75832">
+   <rect x="30.66525" y="25.960998" width="167.0526" height="60.23808" />
+  </clipPath>
+  <clipPath id="tut_periodic_anim-pb102f7cafd">
+   <rect x="30.66525" y="123.757158" width="167.0526" height="25.58304" />
+  </clipPath>
+  <clipPath id="tut_periodic_anim-p4c4865811d">
+   <rect x="248.46525" y="25.960998" width="167.0526" height="60.23808" />
+  </clipPath>
+  <clipPath id="tut_periodic_anim-pa1ca19fa5b">
+   <rect x="248.46525" y="123.757158" width="167.0526" height="25.58304" />
+  </clipPath>
+  <clipPath id="tut_periodic_anim-p3a14f7e81f">
+   <rect x="30.66525" y="207.400998" width="167.0526" height="60.23808" />
+  </clipPath>
+  <clipPath id="tut_periodic_anim-pcaa705abe1">
+   <rect x="30.66525" y="305.197158" width="167.0526" height="25.58304" />
+  </clipPath>
+  <clipPath id="tut_periodic_anim-p6d84047795">
+   <rect x="248.46525" y="207.400998" width="167.0526" height="60.23808" />
+  </clipPath>
+  <clipPath id="tut_periodic_anim-pe99544c7fd">
+   <rect x="248.46525" y="305.197158" width="167.0526" height="25.58304" />
+  </clipPath>
+ </defs>
+</svg>

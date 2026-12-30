@@ -1,0 +1,67 @@
+// Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+#import "/WaterWaveDocs/manual.typ": *
+#pagebreak(weak: true)
+
+= Harmonic Balance, native Taylor jets and Hill stability <hbm>
+
+When a periodic orbit or a time-periodic partial differential equation breather is analytic in time, a truncated real Fourier series achieves geometric convergence in the harmonic count $H$ using far fewer unknowns than a piecewise time mesh. How many time samples are required so the Alternating Frequency--Time transform introduces zero polynomial aliasing, why does `WaveOrbits` pair `FFTW` with an exact generic-precision transform so high-order `ANM` traces forced and autonomous folds without manual quadratic recasting, and how does the frequency-domain Hill matrix recover exact Floquet exponents? This chapter answers all three questions, keeping our third promise from @overview.
+
+== Real Fourier projection and alias-free Alternating Frequency--Time transforms
+
+Represent a $T$-periodic trajectory $u(t) in bb(R)^d$ of fundamental angular frequency $omega = 2 pi / T$ by its real Fourier truncation of order $H gt.eq.slant 1$,
+
+$ u_H (t) = a_0 + sum_(k = 1)^H (a_k cos(k omega t) + b_k sin(k omega t)), $ <eq-hbm-series>
+
+with $a_0, a_k, b_k in bb(R)^d$ collected into the real vector $hat(u) in bb(R)^(d (2 H + 1))$ (#name("pack_hbm"), #name("unpack_hbm")). Differentiating @eq-hbm-series term by term and projecting the nonlinear differential equation $dot(u) = f(u, p, t)$ (with $T$-periodic explicit time dependence in the forced case, passed as physical time $t$ to user callbacks) onto the $2 H + 1$ real Fourier basis functions yields the Harmonic Balance algebraic system (@Cochelin2009; @Karkar2012, Section 3.2, pp. 44--47):
+
+$ -hat(f)_0 (hat(u), p) = 0, quad k omega b_k - hat(f)_(c, k) (hat(u), p) = 0, quad -k omega a_k - hat(f)_(s, k) (hat(u), p) = 0 quad (k = 1, dots, H). $ <eq-hbm-eqs>
+
+Rather than expanding polynomial products symbolically in frequency space (which becomes unwieldy for rational or non-polynomial wave nonlinearities), the Alternating Frequency--Time (AFT) algorithm evaluates $u_H (t_n)$ on $N_t$ equispaced physical times $t_n = n T / N_t$ ($n = 0, dots, N_t - 1$), computes $f(u_H (t_n), p, t_n)$ pointwise in time, and transforms back to the $2 H + 1$ retained Fourier modes (#name("hbm_to_time"), #name("time_to_hbm")).
+
+#theorem[
+  Suppose the vector field $f(u, p, t)$ is a polynomial of total degree at most $d_p gt.eq.slant 1$ in the state $u$ whose $T$-periodic time-dependent coefficients have Fourier bandwidth at most $B gt.eq.slant 0$ (so $B = 0$ for autonomous systems and for additive periodic forcing whose forcing harmonics do not exceed $d_p H$). If the uniform AFT sampling grid satisfies the Nyquist dealiasing threshold
+  $ N_t gt.eq.slant (d_p + 1) H + B + 1, $ <eq-aft-threshold>
+  then the discrete real Fourier transform of $f(u_H (t_n), p, t_n)$ on $N_t$ equispaced samples reproduces every exact continuous Fourier Galerkin coefficient $hat(f)_0, hat(f)_(c, k), hat(f)_(s, k)$ for $0 lt.eq.slant k lt.eq.slant H$ with zero aliasing error.
+] <thm-aft-dealiasing>
+
+#proof[
+  Write $u_H (t) = sum_(m = -H)^H c_m e^(i m omega t)$ in complex exponential form with $c_(-m) = overline(c)_m$. Because $f(u, p, t)$ has polynomial degree at most $d_p$ in $u$ and coefficient bandwidth at most $B$ in $omega t$, the composed $T$-periodic function $g(t) = f(u_H (t), p, t)$ is a trigonometric polynomial of degree at most $d_p H + B$, so its exact Fourier expansion is finite:
+  $ g(t) = sum_(q = -(d_p H + B))^(d_p H + B) hat(g)_q e^(i q omega t). $
+  Evaluating the discrete Fourier projection for a retained mode $k in {-H, dots, H\}$ on the uniform grid $theta_n = 2 pi n / N_t = omega t_n$ ($n = 0, dots, N_t - 1$) gives
+  $ frac(1, N_t) sum_(n = 0)^(N_t - 1) g(t_n) e^(-i k theta_n) = sum_(q = -(d_p H + B))^(d_p H + B) hat(g)_q (frac(1, N_t) sum_(n = 0)^(N_t - 1) e^(i (q - k) 2 pi n / N_t)). $
+  The inner geometric sum equals $1$ if $q - k$ is an integer multiple of $N_t$ and $0$ otherwise. For every $q in [-(d_p H + B), d_p H + B]$ and every retained index $k in [-H, H]$, the difference satisfies
+  $ |q - k| lt.eq.slant |q| + |k| lt.eq.slant d_p H + B + H = (d_p + 1) H + B. $
+  Under condition @eq-aft-threshold, we have $(d_p + 1) H + B lt.eq.slant N_t - 1 < N_t$, so the only multiple of $N_t$ attainable by $q - k$ is $q - k = 0$, i.e. $q = k$. Hence the discrete sum equals $hat(g)_k$ identically for every $|k| lt.eq.slant H$, proving exact equivalence between discrete AFT and continuous Fourier Galerkin projection.
+]
+
+In `WaveOrbits`, #name("HarmonicBalanceDiscretization") dispatches #name("hbm_to_time") and #name("time_to_hbm") to `FFTW.irfft` and `FFTW.rfft` whenever the state element type is `Float32` or `Float64`, and switches seamlessly to an exact generic real trigonometric transform whenever the element type is `Double64`, `BigFloat`, or `WaveContinuation.ContinuationJet`. Consequently, evaluating #name("hbm_residual") on a degree-$K$ `ContinuationJet` propagates exact truncated Taylor series through arbitrary nonlinearities without manual quadratic recasting (generalizing the quadratic-recast `ANM` framework of @Cochelin2009 and @Karkar2012, Chapters 4--5, pp. 55--84). On the forced Duffing oscillator $x'' + 2 zeta x' + x + alpha x^3 = F cos(omega t)$ with $zeta = 0.05$, $alpha = 1$, $F = 0.08$, and $H = 5$ harmonics, tracing the S-shaped frequency-response curve across both folds at $omega = #number("duffingFoldLow")$ and $omega = #number("duffingFoldHigh")$ uses #number("duffingAnmFactors") factorizations for order-18 `ANM` against #number("duffingPalcFactors") for `PALC` (a factor of #number("duffingFactorRatio") fewer factorizations while matching both fold frequencies within #number("duffingFoldDiff")), as summarized in @fig-hbm_duffing_breather and @tab-hbm-duffing.
+
+== Frequency-domain Hill stability and Floquet exponents
+
+Linearizing $dot(u) = f(u, p, t)$ around a converged $T$-periodic HBM solution $u_H (t)$ yields the $T$-periodic linear variational equation $dot(v) = A(t) v$, where $A(t) = f_u (u_H (t), p, t)$. By Floquet's theorem, each Floquet eigenvector of the monodromy matrix generates a Bloch solution $v(t) = e^(sigma t) w(t)$ with $w(t + T) = w(t)$ and Floquet exponent $sigma in bb(C)$, corresponding to the Floquet multiplier $mu = e^(sigma T)$ (while a non-semisimple multiplier produces generalized solutions with polynomial-in-$t$ prefactors; see @Lazarus2010, pp. 512--513; @Detroux2015; @Krack2019). Expanding the periodic eigenfunction $w(t)$ in the same real Fourier basis of order $H$ transforms $dot(w) + sigma w = A(t) w$ into a finite-dimensional real eigenvalue problem.
+
+#theorem[
+  Let $J_H in bb(R)^(d (2 H + 1) times d (2 H + 1))$ denote the Harmonic Balance state Jacobian $J_H = partial r_"HBM" / partial hat(u) = cal(D)_omega - cal(T)_A$, where $cal(D)_omega$ is the skew-symmetric block-diagonal harmonic differentiation matrix (mapping $(a_k, b_k) mapsto (k omega b_k, -k omega a_k)$) and $cal(T)_A$ is the block Toeplitz/Hankel Fourier convolution matrix of $A(t) = f_u (u_H (t), p, t)$. Then:
+  + The truncated Hill eigenvalue problem is
+    $ cal(H)_"Hill" hat(w) = -J_H hat(w) = sigma hat(w). $ <eq-hill-eig>
+  + On the exact infinite-dimensional operator, eigenvalues form vertically shifted Floquet ladders $sigma + i m omega$ ($m in bb(Z)$), each possessing a unique fundamental representative in the strip $-omega / 2 < "Im"(sigma) lt.eq.slant omega / 2$ with identical Floquet multiplier $mu = exp(sigma T)$. For an analytic $T$-periodic orbit, the $d$ fundamental exponents of @eq-hill-eig (selected on finite truncations by harmonic localization of their eigenvectors and deduplicated across ladder shifts modulo $i omega$) converge geometrically in $H$ to the exact Floquet exponents.
+  + For an autonomous periodic orbit whose discrete HBM residual is exact without aliasing (so $u_H$ solves the projected system with $dot(u)_H$ tangent to the time-shift family), differentiating the exact shift-invariant equation yields $J_H dot(hat(u))_H = 0$, giving a zero Floquet exponent $sigma = 0$ ($mu = 1$).
+] <thm-hill-floquet>
+
+#proof[
+  Substitute the Floquet eigenvector ansatz $v(t) = e^(sigma t) w(t)$ into $dot(v) = A(t) v$ and cancel the nonzero scalar factor $e^(sigma t)$ to obtain
+  $ dot(w)(t) + sigma w(t) = A(t) w(t) arrow.r.double (A(t) - frac(d, d t)) w(t) = sigma w(t). $
+  Projecting the $T$-periodic equation onto the real Fourier basis of order $H$ replaces $d / d t$ by the matrix $cal(D)_omega$ and multiplication by $A(t)$ by the Fourier convolution matrix $cal(T)_A$. Because the HBM residual in @eq-hbm-eqs is $r_"HBM" (hat(u)) = cal(D)_omega hat(u) - hat(f)(hat(u))$, its Fréchet derivative with respect to $hat(u)$ is $J_H = cal(D)_omega - cal(T)_A$. Therefore the projected operator $cal(T)_A - cal(D)_omega$ equals $-J_H$ identically, yielding @eq-hill-eig. Next, observe that if $(sigma, w(t))$ solves $dot(w) + sigma w = A(t) w$, then for any integer $m in bb(Z)$ the frequency-shifted pair $(sigma + i m omega, e^(-i m omega t) w(t))$ also satisfies
+  $ frac(d, d t) (e^(-i m omega t) w) + (sigma + i m omega) e^(-i m omega t) w = e^(-i m omega t) (dot(w) + sigma w) = A(t) (e^(-i m omega t) w), $
+  with identical Floquet multiplier $exp((sigma + i m omega) T) = exp(sigma T) exp(2 pi i m) = exp(sigma T)$. On a finite truncation of order $H$, genuine low-harmonic modes concentrate their eigenvector energy near $k = 0$ whereas spurious boundary modes induced by truncation concentrate near $|k| = H$; ranking candidate eigenpairs by low-harmonic eigenvector localization and deduplicating ladder shifts modulo $i omega$ (@Lazarus2010, pp. 512--513; using the mean Jacobian trace in scalar low-order truncations where real boundary modes can tie on central energy) isolates the $d$ fundamental exponents cleanly even when multiple real eigenvalues tie at $"Im"(sigma) = 0$. Finally, for an autonomous alias-free HBM problem, shifting time by $s$ leaves the discrete Fourier Galerkin equation $r_"HBM" (cal(R)_s hat(u)) = 0$ invariant identically, and differentiating with respect to $s$ at $s = 0$ yields $J_H (cal(D)_omega hat(u)) = 0$, so $hat(w) = cal(D)_omega hat(u)$ solves @eq-hill-eig with $sigma = 0$.
+]
+
+Because #name("hill_floquet_exponents") extracts the spectrum and eigenvectors of $-J_H$ in generic precision (preserving the sampling grid $N_t$ stored on #name("HBMSolution") so high-frequency time-dependent coefficients are not aliased), it works identically across `Float32`, `Float64`, `Double64`, and `BigFloat`. Cross-checking on the autonomous Van der Pol limit cycle at $mu = 1$ matches $exp(sigma_"Hill" T)$ against the periodic-QR Floquet multiplier of @collocation within #number("vdpHillVsQrDiff").
+
+== Time-periodic PDE breathers and matrix-free Krylov actions
+
+For spatially extended nonlinear wave equations such as the one-dimensional cubic Klein--Gordon equation $u_(t t) = u_(x x) - u + u^3$ discretized on a periodic spatial lattice (following the spatially extended PDE continuation setting of @HannesUecker2018), #name("PDEHarmonicBalanceProblem") couples a spatial linear operator $L_x$ with a temporal real Fourier basis of order $H$, transforming the second-order equation directly into $-k^2 omega^2 a_k = L_x a_k + hat(N)_(c, k) (u)$ (where $hat(N)_(c, k)$ and $hat(N)_(s, k)$ denote the $k$-th real cosine and sine Fourier projections of the spatial nonlinearity $N(u, p) = u^3$, and identically for sine modes $b_k$). Because the Jacobian action $v mapsto J_H v$ evaluates the spatial operator and one linearized AFT sweep without assembling a dense $(N_x (2 H + 1)) times (N_x (2 H + 1))$ matrix (at $O(N_x N_t log N_t)$ transform work in `Float32`/`Float64` via `FFTW` and $O(N_x H N_t)$ in generic precision, plus the cost of applying $L_x$), pairing #name("build_zero_problem") with `WaveContinuation.KrylovBordered` enables matrix-free continuation of spatially localized breathers and standing waves. As a compact, reproducible verification, @fig-hbm_duffing_breather and @tutorial-spectral-hbm solve the periodic eight-site discrete lattice with spacing $Delta x = 3$ (centered at $x_j in {-12, -9, dots, 9}$ with second-order central differences and $H = 5$ harmonics), cross-checking matrix-free Krylov steps directly against full dense elimination; continuum refinement simply increases $N_x$ and decreases $Delta x$ with the same constructor.
+
+#drawing("hbm_duffing_breather", placement: none, width: 100%, caption: [Left: forced Duffing frequency-response curve ($zeta = 0.05$, $alpha = 1$, $F = 0.08$, $H = 5$) traced across both saddle-node folds ($omega = #number("duffingFoldLow")$ and $#number("duffingFoldHigh")$) by `HBM` with `PALC` (#number("duffingPalcFactors") factorizations) and native-jet order-18 `ANM` (#number("duffingAnmFactors") factorizations, agreeing within #number("duffingFoldDiff")). Right: discrete eight-site ($Delta x = 3$, periodic nodes $x_j in {-12, -9, dots, 9}$) cubic Klein--Gordon breather $u(x, t)$ over one period computed by #name("PDEHarmonicBalanceProblem").]) <fig-hbm_duffing_breather>
+
+#figure(numbers-table("hbm_duffing_table"), kind: table, caption: [Comparison of `PALC` and order-18 native-jet `ANM` continuation across both folds of the forced Duffing oscillator ($zeta = 0.05$, $alpha = 1$, $F = 0.08$, $H = 5$).]) <tab-hbm-duffing>

@@ -1,0 +1,24 @@
+{
+  "orbits": [
+    ["u", "State vector along the orbit", "1"],
+    ["τ", "Normalized orbit coordinate in [0, 1]", "1"],
+    ["t", "Physical time or spatial travelling coordinate", "1"],
+    ["T", "Orbit period or truncated segment length", "1"],
+    ["p", "Active continuation parameter", "1"],
+    ["M", "Number of collocation subintervals", "1"],
+    ["m", "Gauss–Legendre collocation degree per interval", "1"],
+    ["h_j", "Width of the j-th subinterval", "1"],
+    ["Φ_j", "Condensed discrete transition matrix across interval j", "1"],
+    ["μ", "Floquet multiplier or variational scalar multiplier", "1"],
+    ["H", "Harmonic Balance truncation order", "1"],
+    ["ω", "Angular frequency 2π/T of a periodic orbit", "1"],
+    ["L", "Algebraic map length parameter of rational Chebyshev bases", "1"],
+    ["u_0", "Asymptotic hyperbolic equilibrium (distinct left and right limits for fronts)", "1"],
+    ["Q_u", "Orthonormal Schur basis of the unstable eigenspace", "1"],
+    ["Q_s", "Orthonormal Schur basis of the stable eigenspace", "1"],
+    ["R", "Linear phase-space reversing involution (R² = I)", "1"],
+    ["λ", "Artificial conservative unfolding parameter", "1"],
+    ["ψ", "Bounded adjoint or variational trajectory", "1"],
+    ["ξ_j", "Lin gap amplitude along the normalized bounded adjoint vector", "1"]
+  ]
+}

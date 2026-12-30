@@ -1,0 +1,1036 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 431.962319 349.450234" role="img" aria-label="The even branch R1 crosses the Belyakov transition at minus two. The odd branch R2 approaches from the saddle-focus side only, ending at minus 1.4. Shading identifies 2 measured sign changes of the Lin gap. The right panels compare the numerical KdV orbit with the exact profile and show the norm of its bounded adjoint." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="homoclinic_rev_kdv-figure_1">
+  <g id="homoclinic_rev_kdv-patch_1">
+   <path d="M 0 349.450234  L 431.962319 349.450234  L 431.962319 0  L 0 0  L 0 349.450234  z " fill="none" />
+  </g>
+  <g id="homoclinic_rev_kdv-axes_1">
+   <g id="homoclinic_rev_kdv-patch_2">
+    <path d="M 37.6 154.096703  L 213.046125 154.096703  L 213.046125 40.765703  L 37.6 40.765703  L 37.6 154.096703  z " fill="none" />
+   </g>
+   <g id="homoclinic_rev_kdv-matplotlib.axis_1">
+    <g id="homoclinic_rev_kdv-xtick_1">
+     <g id="homoclinic_rev_kdv-line2d_1">
+      <defs>
+       <path id="homoclinic_rev_kdv-m9d2646fa72" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="45.574824" y="154.096703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_1">
+      <g transform="translate(41.494824 166.180453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="homoclinic_rev_kdv-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="homoclinic_rev_kdv-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2212" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-33" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-xtick_2">
+     <g id="homoclinic_rev_kdv-line2d_2">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="83.550176" y="154.096703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_2">
+      <g transform="translate(79.470176 166.180453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="homoclinic_rev_kdv-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2212" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-xtick_3">
+     <g id="homoclinic_rev_kdv-line2d_3">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="121.525527" y="154.096703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_3">
+      <g transform="translate(117.445527 166.180453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="homoclinic_rev_kdv-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-xtick_4">
+     <g id="homoclinic_rev_kdv-line2d_4">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="159.500879" y="154.096703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_4">
+      <g transform="translate(157.620879 166.180453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="homoclinic_rev_kdv-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-xtick_5">
+     <g id="homoclinic_rev_kdv-line2d_5">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="197.476231" y="154.096703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_5">
+      <g transform="translate(195.596231 166.180453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-text_6">
+     <g transform="translate(101.923062 178.334672) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="homoclinic_rev_kdv-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineOI-50" d="M 1862 3674  C 1894 3859 1978 3968 2419 3968  C 2778 3968 3123 3853 3123 3322  C 3123 3226 3110 3117 3091 2995  C 2957 2304 2573 2022 1978 2022  C 1824 2022 1613 2035 1549 2054  L 1862 3674  z M 736 454  C 704 275 595 205 346 186  L 186 173  C 154 173 134 154 128 122  L 102 0  L 115 -13  C 339 -6 646 0 902 0  C 1146 0 1453 -6 1741 -13  L 1754 0  L 1779 122  C 1786 154 1766 173 1741 173  L 1517 186  C 1312 192 1222 243 1222 371  C 1222 397 1229 422 1235 454  L 1510 1869  C 1638 1824 1747 1805 1965 1805  C 3085 1805 3552 2566 3654 3110  C 3661 3168 3674 3238 3674 3309  C 3674 3693 3456 4186 2509 4186  C 2349 4186 1952 4128 1702 4128  C 1459 4128 1146 4134 922 4141  L 902 4128  L 877 3994  C 870 3968 883 3955 909 3955  L 1146 3942  C 1235 3936 1363 3885 1363 3731  C 1363 3712 1363 3693 1363 3674  L 736 454  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-50" transform="translate(0 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-61" transform="translate(54.099991 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-72" transform="translate(99.799988 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-61" transform="translate(136.999985 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6d" transform="translate(182.699982 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(261.699966 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-74" transform="translate(306.399963 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(337.999954 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-72" transform="translate(382.699951 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(419.899948 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(444.899933 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineOI-50" transform="translate(469.899918 0.59375)" />
+     </g>
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-matplotlib.axis_2">
+    <g id="homoclinic_rev_kdv-ytick_1">
+     <g id="homoclinic_rev_kdv-line2d_6">
+      <defs>
+       <path id="homoclinic_rev_kdv-mb32ab138d6" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-mb32ab138d6" x="37.6" y="143.923799" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_7">
+      <g transform="translate(21.9 146.715674) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="homoclinic_rev_kdv-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-31" transform="translate(0 0.203125)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(46.499985 0.203125)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-31" transform="translate(68.499969 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-ytick_2">
+     <g id="homoclinic_rev_kdv-line2d_7">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-mb32ab138d6" x="37.6" y="108.549303" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_8">
+      <g transform="translate(21.9 111.341178) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-31" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-ytick_3">
+     <g id="homoclinic_rev_kdv-line2d_8">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-mb32ab138d6" x="37.6" y="73.174807" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_9">
+      <g transform="translate(21.9 75.966682) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-31" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-33" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-text_10">
+     <g transform="translate(15.793437 107.200422) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="homoclinic_rev_kdv-LinLibertineO-43" d="M 2285 -64  C 2906 -64 3475 230 3910 800  C 3878 858 3834 896 3763 896  C 3309 397 2874 198 2278 198  C 1414 198 819 1171 819 2106  C 819 2656 960 3117 1197 3405  C 1517 3795 1888 3974 2221 3974  C 3104 3974 3456 3450 3622 2899  C 3699 2874 3757 2893 3834 2931  C 3802 3264 3757 3571 3693 3923  C 3366 3955 3078 4211 2291 4211  C 1747 4211 1293 4013 915 3667  C 486 3277 237 2650 237 1984  C 237 870 909 -64 2285 -64  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-43" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-72" transform="translate(64.599991 0)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(101.799988 0)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-73" transform="translate(146.499985 0)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-74" transform="translate(185.499969 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-line2d_9">
+    <path d="M 83.550176 154.096703  L 83.550176 40.765703  " clip-path="url(#homoclinic_rev_kdv-p1b16a193f2)" fill="none" stroke-dasharray="1.15,1.8975" stroke-dashoffset="0" stroke="#b66a19" stroke-width="1.15" />
+   </g>
+   <g id="homoclinic_rev_kdv-line2d_10">
+    <path d="M 45.574824 45.917112  L 49.372359 46.411391  L 53.169894 46.93097  L 56.967429 47.47744  L 60.764965 48.052511  L 64.5625 48.658019  L 68.360035 49.295939  L 72.15757 49.968397  L 75.955105 50.677682  L 79.75264 51.426261  L 83.550176 52.216797  L 87.347711 53.052165  L 91.145246 53.935475  L 94.942781 54.870091  L 98.740316 55.859657  L 102.537851 56.908131  L 106.335387 58.019808  L 110.132922 59.199362  L 113.930457 60.451889  L 117.727992 61.782948  L 121.525527 63.198619  L 125.323062 64.705567  L 129.120598 66.31111  L 132.918133 68.023309  L 136.715668 69.851064  L 140.513203 71.804232  L 144.310738 73.893771  L 148.108273 76.131909  L 151.905809 78.532348  L 155.703344 81.110521  L 159.500879 83.883907  L 163.298414 86.872422  L 167.095949 90.098931  L 170.893484 93.589894  L 174.69102 97.376221  L 178.488555 101.494423  L 182.28609 105.988166  L 186.083625 110.910465  L 189.88116 116.326817  L 193.678696 122.319862  L 197.476231 128.996545  L 201.273766 136.499657  L 205.071301 145.027479  " clip-path="url(#homoclinic_rev_kdv-p1b16a193f2)" fill="none" stroke="#17365d" stroke-width="1.22" stroke-linecap="square" />
+    <defs>
+     <path id="homoclinic_rev_kdv-m862c97be6a" d="M 0 1.8  C 0.477366 1.8 0.935244 1.610341 1.272792 1.272792  C 1.610341 0.935244 1.8 0.477366 1.8 0  C 1.8 -0.477366 1.610341 -0.935244 1.272792 -1.272792  C 0.935244 -1.610341 0.477366 -1.8 0 -1.8  C -0.477366 -1.8 -0.935244 -1.610341 -1.272792 -1.272792  C -1.610341 -0.935244 -1.8 -0.477366 -1.8 0  C -1.8 0.477366 -1.610341 0.935244 -1.272792 1.272792  C -0.935244 1.610341 -0.477366 1.8 0 1.8  z " stroke-width="0.85" />
+    </defs>
+    <g clip-path="url(#homoclinic_rev_kdv-p1b16a193f2)">
+     <use xlink:href="#homoclinic_rev_kdv-m862c97be6a" x="45.574824" y="45.917112" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#homoclinic_rev_kdv-m862c97be6a" x="64.5625" y="48.658019" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#homoclinic_rev_kdv-m862c97be6a" x="83.550176" y="52.216797" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#homoclinic_rev_kdv-m862c97be6a" x="102.537851" y="56.908131" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#homoclinic_rev_kdv-m862c97be6a" x="121.525527" y="63.198619" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#homoclinic_rev_kdv-m862c97be6a" x="140.513203" y="71.804232" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#homoclinic_rev_kdv-m862c97be6a" x="159.500879" y="83.883907" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#homoclinic_rev_kdv-m862c97be6a" x="178.488555" y="101.494423" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#homoclinic_rev_kdv-m862c97be6a" x="197.476231" y="128.996545" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-line2d_11">
+    <path d="M 106.335387 58.030638  L 110.132922 59.22417  L 113.930457 60.501423  L 117.727992 61.870277  L 121.525527 63.342778  L 125.323062 64.934115  L 129.120598 66.657787  L 132.918133 68.528603  L 136.715668 70.567279  L 140.513203 72.78777  L 144.310738 75.217813  L 148.108273 77.875338  L 151.905809 80.78966  L 155.703344 83.983782  L 159.500879 87.491673  L 163.298414 91.339279  L 167.095949 95.567912  L 170.893484 100.214422  L 174.69102 105.320086  L 178.488555 110.937556  L 182.28609 117.114161  L 186.083625 123.92121  L 189.88116 131.432274  L 193.678696 139.73553  L 197.476231 148.945294  " clip-path="url(#homoclinic_rev_kdv-p1b16a193f2)" fill="none" stroke-dasharray="6.1,2.44" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.22" />
+    <defs>
+     <path id="homoclinic_rev_kdv-m8dec2e65a1" d="M -1.8 1.8  L 1.8 1.8  L 1.8 -1.8  L -1.8 -1.8  z " stroke-width="0.85" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#homoclinic_rev_kdv-p1b16a193f2)">
+     <use xlink:href="#homoclinic_rev_kdv-m8dec2e65a1" x="106.335387" y="58.030638" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#homoclinic_rev_kdv-m8dec2e65a1" x="117.727992" y="61.870277" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#homoclinic_rev_kdv-m8dec2e65a1" x="129.120598" y="66.657787" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#homoclinic_rev_kdv-m8dec2e65a1" x="140.513203" y="72.78777" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#homoclinic_rev_kdv-m8dec2e65a1" x="151.905809" y="80.78966" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#homoclinic_rev_kdv-m8dec2e65a1" x="163.298414" y="91.339279" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#homoclinic_rev_kdv-m8dec2e65a1" x="174.69102" y="105.320086" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#homoclinic_rev_kdv-m8dec2e65a1" x="186.083625" y="123.92121" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#homoclinic_rev_kdv-m8dec2e65a1" x="197.476231" y="148.945294" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-patch_3">
+    <path d="M 37.6 154.096703  L 37.6 40.765703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="homoclinic_rev_kdv-patch_4">
+    <path d="M 37.6 154.096703  L 213.046125 154.096703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="homoclinic_rev_kdv-text_11">
+    <g transform="translate(37.6 11.765703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="homoclinic_rev_kdv-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+      <path id="homoclinic_rev_kdv-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      <path id="homoclinic_rev_kdv-LinLibertineO-52" d="M 1741 3955  C 2131 3955 2592 3814 2592 3059  C 2592 2259 2138 2080 1517 2080  L 1210 2080  L 1210 3546  C 1210 3731 1286 3955 1741 3955  z M 1210 781  L 1210 1862  C 1747 1862 1862 1766 1958 1619  L 2643 506  C 2822 205 3104 -64 3488 -64  C 3584 -64 3693 -51 3757 -19  C 3776 19 3776 83 3750 134  C 3462 134 3302 346 3136 627  L 2330 1971  C 2605 2061 3181 2394 3181 3066  C 3181 3386 3072 3648 2842 3866  C 2534 4154 2138 4173 1734 4173  C 1434 4173 1165 4128 934 4128  C 710 4128 410 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 691 0 941 0  C 1178 0 1485 -6 1766 -13  C 1805 26 1805 160 1766 198  C 1318 218 1210 250 1210 781  z " transform="scale(0.015625)" />
+      <path id="homoclinic_rev_kdv-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+      <path id="homoclinic_rev_kdv-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+      <path id="homoclinic_rev_kdv-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+      <path id="homoclinic_rev_kdv-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+      <path id="homoclinic_rev_kdv-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+      <path id="homoclinic_rev_kdv-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+      <path id="homoclinic_rev_kdv-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-28" transform="translate(0 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-61" transform="translate(29.799988 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-29" transform="translate(75.499985 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(105.299973 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(130.299957 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-52" transform="translate(155.299942 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(213.999939 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-76" transform="translate(258.699936 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(308.399933 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-72" transform="translate(353.09993 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-73" transform="translate(390.299927 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-69" transform="translate(429.299911 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-62" transform="translate(456.399902 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6c" transform="translate(505.69989 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(532.099884 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(576.799881 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-77" transform="translate(601.799866 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-61" transform="translate(676.499847 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-76" transform="translate(722.199844 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(771.899841 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-73" transform="translate(816.599838 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(855.599823 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6e" transform="translate(880.599808 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(934.799805 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-61" transform="translate(979.499802 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-72" transform="translate(1025.199799 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(1062.399796 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineOI-50" transform="translate(1087.39978 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-3d" transform="translate(1152.959772 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2212" transform="translate(1223.619754 0.203125)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-32" transform="translate(1278.619739 0.203125)" />
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-legend_1">
+    <g id="homoclinic_rev_kdv-line2d_12">
+     <path d="M 65.243062 28.512393  L 71.643062 28.512393  L 78.043062 28.512393  " fill="none" stroke="#17365d" stroke-width="1.22" stroke-linecap="square" />
+     <g>
+      <use xlink:href="#homoclinic_rev_kdv-m862c97be6a" x="71.643062" y="28.512393" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-text_12">
+     <g transform="translate(81.643062 31.312393) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="homoclinic_rev_kdv-LinLibertineOI-52" d="M 2438 3968  C 2758 3968 3130 3853 3130 3334  C 3130 3251 3123 3162 3104 3059  C 2950 2259 2451 2080 1856 2080  L 1549 2080  L 1862 3674  C 1894 3859 2003 3968 2438 3968  z M 2477 4186  C 2323 4186 1939 4128 1696 4128  C 1453 4128 1210 4134 922 4141  L 902 4128  L 877 3994  C 870 3968 883 3955 909 3955  L 1146 3942  C 1235 3936 1363 3885 1363 3731  C 1363 3712 1363 3693 1363 3674  L 736 461  C 704 282 608 205 346 186  L 186 173  C 154 173 134 154 128 122  L 102 0  L 115 -13  C 403 -6 653 0 896 0  C 1139 0 1389 -6 1677 -13  L 1696 0  L 1715 122  C 1722 154 1702 173 1677 173  L 1517 186  C 1312 198 1222 243 1222 378  C 1222 397 1229 429 1235 461  L 1510 1862  C 2022 1862 2131 1766 2195 1619  L 2630 506  C 2752 205 2963 -64 3334 -64  C 3424 -64 3533 -51 3603 -19  L 3622 134  C 3347 134 3238 352 3130 627  L 2618 1971  C 2899 2061 3514 2394 3648 3066  C 3661 3149 3674 3226 3674 3302  C 3674 3520 3603 3699 3475 3866  C 3238 4154 2861 4186 2477 4186  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineOI-52" transform="translate(0 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-31" transform="translate(55.499985 -12.578125) scale(0.7)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(90.245287 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-63" transform="translate(115.245271 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-72" transform="translate(158.045259 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(195.245256 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-73" transform="translate(245.64525 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-73" transform="translate(284.645235 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(323.645219 0.59375)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-73" transform="translate(368.345216 0.59375)" />
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-line2d_13">
+     <path d="M 122.683062 28.512393  L 129.083062 28.512393  L 135.483062 28.512393  " fill="none" stroke-dasharray="6.1,2.44" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.22" />
+     <g>
+      <use xlink:href="#homoclinic_rev_kdv-m8dec2e65a1" x="129.083062" y="28.512393" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-text_13">
+     <g transform="translate(139.083062 31.312393) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="homoclinic_rev_kdv-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineOI-52" transform="translate(0 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-32" transform="translate(55.499985 -12.96875) scale(0.7)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(90.245287 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-61" transform="translate(115.245271 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-70" transform="translate(160.945268 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-70" transform="translate(212.845262 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-72" transform="translate(264.745256 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(301.945253 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-61" transform="translate(352.345247 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-63" transform="translate(398.045244 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-68" transform="translate(440.845232 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(494.645219 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-73" transform="translate(539.345216 0.203125)" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="homoclinic_rev_kdv-axes_2">
+   <g id="homoclinic_rev_kdv-patch_5">
+    <path d="M 251.476194 154.096703  L 426.922319 154.096703  L 426.922319 40.765703  L 251.476194 40.765703  L 251.476194 154.096703  z " fill="none" />
+   </g>
+   <g id="homoclinic_rev_kdv-matplotlib.axis_3">
+    <g id="homoclinic_rev_kdv-xtick_6">
+     <g id="homoclinic_rev_kdv-line2d_14">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="259.451018" y="154.096703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_14">
+      <g transform="translate(252.651018 166.180453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="homoclinic_rev_kdv-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-35" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-xtick_7">
+     <g id="homoclinic_rev_kdv-line2d_15">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="299.325138" y="154.096703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_15">
+      <g transform="translate(292.525138 166.180453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-32" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-xtick_8">
+     <g id="homoclinic_rev_kdv-line2d_16">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="339.199257" y="154.096703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_16">
+      <g transform="translate(334.599257 166.180453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-xtick_9">
+     <g id="homoclinic_rev_kdv-line2d_17">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="379.073376" y="154.096703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_17">
+      <g transform="translate(374.473376 166.180453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-xtick_10">
+     <g id="homoclinic_rev_kdv-line2d_18">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="418.947495" y="154.096703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_18">
+      <g transform="translate(414.347495 166.180453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-35" transform="translate(0 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-text_19">
+     <g transform="translate(319.759257 178.334672) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="homoclinic_rev_kdv-LinLibertineOI-78" d="M 1376 1978  L 1600 1344  L 1005 467  C 934 365 870 346 826 346  C 774 346 704 358 653 384  C 595 410 531 422 467 422  C 326 422 224 320 224 179  C 224 13 448 -64 595 -64  C 813 -64 966 32 1248 435  L 1690 1069  L 1939 294  C 2016 38 2086 -64 2304 -64  C 2528 -64 2810 58 3008 390  C 2982 448 2925 499 2854 512  C 2688 301 2605 250 2534 250  C 2477 250 2432 326 2381 486  L 2035 1517  L 2522 2234  C 2618 2381 2778 2406 2822 2406  C 2874 2406 2957 2387 3014 2342  C 3059 2304 3162 2278 3226 2278  C 3315 2278 3430 2406 3430 2554  C 3430 2714 3258 2810 3110 2810  C 2790 2810 2579 2694 2266 2246  L 1946 1786  L 1766 2349  C 1658 2682 1587 2810 1427 2810  C 1274 2810 806 2541 582 2374  C 589 2304 614 2227 666 2176  C 742 2214 954 2317 1082 2317  C 1165 2317 1229 2298 1261 2246  C 1293 2195 1331 2086 1376 1978  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-matplotlib.axis_4">
+    <g id="homoclinic_rev_kdv-ytick_4">
+     <g id="homoclinic_rev_kdv-line2d_19">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-mb32ab138d6" x="251.476194" y="148.945294" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_20">
+      <g transform="translate(241.216194 151.737169) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-ytick_5">
+     <g id="homoclinic_rev_kdv-line2d_20">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-mb32ab138d6" x="251.476194" y="96.362153" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_21">
+      <g transform="translate(241.216194 99.154028) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-35" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-ytick_6">
+     <g id="homoclinic_rev_kdv-line2d_21">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-mb32ab138d6" x="251.476194" y="43.779011" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_22">
+      <g transform="translate(237.536194 46.570886) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-31" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-text_23">
+     <g transform="translate(231.429632 113.496203) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="homoclinic_rev_kdv-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineOI-72" d="M 1414 1824  L 1466 2048  C 1523 2298 1574 2515 1574 2624  C 1574 2726 1523 2790 1440 2790  C 1235 2790 973 2746 672 2707  C 627 2656 640 2586 678 2528  L 934 2509  C 1011 2502 1050 2445 1050 2381  C 1050 2317 1050 2234 1005 2054  L 646 461  C 621 320 570 211 570 109  C 570 0 627 -64 813 -64  C 1037 -64 1043 211 1101 461  L 1293 1210  C 1600 1766 1958 2362 2106 2362  C 2170 2362 2202 2330 2240 2285  C 2285 2234 2368 2150 2458 2150  C 2630 2150 2746 2336 2746 2509  C 2746 2643 2650 2810 2413 2810  C 2093 2810 1722 2413 1440 1818  L 1414 1824  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-50" transform="translate(0 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-72" transform="translate(54.099991 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(91.299988 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-66" transform="translate(141.699982 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-69" transform="translate(172.699966 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6c" transform="translate(199.799957 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(226.199951 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(270.899948 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(295.899933 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineOI-72" transform="translate(320.899918 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-line2d_22">
+    <path d="M 259.451018 148.945294  L 309.534984 148.835795  L 313.731116 148.594823  L 316.18067 148.25478  L 318.147592 147.756289  L 319.685449 147.128934  L 321.014587 146.329  L 322.135004 145.391384  L 323.249609 144.133437  L 324.155494 142.799632  L 325.001999 141.234124  L 325.974501 138.963334  L 326.813769 136.507856  L 327.660273 133.470575  L 328.632776 129.158121  L 329.680764 123.359827  L 330.801181 115.662639  L 331.889002 106.618029  L 333.218139 93.620889  L 336.964234 55.224485  L 337.803502 49.687232  L 338.293372 47.528097  L 338.776005 46.271684  L 339.132639 45.925916  L 339.265875 45.925916  L 339.413789 46.008362  L 339.622509 46.271684  L 340.105142 47.528097  L 340.595012 49.687232  L 341.192963 53.416976  L 342.072063 60.699322  L 343.401201 74.303039  L 346.268196 104.406153  L 347.597333 115.662639  L 348.71775 123.359827  L 349.898973 129.806209  L 350.946961 134.277039  L 351.826061 137.266447  L 352.913882 140.17691  L 354.034299 142.444875  L 355.148905 144.133437  L 356.05479 145.183348  L 357.142611 146.150257  L 358.471748 147.004314  L 359.800885 147.59915  L 361.580059 148.121609  L 363.546981 148.467298  L 366.446572 148.731252  L 371.031935 148.885293  L 381.067082 148.941589  L 418.947495 148.945294  L 418.947495 148.945294  " clip-path="url(#homoclinic_rev_kdv-p85bbf59e9b)" fill="none" stroke="#17365d" stroke-width="1.5" stroke-linecap="square" />
+   </g>
+   <g id="homoclinic_rev_kdv-line2d_23">
+    <defs>
+     <path id="homoclinic_rev_kdv-m4e2dfd6edb" d="M 0 1.8  C 0.477366 1.8 0.935244 1.610341 1.272792 1.272792  C 1.610341 0.935244 1.8 0.477366 1.8 0  C 1.8 -0.477366 1.610341 -0.935244 1.272792 -1.272792  C 0.935244 -1.610341 0.477366 -1.8 0 -1.8  C -0.477366 -1.8 -0.935244 -1.610341 -1.272792 -1.272792  C -1.610341 -0.935244 -1.8 -0.477366 -1.8 0  C -1.8 0.477366 -1.610341 0.935244 -1.272792 1.272792  C -0.935244 1.610341 -0.477366 1.8 0 1.8  z " stroke-width="0.9" />
+    </defs>
+    <g clip-path="url(#homoclinic_rev_kdv-p85bbf59e9b)">
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="259.451018" y="148.945294" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="267.00259" y="148.945293" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="274.286061" y="148.945288" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="281.979735" y="148.945242" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="289.356608" y="148.944889" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="296.733481" y="148.942156" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="304.427155" y="148.918751" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="311.710626" y="148.745103" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="319.262197" y="147.32865" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="326.813769" y="136.507856" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="334.09724" y="84.178903" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="341.790914" y="58.171841" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="349.167787" y="126.007033" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="356.54466" y="145.653843" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="364.238334" y="148.550589" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="371.521804" y="148.892918" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="379.073376" y="148.938852" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="386.624948" y="148.944502" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="393.908418" y="148.945189" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="401.602093" y="148.945282" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="408.978966" y="148.945293" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="416.355839" y="148.945294" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-patch_6">
+    <path d="M 251.476194 154.096703  L 251.476194 40.765703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="homoclinic_rev_kdv-patch_7">
+    <path d="M 251.476194 154.096703  L 426.922319 154.096703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="homoclinic_rev_kdv-text_24">
+    <g transform="translate(251.476194 11.765703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="homoclinic_rev_kdv-LinLibertineO-46" d="M 1811 2067  C 2355 2067 2374 1920 2394 1632  C 2432 1594 2566 1594 2605 1632  C 2598 1792 2592 1971 2592 2195  C 2592 2406 2598 2579 2605 2746  C 2566 2784 2432 2784 2394 2746  C 2374 2394 2355 2310 1811 2310  L 1216 2310  L 1216 3462  C 1216 3808 1293 3872 1574 3872  L 1862 3872  C 2541 3872 2701 3616 2842 3174  C 2918 3174 2989 3187 3040 3206  C 3002 3469 2906 4083 2899 4134  C 2893 4147 2886 4154 2874 4154  C 2758 4128 2733 4128 2573 4128  L 941 4128  C 736 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 339 -6 659 0 947 0  C 1235 0 1549 -6 1773 -13  C 1811 26 1811 160 1773 198  C 1325 218 1216 250 1216 781  L 1216 2067  L 1811 2067  z " transform="scale(0.015625)" />
+      <path id="homoclinic_rev_kdv-LinLibertineO-2d" d="M 1734 1427  C 1818 1427 1907 1606 1907 1683  C 1907 1747 1882 1811 1818 1811  L 416 1811  C 339 1811 256 1664 256 1549  C 256 1485 294 1427 352 1427  L 1734 1427  z " transform="scale(0.015625)" />
+      <path id="homoclinic_rev_kdv-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+      <path id="homoclinic_rev_kdv-LinLibertineO-4b" d="M 1222 781  L 1222 1971  C 1434 1965 1619 1894 1754 1734  L 2758 467  C 2886 301 2976 128 2989 26  C 2989 6 2995 -13 3021 -13  C 3149 -6 3226 0 3366 0  C 3584 0 3802 -6 4013 -13  C 4051 26 4051 160 4013 198  C 3827 211 3642 230 3450 467  L 2048 2131  C 1997 2189 1965 2240 1965 2291  C 1965 2336 1971 2381 2189 2605  L 3130 3571  C 3424 3885 3680 3910 3936 3930  C 3974 3968 3974 4102 3936 4141  C 3738 4134 3533 4128 3328 4128  C 3091 4128 2842 4134 2605 4141  C 2566 4102 2566 3968 2605 3930  C 2835 3904 3053 3878 2784 3597  L 1728 2470  C 1587 2323 1446 2240 1222 2221  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1485 4134 1178 4128 947 4128  C 698 4128 410 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 410 -6 704 0 954 0  C 1197 0 1491 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  z " transform="scale(0.015625)" />
+      <path id="homoclinic_rev_kdv-LinLibertineO-56" d="M 2867 3930  C 3341 3898 3341 3725 3206 3379  L 2195 813  L 2163 813  L 1146 3418  C 998 3795 1037 3885 1472 3930  C 1510 3968 1510 4102 1472 4141  C 1216 4134 928 4128 698 4128  C 461 4128 243 4134 32 4141  C -6 4102 0 3968 38 3930  C 390 3898 435 3789 608 3347  L 1875 70  C 1914 -32 1958 -77 2022 -77  C 2093 -77 2138 -26 2176 70  L 3494 3334  C 3616 3635 3725 3885 4128 3930  C 4166 3968 4166 4102 4128 4141  C 3936 4134 3712 4128 3565 4128  C 3418 4128 3130 4134 2867 4141  C 2829 4102 2829 3968 2867 3930  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-28" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-62" transform="translate(29.799988 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-29" transform="translate(79.099976 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(108.899963 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(133.899948 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-46" transform="translate(158.899933 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-69" transform="translate(207.399918 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-66" transform="translate(234.499908 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-74" transform="translate(265.499893 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-68" transform="translate(297.099884 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2d" transform="translate(350.899872 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(384.69986 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-72" transform="translate(435.099854 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-64" transform="translate(472.29985 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(522.899841 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-72" transform="translate(567.599838 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(604.799835 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-4b" transform="translate(629.79982 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-64" transform="translate(693.499817 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-56" transform="translate(744.099808 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(809.299805 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(834.299789 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-72" transform="translate(884.699783 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-62" transform="translate(921.89978 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-69" transform="translate(971.199768 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-74" transform="translate(998.299759 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(1029.89975 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-66" transform="translate(1054.899734 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6c" transform="translate(1085.899719 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-69" transform="translate(1112.299713 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-70" transform="translate(1139.399704 0)" />
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-legend_2">
+    <g id="homoclinic_rev_kdv-line2d_24">
+     <path d="M 292.571757 28.559893  L 298.971757 28.559893  L 305.371757 28.559893  " fill="none" stroke="#17365d" stroke-width="1.5" stroke-linecap="square" />
+    </g>
+    <g id="homoclinic_rev_kdv-text_25">
+     <g transform="translate(308.971757 31.359893) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="homoclinic_rev_kdv-LinLibertineO-45" d="M 1798 2310  L 1216 2310  L 1216 3462  C 1216 3744 1293 3872 1638 3872  L 2118 3872  C 2598 3872 2701 3616 2842 3174  C 2918 3162 2989 3174 3053 3206  C 3021 3469 2925 4083 2912 4134  C 2912 4147 2906 4154 2886 4154  C 2778 4134 2726 4128 2573 4128  L 941 4128  C 742 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 352 -6 736 0 947 0  L 2323 0  C 2630 0 3142 -13 3142 -13  C 3232 307 3328 730 3379 1056  C 3309 1088 3238 1107 3155 1088  C 3027 627 2803 250 2317 250  L 1574 250  C 1306 250 1216 352 1216 653  L 1216 2067  L 1798 2067  C 2342 2067 2362 1920 2381 1632  C 2419 1594 2554 1594 2592 1632  C 2586 1798 2579 1971 2579 2195  C 2579 2374 2586 2592 2592 2746  C 2554 2784 2419 2784 2381 2746  C 2362 2394 2342 2310 1798 2310  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineO-78" d="M 1165 2291  C 1018 2502 1062 2515 1350 2547  C 1389 2586 1389 2720 1350 2758  C 1178 2752 896 2746 704 2746  C 512 2746 320 2752 154 2758  C 115 2720 115 2586 154 2547  C 371 2528 550 2419 730 2157  L 1286 1344  C 1312 1293 1312 1274 1293 1248  L 755 557  C 499 230 358 211 134 198  C 96 160 96 26 134 -13  C 262 -6 403 0 595 0  C 787 0 966 -6 1133 -13  C 1171 26 1171 160 1133 198  C 902 218 845 243 992 454  L 1395 1037  C 1446 1107 1466 1101 1510 1050  L 1882 538  C 2099 230 1997 218 1798 198  C 1760 160 1760 26 1798 -13  C 1990 -6 2202 0 2432 0  C 2675 0 2848 -6 3002 -13  C 3040 26 3040 160 3002 198  C 2707 218 2618 237 2362 602  L 1786 1414  C 1754 1446 1754 1472 1786 1510  L 2323 2195  C 2560 2496 2707 2528 2944 2547  C 2982 2586 2982 2720 2944 2758  C 2816 2752 2669 2746 2477 2746  C 2285 2746 2106 2752 1939 2758  C 1901 2720 1901 2586 1939 2547  C 2170 2522 2246 2496 2093 2285  L 1677 1702  C 1626 1638 1600 1638 1555 1715  L 1165 2291  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-45" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-78" transform="translate(55.699997 0)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-61" transform="translate(104.699982 0)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-63" transform="translate(150.399979 0)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-74" transform="translate(193.199966 0)" />
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-line2d_25">
+     <g>
+      <use xlink:href="#homoclinic_rev_kdv-m4e2dfd6edb" x="341.755507" y="28.559893" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" />
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-text_26">
+     <g transform="translate(351.755507 31.359893) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="homoclinic_rev_kdv-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-43" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(64.599991 0)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6d" transform="translate(114.999985 0)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-70" transform="translate(193.999969 0)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-75" transform="translate(245.899963 0)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-74" transform="translate(298.999954 0)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(330.599945 0)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-64" transform="translate(375.299942 0)" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="homoclinic_rev_kdv-axes_3">
+   <g id="homoclinic_rev_kdv-patch_8">
+    <path d="M 37.6 318.065703  L 213.046125 318.065703  L 213.046125 204.734703  L 37.6 204.734703  L 37.6 318.065703  z " fill="none" />
+   </g>
+   <g id="homoclinic_rev_kdv-patch_9">
+    <path d="M 48.528462 318.065703  L 49.513008 318.065703  L 49.513008 204.734703  L 48.528462 204.734703  z " clip-path="url(#homoclinic_rev_kdv-p25af115e55)" fill="#f1ebdd" />
+   </g>
+   <g id="homoclinic_rev_kdv-patch_10">
+    <path d="M 161.75127 318.065703  L 165.689455 318.065703  L 165.689455 204.734703  L 161.75127 204.734703  z " clip-path="url(#homoclinic_rev_kdv-p25af115e55)" fill="#f1ebdd" />
+   </g>
+   <g id="homoclinic_rev_kdv-line2d_26">
+    <path d="M 37.6 259.73603  L 213.046125 259.73603  " clip-path="url(#homoclinic_rev_kdv-p25af115e55)" fill="none" stroke="#c7cdd4" stroke-width="0.8" stroke-linecap="square" />
+   </g>
+   <g id="homoclinic_rev_kdv-matplotlib.axis_5">
+    <g id="homoclinic_rev_kdv-xtick_11">
+     <g id="homoclinic_rev_kdv-line2d_27">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="86.925762" y="318.065703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_27">
+      <g transform="translate(85.045762 330.149453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="homoclinic_rev_kdv-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-36" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-xtick_12">
+     <g id="homoclinic_rev_kdv-line2d_28">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="165.689455" y="318.065703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_28">
+      <g transform="translate(163.809455 330.149453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="homoclinic_rev_kdv-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-38" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-text_29">
+     <g transform="translate(99.358062 342.250234) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="homoclinic_rev_kdv-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineOI-54" d="M 1466 4128  C 1293 4128 1158 4186 1011 4211  C 928 3898 851 3712 710 3373  C 755 3341 845 3328 902 3328  C 1088 3750 1248 3878 1587 3878  L 2029 3878  C 2278 3878 2310 3808 2285 3629  L 1677 486  C 1638 307 1542 218 1280 192  L 1082 173  C 1056 147 1043 45 1069 -13  C 1357 -6 1587 0 1837 0  C 2080 0 2368 -6 2650 -13  C 2669 13 2688 141 2669 173  L 2451 192  C 2202 211 2131 288 2170 486  L 2778 3610  C 2822 3827 2906 3878 3123 3878  L 3469 3878  C 3802 3878 3898 3712 4006 3283  C 4070 3283 4122 3283 4198 3315  C 4128 3680 4109 3955 4128 4211  C 3917 4173 3827 4128 3603 4128  L 1466 4128  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-70" transform="translate(93.199982 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-61" transform="translate(145.099976 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-72" transform="translate(190.799973 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-61" transform="translate(227.999969 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-74" transform="translate(273.699966 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-69" transform="translate(305.299957 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(332.399948 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6e" transform="translate(382.799942 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(436.999939 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(461.999924 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineOI-54" transform="translate(486.999908 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-31" transform="translate(541.399902 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-matplotlib.axis_6">
+    <g id="homoclinic_rev_kdv-ytick_7">
+     <g id="homoclinic_rev_kdv-line2d_29">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-mb32ab138d6" x="37.6" y="317.405231" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_30">
+      <g transform="translate(17.5 320.197106) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="homoclinic_rev_kdv-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2212" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-34" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-ytick_8">
+     <g id="homoclinic_rev_kdv-line2d_30">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-mb32ab138d6" x="37.6" y="288.570631" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_31">
+      <g transform="translate(17.5 291.362506) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2212" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-32" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-ytick_9">
+     <g id="homoclinic_rev_kdv-line2d_31">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-mb32ab138d6" x="37.6" y="259.73603" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_32">
+      <g transform="translate(21.9 262.527905) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-ytick_10">
+     <g id="homoclinic_rev_kdv-line2d_32">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-mb32ab138d6" x="37.6" y="230.901429" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_33">
+      <g transform="translate(21.9 233.693304) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-text_34">
+     <g transform="translate(11.34 280.795203) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="homoclinic_rev_kdv-LinLibertineO-4c" d="M 954 0  L 2310 0  C 2490 0 3078 -13 3078 -13  C 3142 307 3206 723 3245 1056  C 3181 1082 3110 1094 3034 1088  C 2906 627 2669 250 1990 250  L 1587 250  C 1338 250 1222 371 1222 698  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1491 4134 1190 4128 947 4128  C 710 4128 416 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 736 0 954 0  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineOI-3be" d="M 448 762  C 448 339 691 -38 1530 -38  C 1862 -38 2080 -147 2080 -390  C 2080 -653 1792 -1203 1517 -1203  C 1126 -1203 1133 -1018 877 -1018  C 736 -1018 614 -1120 614 -1267  C 614 -1421 794 -1459 1024 -1459  C 1741 -1459 2272 -845 2272 -243  C 2272 173 1978 371 1549 371  C 1018 371 870 621 870 896  C 870 1235 1082 1798 1504 1990  C 1670 2035 1843 2067 2035 2067  C 2118 2067 2214 2054 2298 2054  C 2534 2054 2643 2234 2643 2349  C 2643 2432 2586 2483 2502 2483  C 2330 2483 2080 2291 1760 2291  C 1619 2291 1498 2381 1498 2598  C 1498 2822 1562 3110 2381 3706  C 2995 3898 3168 3987 3168 4173  C 3168 4250 3130 4288 3046 4288  C 2899 4288 2682 4147 2304 3866  C 2106 3782 2003 3782 1869 3782  C 1741 3782 1594 3878 1594 4134  C 1594 4166 1594 4275 1658 4467  L 1600 4467  C 1453 4403 1331 4275 1235 4134  L 1235 4064  C 1235 3693 1414 3590 1734 3590  C 1856 3590 1914 3597 2054 3635  C 1498 3264 1082 2950 1082 2522  C 1082 2317 1210 2227 1408 2150  C 621 1798 448 1133 448 762  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-4c" transform="translate(0 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-69" transform="translate(52.799988 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6e" transform="translate(79.899979 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(134.099976 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-67" transform="translate(159.09996 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-61" transform="translate(209.099945 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-70" transform="translate(254.799942 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(306.699936 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(331.699921 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineOI-3be" transform="translate(356.699905 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-31" transform="translate(395.799896 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-line2d_33">
+    <path d="M 45.574824 209.886112  L 46.55937 226.666306  L 47.543916 240.339213  L 48.528462 251.617062  L 49.513008 261.059923  L 50.497555 269.055657  L 51.482101 275.87966  L 52.466647 281.734852  L 53.451193 286.775779  L 54.435739 291.12343  L 55.420285 294.874681  L 59.35847 305.310381  L 63.296655 310.668997  L 67.234839 312.827889  L 71.173024 312.914294  L 75.111209 311.648372  L 79.049393 309.508186  L 82.987578 306.818882  L 86.925762 303.804934  L 90.863947 300.622572  L 94.802132 297.380779  L 98.740316 294.15533  L 102.678501 290.998411  L 106.616685 287.945334  L 110.55487 285.01929  L 114.493055 282.234753  L 118.431239 279.599944  L 122.369424 277.118613  L 126.307609 274.791346  L 130.245793 272.616518  L 134.183978 270.590987  L 138.122162 268.710612  L 142.060347 266.970613  L 145.998532 265.365846  L 149.936716 263.89099  L 153.874901 262.54068  L 157.813086 261.309599  L 161.75127 260.192537  L 165.689455 259.184424  L 169.627639 258.280348  L 173.565824 257.475559  L 177.504009 256.765462  L 181.442193 256.145607  L 185.380378 255.611666  L 189.318563 255.159418  L 193.256747 254.784725  L 197.194932 254.483504  L 201.133116 254.25171  L 205.071301 254.085312  " clip-path="url(#homoclinic_rev_kdv-p25af115e55)" fill="none" stroke="#17365d" stroke-width="1.4" stroke-linecap="square" />
+   </g>
+   <g id="homoclinic_rev_kdv-line2d_34">
+    <defs>
+     <path id="homoclinic_rev_kdv-m88ab40fb6b" d="M 0 1.425  C 0.377914 1.425 0.740401 1.274853 1.007627 1.007627  C 1.274853 0.740401 1.425 0.377914 1.425 0  C 1.425 -0.377914 1.274853 -0.740401 1.007627 -1.007627  C 0.740401 -1.274853 0.377914 -1.425 0 -1.425  C -0.377914 -1.425 -0.740401 -1.274853 -1.007627 -1.007627  C -1.274853 -0.740401 -1.425 -0.377914 -1.425 0  C -1.425 0.377914 -1.274853 0.740401 -1.007627 1.007627  C -0.740401 1.274853 -0.377914 1.425 0 1.425  z " stroke-width="0.8" />
+    </defs>
+    <g clip-path="url(#homoclinic_rev_kdv-p25af115e55)">
+     <use xlink:href="#homoclinic_rev_kdv-m88ab40fb6b" x="48.528462" y="251.617062" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.8" />
+     <use xlink:href="#homoclinic_rev_kdv-m88ab40fb6b" x="49.513008" y="261.059923" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.8" />
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-line2d_35">
+    <g clip-path="url(#homoclinic_rev_kdv-p25af115e55)">
+     <use xlink:href="#homoclinic_rev_kdv-m88ab40fb6b" x="161.75127" y="260.192537" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.8" />
+     <use xlink:href="#homoclinic_rev_kdv-m88ab40fb6b" x="165.689455" y="259.184424" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.8" />
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-patch_11">
+    <path d="M 37.6 318.065703  L 37.6 204.734703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="homoclinic_rev_kdv-patch_12">
+    <path d="M 37.6 318.065703  L 213.046125 318.065703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="homoclinic_rev_kdv-text_35">
+    <g transform="translate(37.6 197.734703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-28" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-63" transform="translate(29.799988 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-29" transform="translate(72.599976 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(102.399963 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(127.399948 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-53" transform="translate(152.399933 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-69" transform="translate(200.899918 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-67" transform="translate(227.999908 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6e" transform="translate(277.999893 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(332.19989 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-63" transform="translate(357.199875 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-68" transform="translate(399.999863 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-61" transform="translate(453.79985 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6e" transform="translate(499.499847 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-67" transform="translate(553.699844 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(603.699829 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-73" transform="translate(648.399826 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(687.399811 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(712.399796 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-66" transform="translate(762.799789 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(793.799774 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-74" transform="translate(818.799759 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-68" transform="translate(850.39975 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(904.199738 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(948.899734 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-4c" transform="translate(973.899719 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-69" transform="translate(1026.699707 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6e" transform="translate(1053.799698 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(1107.999695 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-67" transform="translate(1132.99968 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-61" transform="translate(1182.999664 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-70" transform="translate(1228.699661 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="homoclinic_rev_kdv-axes_4">
+   <g id="homoclinic_rev_kdv-patch_13">
+    <path d="M 251.476194 318.065703  L 426.922319 318.065703  L 426.922319 204.734703  L 251.476194 204.734703  L 251.476194 318.065703  z " fill="none" />
+   </g>
+   <g id="homoclinic_rev_kdv-matplotlib.axis_7">
+    <g id="homoclinic_rev_kdv-xtick_13">
+     <g id="homoclinic_rev_kdv-line2d_36">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="259.451018" y="318.065703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_36">
+      <g transform="translate(252.651018 330.149453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-35" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-xtick_14">
+     <g id="homoclinic_rev_kdv-line2d_37">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="299.325138" y="318.065703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_37">
+      <g transform="translate(292.525138 330.149453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-32" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-xtick_15">
+     <g id="homoclinic_rev_kdv-line2d_38">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="339.199257" y="318.065703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_38">
+      <g transform="translate(334.599257 330.149453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-xtick_16">
+     <g id="homoclinic_rev_kdv-line2d_39">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="379.073376" y="318.065703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_39">
+      <g transform="translate(374.473376 330.149453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-xtick_17">
+     <g id="homoclinic_rev_kdv-line2d_40">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-m9d2646fa72" x="418.947495" y="318.065703" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_40">
+      <g transform="translate(414.347495 330.149453) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-35" transform="translate(0 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-text_41">
+     <g transform="translate(319.759257 342.303672) scale(0.09 -0.09)" fill="#1c1c1c">
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-matplotlib.axis_8">
+    <g id="homoclinic_rev_kdv-ytick_11">
+     <g id="homoclinic_rev_kdv-line2d_41">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-mb32ab138d6" x="251.476194" y="312.914294" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_42">
+      <g transform="translate(241.216194 315.706169) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-ytick_12">
+     <g id="homoclinic_rev_kdv-line2d_42">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-mb32ab138d6" x="251.476194" y="275.506573" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_43">
+      <g transform="translate(241.216194 278.298448) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-ytick_13">
+     <g id="homoclinic_rev_kdv-line2d_43">
+      <g>
+       <use xlink:href="#homoclinic_rev_kdv-mb32ab138d6" x="251.476194" y="238.098852" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="homoclinic_rev_kdv-text_44">
+      <g transform="translate(241.216194 240.890727) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="homoclinic_rev_kdv-text_45">
+     <g transform="translate(235.056194 293.845203) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="homoclinic_rev_kdv-LinLibertineO-41" d="M 1683 1811  C 1542 1811 1498 1830 1517 1894  L 2176 3552  L 2214 3552  L 2816 1811  L 1683 1811  z M 992 506  L 1344 1434  C 1376 1517 1414 1542 1568 1542  L 2918 1542  L 3290 461  C 3360 237 3117 218 2816 198  C 2778 160 2778 26 2816 -13  C 3053 -6 3405 0 3654 0  C 3917 0 4160 -6 4384 -13  C 4422 26 4422 160 4384 198  C 4134 218 3917 237 3808 550  L 2490 4211  C 2394 4154 2221 4083 2138 4083  L 685 653  C 518 256 320 218 45 198  C 6 160 6 26 45 -13  C 211 -6 416 0 614 0  C 877 0 1197 -6 1434 -13  C 1472 26 1472 160 1434 198  C 1190 211 890 237 992 506  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineO-6a" d="M 634 3834  C 634 3667 787 3501 941 3501  C 1120 3501 1274 3667 1274 3808  C 1274 3962 1139 4141 966 4141  C 813 4141 634 3987 634 3834  z M 723 2029  L 723 486  C 723 -358 698 -1146 378 -1146  C 307 -1146 224 -1120 179 -1075  C 115 -1011 38 -909 -102 -909  C -173 -909 -307 -1037 -307 -1152  C -307 -1338 -77 -1427 45 -1427  C 179 -1427 512 -1408 749 -1210  C 1050 -966 1229 -506 1229 704  L 1229 2054  C 1229 2374 1254 2784 1254 2784  C 1254 2810 1222 2829 1171 2829  C 992 2758 736 2701 294 2643  C 282 2605 294 2502 307 2464  C 653 2432 723 2394 723 2029  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineO-2016" d="M 1286 -1306  L 1286 5491  L 1037 5491  L 1037 -1306  L 1286 -1306  z M 634 -1306  L 634 5491  L 384 5491  L 384 -1306  L 634 -1306  z " transform="scale(0.015625)" />
+       <path id="homoclinic_rev_kdv-LinLibertineOI-3c8" d="M 1920 109  C 1530 154 1395 480 1395 954  C 1395 1184 1427 1446 1472 1734  L 1658 2746  C 1664 2803 1626 2829 1562 2829  C 1370 2829 1235 2688 762 2592  L 749 2400  C 851 2426 909 2432 973 2432  C 1062 2432 1210 2419 1210 2259  C 1210 2240 1210 2221 1203 2202  L 1114 1683  C 1062 1395 1024 1120 1024 883  C 1024 333 1222 -51 1869 -64  C 1683 -742 1478 -1171 1350 -1389  L 1395 -1504  L 1830 -1306  C 2029 -826 2144 -109 2150 -64  C 2765 58 3238 595 3443 1094  L 3859 2125  C 3987 2432 4173 2573 4390 2790  L 4358 2803  C 4211 2758 4134 2746 4045 2746  C 4000 2746 3827 2765 3770 2790  C 3712 2618 3546 2170 3456 1946  L 3232 1402  C 2944 691 2630 250 2189 109  C 2381 1402 2886 3142 2995 3469  L 3334 4467  L 3040 4403  L 2854 4416  C 2438 2253 2150 960 1920 109  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-41" transform="translate(0 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-64" transform="translate(69.499985 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6a" transform="translate(120.099976 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(147.299973 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-69" transform="translate(197.699966 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6e" transform="translate(224.799957 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-74" transform="translate(278.999954 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(310.599945 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6e" transform="translate(335.59993 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(389.799927 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-72" transform="translate(440.199921 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6d" transform="translate(477.399918 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(556.399902 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(581.399887 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2016" transform="translate(606.399872 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineOI-3c8" transform="translate(634.19986 0.203125)" />
+      <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-2016" transform="translate(692.599854 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-FillBetweenPolyCollection_1">
+    <defs>
+     <path id="homoclinic_rev_kdv-m1969bdbf8c" d="M 259.451018 -36.53594  L 259.451018 -36.53594  L 259.517636 -36.53594  L 259.66555 -36.53594  L 259.87427 -36.53594  L 260.115587 -36.53594  L 260.356903 -36.53594  L 260.565624 -36.53594  L 260.713538 -36.53594  L 260.780156 -36.53594  L 260.846773 -36.53594  L 260.994688 -36.53594  L 261.203408 -36.53594  L 261.444724 -36.53594  L 261.686041 -36.53594  L 261.894761 -36.53594  L 262.042675 -36.53594  L 262.109293 -36.53594  L 262.175911 -36.53594  L 262.323825 -36.53594  L 262.532545 -36.53594  L 262.773862 -36.53594  L 263.015178 -36.53594  L 263.223898 -36.53594  L 263.371813 -36.53594  L 263.43843 -36.53594  L 263.505048 -36.53594  L 263.652962 -36.53594  L 263.861682 -36.53594  L 264.102999 -36.53594  L 264.344315 -36.53594  L 264.553036 -36.53594  L 264.70095 -36.53594  L 264.767568 -36.53594  L 264.834185 -36.53594  L 264.982099 -36.53594  L 265.19082 -36.53594  L 265.432136 -36.53594  L 265.673453 -36.53594  L 265.882173 -36.53594  L 266.030087 -36.53594  L 266.096705 -36.53594  L 266.163323 -36.53594  L 266.311237 -36.53594  L 266.519957 -36.53594  L 266.761274 -36.53594  L 267.00259 -36.53594  L 267.21131 -36.53594  L 267.359224 -36.53594  L 267.425842 -36.53594  L 267.49246 -36.53594  L 267.640374 -36.53594  L 267.849094 -36.53594  L 268.090411 -36.53594  L 268.331727 -36.53594  L 268.540448 -36.53594  L 268.688362 -36.53594  L 268.754979 -36.53594  L 268.821597 -36.53594  L 268.969511 -36.53594  L 269.178232 -36.53594  L 269.419548 -36.53594  L 269.660865 -36.53594  L 269.869585 -36.53594  L 270.017499 -36.53594  L 270.084117 -36.53594  L 270.150734 -36.53594  L 270.298649 -36.53594  L 270.507369 -36.53594  L 270.748685 -36.53594  L 270.990002 -36.53594  L 271.198722 -36.53594  L 271.346636 -36.53594  L 271.413254 -36.53594  L 271.479872 -36.53594  L 271.627786 -36.53594  L 271.836506 -36.53594  L 272.077823 -36.53594  L 272.319139 -36.53594  L 272.52786 -36.53594  L 272.675774 -36.53594  L 272.742391 -36.53594  L 272.809009 -36.53594  L 272.956923 -36.53594  L 273.165644 -36.53594  L 273.40696 -36.53594  L 273.648277 -36.53594  L 273.856997 -36.53594  L 274.004911 -36.53594  L 274.071529 -36.53594  L 274.138146 -36.53594  L 274.286061 -36.53594  L 274.494781 -36.53594  L 274.736097 -36.53594  L 274.977414 -36.53594  L 275.186134 -36.53594  L 275.334048 -36.53594  L 275.400666 -36.53594  L 275.467284 -36.53594  L 275.615198 -36.53594  L 275.823918 -36.53594  L 276.065235 -36.53594  L 276.306551 -36.53594  L 276.515271 -36.53594  L 276.663186 -36.53594  L 276.729803 -36.53594  L 276.796421 -36.53594  L 276.944335 -36.53594  L 277.153056 -36.53594  L 277.394372 -36.53594  L 277.635688 -36.53594  L 277.844409 -36.53594  L 277.992323 -36.53594  L 278.058941 -36.53594  L 278.125558 -36.53594  L 278.273473 -36.53594  L 278.482193 -36.53594  L 278.723509 -36.53594  L 278.964826 -36.53594  L 279.173546 -36.53594  L 279.32146 -36.53594  L 279.388078 -36.53594  L 279.454696 -36.53594  L 279.60261 -36.53594  L 279.81133 -36.53594  L 280.052647 -36.53594  L 280.293963 -36.53594  L 280.502683 -36.53594  L 280.650598 -36.53594  L 280.717215 -36.53594  L 280.783833 -36.53594  L 280.931747 -36.53594  L 281.140467 -36.53594  L 281.381784 -36.53594  L 281.6231 -36.53594  L 281.831821 -36.53594  L 281.979735 -36.53594  L 282.046353 -36.53594  L 282.11297 -36.53594  L 282.260884 -36.53594  L 282.469605 -36.53594  L 282.710921 -36.53594  L 282.952238 -36.53594  L 283.160958 -36.53594  L 283.308872 -36.53594  L 283.37549 -36.53594  L 283.442108 -36.53594  L 283.590022 -36.53594  L 283.798742 -36.53594  L 284.040059 -36.53594  L 284.281375 -36.53594  L 284.490095 -36.53594  L 284.63801 -36.53594  L 284.704627 -36.53594  L 284.771245 -36.53594  L 284.919159 -36.53594  L 285.127879 -36.53594  L 285.369196 -36.53594  L 285.610512 -36.53594  L 285.819233 -36.53594  L 285.967147 -36.53594  L 286.033765 -36.53594  L 286.100382 -36.53594  L 286.248296 -36.53594  L 286.457017 -36.53594  L 286.698333 -36.53594  L 286.93965 -36.53594  L 287.14837 -36.53594  L 287.296284 -36.53594  L 287.362902 -36.53594  L 287.42952 -36.53594  L 287.577434 -36.53594  L 287.786154 -36.53594  L 288.02747 -36.53594  L 288.268787 -36.53594  L 288.477507 -36.53594  L 288.625421 -36.53594  L 288.692039 -36.53594  L 288.758657 -36.53594  L 288.906571 -36.53594  L 289.115291 -36.53594  L 289.356608 -36.53594  L 289.597924 -36.53594  L 289.806645 -36.53594  L 289.954559 -36.53594  L 290.021176 -36.53594  L 290.087794 -36.53594  L 290.235708 -36.53594  L 290.444429 -36.53594  L 290.685745 -36.53594  L 290.927062 -36.53594  L 291.135782 -36.53594  L 291.283696 -36.53594  L 291.350314 -36.53594  L 291.416931 -36.53594  L 291.564846 -36.53594  L 291.773566 -36.53594  L 292.014882 -36.53594  L 292.256199 -36.53594  L 292.464919 -36.53594  L 292.612833 -36.53594  L 292.679451 -36.53594  L 292.746069 -36.53594  L 292.893983 -36.53594  L 293.102703 -36.53594  L 293.34402 -36.53594  L 293.585336 -36.53594  L 293.794056 -36.53594  L 293.941971 -36.53594  L 294.008588 -36.53594  L 294.075206 -36.53594  L 294.22312 -36.53594  L 294.431841 -36.53594  L 294.673157 -36.53594  L 294.914474 -36.53594  L 295.123194 -36.53594  L 295.271108 -36.53594  L 295.337726 -36.53594  L 295.404343 -36.53594  L 295.552258 -36.53594  L 295.760978 -36.53594  L 296.002294 -36.53594  L 296.243611 -36.53594  L 296.452331 -36.53594  L 296.600245 -36.53594  L 296.666863 -36.53594  L 296.733481 -36.53594  L 296.881395 -36.53594  L 297.090115 -36.53594  L 297.331432 -36.53594  L 297.572748 -36.53594  L 297.781468 -36.53594  L 297.929383 -36.53594  L 297.996 -36.53594  L 298.062618 -36.53594  L 298.210532 -36.53594  L 298.419252 -36.53594  L 298.660569 -36.53594  L 298.901885 -36.53594  L 299.110606 -36.53594  L 299.25852 -36.53594  L 299.325138 -36.53594  L 299.391755 -36.53594  L 299.539669 -36.53594  L 299.74839 -36.53594  L 299.989706 -36.53594  L 300.231023 -36.53594  L 300.439743 -36.53594  L 300.587657 -36.53594  L 300.654275 -36.53594  L 300.720893 -36.53594  L 300.868807 -36.53594  L 301.077527 -36.53594  L 301.318844 -36.53594  L 301.56016 -36.53594  L 301.76888 -36.53594  L 301.916795 -36.53594  L 301.983412 -36.53594  L 302.05003 -36.53594  L 302.197944 -36.53594  L 302.406664 -36.53594  L 302.647981 -36.53594  L 302.889297 -36.53594  L 303.098018 -36.53594  L 303.245932 -36.53594  L 303.31255 -36.53594  L 303.379167 -36.53594  L 303.527081 -36.53594  L 303.735802 -36.53594  L 303.977118 -36.53594  L 304.218435 -36.53594  L 304.427155 -36.53594  L 304.575069 -36.53594  L 304.641687 -36.53594  L 304.708305 -36.53594  L 304.856219 -36.53594  L 305.064939 -36.53594  L 305.306256 -36.53594  L 305.547572 -36.53594  L 305.756292 -36.53594  L 305.904206 -36.53594  L 305.970824 -36.53594  L 306.037442 -36.53594  L 306.185356 -36.53594  L 306.394076 -36.53594  L 306.635393 -36.53594  L 306.876709 -36.53594  L 307.08543 -36.53594  L 307.233344 -36.53594  L 307.299961 -36.53594  L 307.366579 -36.53594  L 307.514493 -36.53594  L 307.723214 -36.53594  L 307.96453 -36.53594  L 308.205847 -36.53594  L 308.414567 -36.53594  L 308.562481 -36.53594  L 308.629099 -36.53594  L 308.695716 -36.53594  L 308.843631 -36.53594  L 309.052351 -36.53594  L 309.293667 -36.53594  L 309.534984 -36.53594  L 309.743704 -36.53594  L 309.891618 -36.53594  L 309.958236 -36.53594  L 310.024854 -36.53594  L 310.172768 -36.53594  L 310.381488 -36.53594  L 310.622805 -36.53594  L 310.864121 -36.53594  L 311.072842 -36.53594  L 311.220756 -36.53594  L 311.287373 -36.53594  L 311.353991 -36.53594  L 311.501905 -36.53594  L 311.710626 -36.53594  L 311.951942 -36.53594  L 312.193259 -36.53594  L 312.401979 -36.53594  L 312.549893 -36.53594  L 312.616511 -36.53594  L 312.683128 -36.53594  L 312.831043 -36.53594  L 313.039763 -36.53594  L 313.281079 -36.53594  L 313.522396 -36.53594  L 313.731116 -36.53594  L 313.87903 -36.53594  L 313.945648 -36.53594  L 314.012266 -36.53594  L 314.16018 -36.53594  L 314.3689 -36.53594  L 314.610217 -36.53594  L 314.851533 -36.53594  L 315.060253 -36.53594  L 315.208168 -36.53594  L 315.274785 -36.53594  L 315.341403 -36.53594  L 315.489317 -36.53594  L 315.698037 -36.53594  L 315.939354 -36.53594  L 316.18067 -36.53594  L 316.389391 -36.53594  L 316.537305 -36.53594  L 316.603923 -36.53594  L 316.67054 -36.53594  L 316.818455 -36.53594  L 317.027175 -36.53594  L 317.268491 -36.53594  L 317.509808 -36.53594  L 317.718528 -36.53594  L 317.866442 -36.53594  L 317.93306 -36.53594  L 317.999678 -36.53594  L 318.147592 -36.53594  L 318.356312 -36.53594  L 318.597629 -36.53594  L 318.838945 -36.53594  L 319.047665 -36.53594  L 319.19558 -36.53594  L 319.262197 -36.53594  L 319.328815 -36.53594  L 319.476729 -36.53594  L 319.685449 -36.53594  L 319.926766 -36.53594  L 320.168082 -36.53594  L 320.376803 -36.53594  L 320.524717 -36.53594  L 320.591335 -36.53594  L 320.657952 -36.53594  L 320.805866 -36.53594  L 321.014587 -36.53594  L 321.255903 -36.53594  L 321.49722 -36.53594  L 321.70594 -36.53594  L 321.853854 -36.53594  L 321.920472 -36.53594  L 321.98709 -36.53594  L 322.135004 -36.53594  L 322.343724 -36.53594  L 322.585041 -36.53594  L 322.826357 -36.53594  L 323.035077 -36.53594  L 323.182991 -36.53594  L 323.249609 -36.53594  L 323.316227 -36.53594  L 323.464141 -36.53594  L 323.672861 -36.53594  L 323.914178 -36.53594  L 324.155494 -36.53594  L 324.364215 -36.53594  L 324.512129 -36.53594  L 324.578746 -36.53594  L 324.645364 -36.53594  L 324.793278 -36.53594  L 325.001999 -36.53594  L 325.243315 -36.53594  L 325.484632 -36.53594  L 325.693352 -36.53594  L 325.841266 -36.53594  L 325.907884 -36.53594  L 325.974501 -36.53594  L 326.122416 -36.53594  L 326.331136 -36.53594  L 326.572452 -36.53594  L 326.813769 -36.53594  L 327.022489 -36.53594  L 327.170403 -36.53594  L 327.237021 -36.53594  L 327.303639 -36.53594  L 327.451553 -36.53594  L 327.660273 -36.53594  L 327.90159 -36.53594  L 328.142906 -36.53594  L 328.351627 -36.53594  L 328.499541 -36.53594  L 328.566158 -36.53594  L 328.632776 -36.53594  L 328.78069 -36.53594  L 328.989411 -36.53594  L 329.230727 -36.53594  L 329.472044 -36.53594  L 329.680764 -36.53594  L 329.828678 -36.53594  L 329.895296 -36.53594  L 329.961913 -36.53594  L 330.109828 -36.53594  L 330.318548 -36.53594  L 330.559864 -36.53594  L 330.801181 -36.53594  L 331.009901 -36.53594  L 331.157815 -36.53594  L 331.224433 -36.53594  L 331.291051 -36.53594  L 331.438965 -36.53594  L 331.647685 -36.53594  L 331.889002 -36.53594  L 332.130318 -36.53594  L 332.339038 -36.53594  L 332.486953 -36.53594  L 332.55357 -36.53594  L 332.620188 -36.53594  L 332.768102 -36.53594  L 332.976823 -36.53594  L 333.218139 -36.53594  L 333.459455 -36.53594  L 333.668176 -36.53594  L 333.81609 -36.53594  L 333.882708 -36.53594  L 333.949325 -36.53594  L 334.09724 -36.53594  L 334.30596 -36.53594  L 334.547276 -36.53594  L 334.788593 -36.53594  L 334.997313 -36.53594  L 335.145227 -36.53594  L 335.211845 -36.53594  L 335.278463 -36.53594  L 335.426377 -36.53594  L 335.635097 -36.53594  L 335.876414 -36.53594  L 336.11773 -36.53594  L 336.32645 -36.53594  L 336.474365 -36.53594  L 336.540982 -36.53594  L 336.6076 -36.53594  L 336.755514 -36.53594  L 336.964234 -36.53594  L 337.205551 -36.53594  L 337.446867 -36.53594  L 337.655588 -36.53594  L 337.803502 -36.53594  L 337.87012 -36.53594  L 337.936737 -36.53594  L 338.084651 -36.53594  L 338.293372 -36.53594  L 338.534688 -36.53594  L 338.776005 -36.53594  L 338.984725 -36.53594  L 339.132639 -36.53594  L 339.199257 -36.53594  L 339.265875 -36.53594  L 339.413789 -36.53594  L 339.622509 -36.53594  L 339.863826 -36.53594  L 340.105142 -36.53594  L 340.313862 -36.53594  L 340.461777 -36.53594  L 340.528394 -36.53594  L 340.595012 -36.53594  L 340.742926 -36.53594  L 340.951646 -36.53594  L 341.192963 -36.53594  L 341.434279 -36.53594  L 341.643 -36.53594  L 341.790914 -36.53594  L 341.857532 -36.53594  L 341.924149 -36.53594  L 342.072063 -36.53594  L 342.280784 -36.53594  L 342.5221 -36.53594  L 342.763417 -36.53594  L 342.972137 -36.53594  L 343.120051 -36.53594  L 343.186669 -36.53594  L 343.253287 -36.53594  L 343.401201 -36.53594  L 343.609921 -36.53594  L 343.851237 -36.53594  L 344.092554 -36.53594  L 344.301274 -36.53594  L 344.449188 -36.53594  L 344.515806 -36.53594  L 344.582424 -36.53594  L 344.730338 -36.53594  L 344.939058 -36.53594  L 345.180375 -36.53594  L 345.421691 -36.53594  L 345.630412 -36.53594  L 345.778326 -36.53594  L 345.844943 -36.53594  L 345.911561 -36.53594  L 346.059475 -36.53594  L 346.268196 -36.53594  L 346.509512 -36.53594  L 346.750829 -36.53594  L 346.959549 -36.53594  L 347.107463 -36.53594  L 347.174081 -36.53594  L 347.240698 -36.53594  L 347.388613 -36.53594  L 347.597333 -36.53594  L 347.838649 -36.53594  L 348.079966 -36.53594  L 348.288686 -36.53594  L 348.4366 -36.53594  L 348.503218 -36.53594  L 348.569836 -36.53594  L 348.71775 -36.53594  L 348.92647 -36.53594  L 349.167787 -36.53594  L 349.409103 -36.53594  L 349.617823 -36.53594  L 349.765738 -36.53594  L 349.832355 -36.53594  L 349.898973 -36.53594  L 350.046887 -36.53594  L 350.255608 -36.53594  L 350.496924 -36.53594  L 350.738241 -36.53594  L 350.946961 -36.53594  L 351.094875 -36.53594  L 351.161493 -36.53594  L 351.22811 -36.53594  L 351.376025 -36.53594  L 351.584745 -36.53594  L 351.826061 -36.53594  L 352.067378 -36.53594  L 352.276098 -36.53594  L 352.424012 -36.53594  L 352.49063 -36.53594  L 352.557248 -36.53594  L 352.705162 -36.53594  L 352.913882 -36.53594  L 353.155199 -36.53594  L 353.396515 -36.53594  L 353.605235 -36.53594  L 353.75315 -36.53594  L 353.819767 -36.53594  L 353.886385 -36.53594  L 354.034299 -36.53594  L 354.243019 -36.53594  L 354.484336 -36.53594  L 354.725652 -36.53594  L 354.934373 -36.53594  L 355.082287 -36.53594  L 355.148905 -36.53594  L 355.215522 -36.53594  L 355.363436 -36.53594  L 355.572157 -36.53594  L 355.813473 -36.53594  L 356.05479 -36.53594  L 356.26351 -36.53594  L 356.411424 -36.53594  L 356.478042 -36.53594  L 356.54466 -36.53594  L 356.692574 -36.53594  L 356.901294 -36.53594  L 357.142611 -36.53594  L 357.383927 -36.53594  L 357.592647 -36.53594  L 357.740562 -36.53594  L 357.807179 -36.53594  L 357.873797 -36.53594  L 358.021711 -36.53594  L 358.230431 -36.53594  L 358.471748 -36.53594  L 358.713064 -36.53594  L 358.921785 -36.53594  L 359.069699 -36.53594  L 359.136317 -36.53594  L 359.202934 -36.53594  L 359.350848 -36.53594  L 359.559569 -36.53594  L 359.800885 -36.53594  L 360.042202 -36.53594  L 360.250922 -36.53594  L 360.398836 -36.53594  L 360.465454 -36.53594  L 360.532072 -36.53594  L 360.679986 -36.53594  L 360.888706 -36.53594  L 361.130023 -36.53594  L 361.371339 -36.53594  L 361.580059 -36.53594  L 361.727973 -36.53594  L 361.794591 -36.53594  L 361.861209 -36.53594  L 362.009123 -36.53594  L 362.217843 -36.53594  L 362.45916 -36.53594  L 362.700476 -36.53594  L 362.909197 -36.53594  L 363.057111 -36.53594  L 363.123728 -36.53594  L 363.190346 -36.53594  L 363.33826 -36.53594  L 363.546981 -36.53594  L 363.788297 -36.53594  L 364.029614 -36.53594  L 364.238334 -36.53594  L 364.386248 -36.53594  L 364.452866 -36.53594  L 364.519483 -36.53594  L 364.667398 -36.53594  L 364.876118 -36.53594  L 365.117434 -36.53594  L 365.358751 -36.53594  L 365.567471 -36.53594  L 365.715385 -36.53594  L 365.782003 -36.53594  L 365.848621 -36.53594  L 365.996535 -36.53594  L 366.205255 -36.53594  L 366.446572 -36.53594  L 366.687888 -36.53594  L 366.896609 -36.53594  L 367.044523 -36.53594  L 367.11114 -36.53594  L 367.177758 -36.53594  L 367.325672 -36.53594  L 367.534393 -36.53594  L 367.775709 -36.53594  L 368.017026 -36.53594  L 368.225746 -36.53594  L 368.37366 -36.53594  L 368.440278 -36.53594  L 368.506895 -36.53594  L 368.65481 -36.53594  L 368.86353 -36.53594  L 369.104846 -36.53594  L 369.346163 -36.53594  L 369.554883 -36.53594  L 369.702797 -36.53594  L 369.769415 -36.53594  L 369.836033 -36.53594  L 369.983947 -36.53594  L 370.192667 -36.53594  L 370.433984 -36.53594  L 370.6753 -36.53594  L 370.88402 -36.53594  L 371.031935 -36.53594  L 371.098552 -36.53594  L 371.16517 -36.53594  L 371.313084 -36.53594  L 371.521804 -36.53594  L 371.763121 -36.53594  L 372.004437 -36.53594  L 372.213158 -36.53594  L 372.361072 -36.53594  L 372.42769 -36.53594  L 372.494307 -36.53594  L 372.642222 -36.53594  L 372.850942 -36.53594  L 373.092258 -36.53594  L 373.333575 -36.53594  L 373.542295 -36.53594  L 373.690209 -36.53594  L 373.756827 -36.53594  L 373.823445 -36.53594  L 373.971359 -36.53594  L 374.180079 -36.53594  L 374.421396 -36.53594  L 374.662712 -36.53594  L 374.871432 -36.53594  L 375.019347 -36.53594  L 375.085964 -36.53594  L 375.152582 -36.53594  L 375.300496 -36.53594  L 375.509216 -36.53594  L 375.750533 -36.53594  L 375.991849 -36.53594  L 376.20057 -36.53594  L 376.348484 -36.53594  L 376.415102 -36.53594  L 376.481719 -36.53594  L 376.629633 -36.53594  L 376.838354 -36.53594  L 377.07967 -36.53594  L 377.320987 -36.53594  L 377.529707 -36.53594  L 377.677621 -36.53594  L 377.744239 -36.53594  L 377.810857 -36.53594  L 377.958771 -36.53594  L 378.167491 -36.53594  L 378.408808 -36.53594  L 378.650124 -36.53594  L 378.858844 -36.53594  L 379.006758 -36.53594  L 379.073376 -36.53594  L 379.139994 -36.53594  L 379.287908 -36.53594  L 379.496628 -36.53594  L 379.737945 -36.53594  L 379.979261 -36.53594  L 380.187982 -36.53594  L 380.335896 -36.53594  L 380.402513 -36.53594  L 380.469131 -36.53594  L 380.617045 -36.53594  L 380.825766 -36.53594  L 381.067082 -36.53594  L 381.308399 -36.53594  L 381.517119 -36.53594  L 381.665033 -36.53594  L 381.731651 -36.53594  L 381.798269 -36.53594  L 381.946183 -36.53594  L 382.154903 -36.53594  L 382.396219 -36.53594  L 382.637536 -36.53594  L 382.846256 -36.53594  L 382.99417 -36.53594  L 383.060788 -36.53594  L 383.127406 -36.53594  L 383.27532 -36.53594  L 383.48404 -36.53594  L 383.725357 -36.53594  L 383.966673 -36.53594  L 384.175394 -36.53594  L 384.323308 -36.53594  L 384.389925 -36.53594  L 384.456543 -36.53594  L 384.604457 -36.53594  L 384.813178 -36.53594  L 385.054494 -36.53594  L 385.295811 -36.53594  L 385.504531 -36.53594  L 385.652445 -36.53594  L 385.719063 -36.53594  L 385.78568 -36.53594  L 385.933595 -36.53594  L 386.142315 -36.53594  L 386.383631 -36.53594  L 386.624948 -36.53594  L 386.833668 -36.53594  L 386.981582 -36.53594  L 387.0482 -36.53594  L 387.114818 -36.53594  L 387.262732 -36.53594  L 387.471452 -36.53594  L 387.712769 -36.53594  L 387.954085 -36.53594  L 388.162805 -36.53594  L 388.31072 -36.53594  L 388.377337 -36.53594  L 388.443955 -36.53594  L 388.591869 -36.53594  L 388.80059 -36.53594  L 389.041906 -36.53594  L 389.283222 -36.53594  L 389.491943 -36.53594  L 389.639857 -36.53594  L 389.706475 -36.53594  L 389.773092 -36.53594  L 389.921007 -36.53594  L 390.129727 -36.53594  L 390.371043 -36.53594  L 390.61236 -36.53594  L 390.82108 -36.53594  L 390.968994 -36.53594  L 391.035612 -36.53594  L 391.10223 -36.53594  L 391.250144 -36.53594  L 391.458864 -36.53594  L 391.700181 -36.53594  L 391.941497 -36.53594  L 392.150217 -36.53594  L 392.298132 -36.53594  L 392.364749 -36.53594  L 392.431367 -36.53594  L 392.579281 -36.53594  L 392.788001 -36.53594  L 393.029318 -36.53594  L 393.270634 -36.53594  L 393.479355 -36.53594  L 393.627269 -36.53594  L 393.693887 -36.53594  L 393.760504 -36.53594  L 393.908418 -36.53594  L 394.117139 -36.53594  L 394.358455 -36.53594  L 394.599772 -36.53594  L 394.808492 -36.53594  L 394.956406 -36.53594  L 395.023024 -36.53594  L 395.089642 -36.53594  L 395.237556 -36.53594  L 395.446276 -36.53594  L 395.687593 -36.53594  L 395.928909 -36.53594  L 396.137629 -36.53594  L 396.285544 -36.53594  L 396.352161 -36.53594  L 396.418779 -36.53594  L 396.566693 -36.53594  L 396.775413 -36.53594  L 397.01673 -36.53594  L 397.258046 -36.53594  L 397.466767 -36.53594  L 397.614681 -36.53594  L 397.681299 -36.53594  L 397.747916 -36.53594  L 397.89583 -36.53594  L 398.104551 -36.53594  L 398.345867 -36.53594  L 398.587184 -36.53594  L 398.795904 -36.53594  L 398.943818 -36.53594  L 399.010436 -36.53594  L 399.077054 -36.53594  L 399.224968 -36.53594  L 399.433688 -36.53594  L 399.675004 -36.53594  L 399.916321 -36.53594  L 400.125041 -36.53594  L 400.272955 -36.53594  L 400.339573 -36.53594  L 400.406191 -36.53594  L 400.554105 -36.53594  L 400.762825 -36.53594  L 401.004142 -36.53594  L 401.245458 -36.53594  L 401.454179 -36.53594  L 401.602093 -36.53594  L 401.66871 -36.53594  L 401.735328 -36.53594  L 401.883242 -36.53594  L 402.091963 -36.53594  L 402.333279 -36.53594  L 402.574596 -36.53594  L 402.783316 -36.53594  L 402.93123 -36.53594  L 402.997848 -36.53594  L 403.064465 -36.53594  L 403.21238 -36.53594  L 403.4211 -36.53594  L 403.662416 -36.53594  L 403.903733 -36.53594  L 404.112453 -36.53594  L 404.260367 -36.53594  L 404.326985 -36.53594  L 404.393603 -36.53594  L 404.541517 -36.53594  L 404.750237 -36.53594  L 404.991554 -36.53594  L 405.23287 -36.53594  L 405.441591 -36.53594  L 405.589505 -36.53594  L 405.656122 -36.53594  L 405.72274 -36.53594  L 405.870654 -36.53594  L 406.079375 -36.53594  L 406.320691 -36.53594  L 406.562008 -36.53594  L 406.770728 -36.53594  L 406.918642 -36.53594  L 406.98526 -36.53594  L 407.051877 -36.53594  L 407.199792 -36.53594  L 407.408512 -36.53594  L 407.649828 -36.53594  L 407.891145 -36.53594  L 408.099865 -36.53594  L 408.247779 -36.53594  L 408.314397 -36.53594  L 408.381015 -36.53594  L 408.528929 -36.53594  L 408.737649 -36.53594  L 408.978966 -36.53594  L 409.220282 -36.53594  L 409.429002 -36.53594  L 409.576917 -36.53594  L 409.643534 -36.53594  L 409.710152 -36.53594  L 409.858066 -36.53594  L 410.066786 -36.53594  L 410.308103 -36.53594  L 410.549419 -36.53594  L 410.75814 -36.53594  L 410.906054 -36.53594  L 410.972672 -36.53594  L 411.039289 -36.53594  L 411.187203 -36.53594  L 411.395924 -36.53594  L 411.63724 -36.53594  L 411.878557 -36.53594  L 412.087277 -36.53594  L 412.235191 -36.53594  L 412.301809 -36.53594  L 412.368427 -36.53594  L 412.516341 -36.53594  L 412.725061 -36.53594  L 412.966378 -36.53594  L 413.207694 -36.53594  L 413.416414 -36.53594  L 413.564329 -36.53594  L 413.630946 -36.53594  L 413.697564 -36.53594  L 413.845478 -36.53594  L 414.054198 -36.53594  L 414.295515 -36.53594  L 414.536831 -36.53594  L 414.745552 -36.53594  L 414.893466 -36.53594  L 414.960084 -36.53594  L 415.026701 -36.53594  L 415.174615 -36.53594  L 415.383336 -36.53594  L 415.624652 -36.53594  L 415.865969 -36.53594  L 416.074689 -36.53594  L 416.222603 -36.53594  L 416.289221 -36.53594  L 416.355839 -36.53594  L 416.503753 -36.53594  L 416.712473 -36.53594  L 416.95379 -36.53594  L 417.195106 -36.53594  L 417.403826 -36.53594  L 417.55174 -36.53594  L 417.618358 -36.53594  L 417.684976 -36.53594  L 417.83289 -36.53594  L 418.04161 -36.53594  L 418.282927 -36.53594  L 418.524243 -36.53594  L 418.732964 -36.53594  L 418.880878 -36.53594  L 418.947495 -36.53594  L 418.947495 -36.53594  L 418.947495 -36.53594  L 418.880878 -36.53594  L 418.732964 -36.53594  L 418.524243 -36.53594  L 418.282927 -36.53594  L 418.04161 -36.53594  L 417.83289 -36.53594  L 417.684976 -36.535941  L 417.618358 -36.535941  L 417.55174 -36.535941  L 417.403826 -36.535941  L 417.195106 -36.535941  L 416.95379 -36.535941  L 416.712473 -36.535941  L 416.503753 -36.535941  L 416.355839 -36.535941  L 416.289221 -36.535941  L 416.222603 -36.535941  L 416.074689 -36.535941  L 415.865969 -36.535941  L 415.624652 -36.535941  L 415.383336 -36.535941  L 415.174615 -36.535941  L 415.026701 -36.535941  L 414.960084 -36.535941  L 414.893466 -36.535941  L 414.745552 -36.535941  L 414.536831 -36.535941  L 414.295515 -36.535941  L 414.054198 -36.535941  L 413.845478 -36.535941  L 413.697564 -36.535941  L 413.630946 -36.535941  L 413.564329 -36.535941  L 413.416414 -36.535941  L 413.207694 -36.535941  L 412.966378 -36.535941  L 412.725061 -36.535941  L 412.516341 -36.535941  L 412.368427 -36.535941  L 412.301809 -36.535941  L 412.235191 -36.535941  L 412.087277 -36.535941  L 411.878557 -36.535941  L 411.63724 -36.535941  L 411.395924 -36.535941  L 411.187203 -36.535941  L 411.039289 -36.535941  L 410.972672 -36.535941  L 410.906054 -36.535941  L 410.75814 -36.535941  L 410.549419 -36.535942  L 410.308103 -36.535942  L 410.066786 -36.535942  L 409.858066 -36.535942  L 409.710152 -36.535942  L 409.643534 -36.535942  L 409.576917 -36.535942  L 409.429002 -36.535942  L 409.220282 -36.535942  L 408.978966 -36.535942  L 408.737649 -36.535942  L 408.528929 -36.535942  L 408.381015 -36.535943  L 408.314397 -36.535943  L 408.247779 -36.535943  L 408.099865 -36.535943  L 407.891145 -36.535943  L 407.649828 -36.535943  L 407.408512 -36.535943  L 407.199792 -36.535943  L 407.051877 -36.535944  L 406.98526 -36.535944  L 406.918642 -36.535944  L 406.770728 -36.535944  L 406.562008 -36.535944  L 406.320691 -36.535944  L 406.079375 -36.535944  L 405.870654 -36.535945  L 405.72274 -36.535945  L 405.656122 -36.535945  L 405.589505 -36.535945  L 405.441591 -36.535945  L 405.23287 -36.535946  L 404.991554 -36.535946  L 404.750237 -36.535946  L 404.541517 -36.535947  L 404.393603 -36.535947  L 404.326985 -36.535947  L 404.260367 -36.535947  L 404.112453 -36.535947  L 403.903733 -36.535948  L 403.662416 -36.535948  L 403.4211 -36.535949  L 403.21238 -36.53595  L 403.064465 -36.53595  L 402.997848 -36.53595  L 402.93123 -36.53595  L 402.783316 -36.535951  L 402.574596 -36.535951  L 402.333279 -36.535952  L 402.091963 -36.535953  L 401.883242 -36.535954  L 401.735328 -36.535954  L 401.66871 -36.535954  L 401.602093 -36.535955  L 401.454179 -36.535955  L 401.245458 -36.535956  L 401.004142 -36.535957  L 400.762825 -36.535958  L 400.554105 -36.53596  L 400.406191 -36.53596  L 400.339573 -36.535961  L 400.272955 -36.535961  L 400.125041 -36.535962  L 399.916321 -36.535963  L 399.675004 -36.535965  L 399.433688 -36.535967  L 399.224968 -36.535968  L 399.077054 -36.535969  L 399.010436 -36.53597  L 398.943818 -36.53597  L 398.795904 -36.535972  L 398.587184 -36.535973  L 398.345867 -36.535976  L 398.104551 -36.535978  L 397.89583 -36.53598  L 397.747916 -36.535982  L 397.681299 -36.535983  L 397.614681 -36.535984  L 397.466767 -36.535986  L 397.258046 -36.535988  L 397.01673 -36.535992  L 396.775413 -36.535995  L 396.566693 -36.535998  L 396.418779 -36.536001  L 396.352161 -36.536002  L 396.285544 -36.536003  L 396.137629 -36.536006  L 395.928909 -36.53601  L 395.687593 -36.536014  L 395.446276 -36.536019  L 395.237556 -36.536024  L 395.089642 -36.536028  L 395.023024 -36.536029  L 394.956406 -36.536031  L 394.808492 -36.536035  L 394.599772 -36.53604  L 394.358455 -36.536047  L 394.117139 -36.536055  L 393.908418 -36.536062  L 393.760504 -36.536067  L 393.693887 -36.536069  L 393.627269 -36.536071  L 393.479355 -36.536077  L 393.270634 -36.536085  L 393.029318 -36.536095  L 392.788001 -36.536106  L 392.579281 -36.536116  L 392.431367 -36.536123  L 392.364749 -36.536126  L 392.298132 -36.53613  L 392.150217 -36.536138  L 391.941497 -36.53615  L 391.700181 -36.536164  L 391.458864 -36.53618  L 391.250144 -36.536194  L 391.10223 -36.536205  L 391.035612 -36.53621  L 390.968994 -36.536215  L 390.82108 -36.536226  L 390.61236 -36.536243  L 390.371043 -36.536264  L 390.129727 -36.536286  L 389.921007 -36.536307  L 389.773092 -36.536322  L 389.706475 -36.53633  L 389.639857 -36.536337  L 389.491943 -36.536353  L 389.283222 -36.536378  L 389.041906 -36.536408  L 388.80059 -36.536441  L 388.591869 -36.536471  L 388.443955 -36.536493  L 388.377337 -36.536503  L 388.31072 -36.536514  L 388.162805 -36.536538  L 387.954085 -36.536573  L 387.712769 -36.536617  L 387.471452 -36.536664  L 387.262732 -36.536707  L 387.114818 -36.536739  L 387.0482 -36.536754  L 386.981582 -36.53677  L 386.833668 -36.536804  L 386.624948 -36.536856  L 386.383631 -36.536919  L 386.142315 -36.536987  L 385.933595 -36.537049  L 385.78568 -36.537096  L 385.719063 -36.537118  L 385.652445 -36.537139  L 385.504531 -36.53719  L 385.295811 -36.537264  L 385.054494 -36.537356  L 384.813178 -36.537454  L 384.604457 -36.537544  L 384.456543 -36.537611  L 384.389925 -36.537643  L 384.323308 -36.537674  L 384.175394 -36.537747  L 383.966673 -36.537855  L 383.725357 -36.537987  L 383.48404 -36.538129  L 383.27532 -36.53826  L 383.127406 -36.538357  L 383.060788 -36.538402  L 382.99417 -36.538448  L 382.846256 -36.538553  L 382.637536 -36.538709  L 382.396219 -36.5389  L 382.154903 -36.539106  L 381.946183 -36.539294  L 381.798269 -36.539435  L 381.731651 -36.5395  L 381.665033 -36.539566  L 381.517119 -36.539718  L 381.308399 -36.539944  L 381.067082 -36.540221  L 380.825766 -36.540517  L 380.617045 -36.54079  L 380.469131 -36.540993  L 380.402513 -36.541088  L 380.335896 -36.541184  L 380.187982 -36.541403  L 379.979261 -36.541729  L 379.737945 -36.54213  L 379.496628 -36.542559  L 379.287908 -36.542953  L 379.139994 -36.543247  L 379.073376 -36.543384  L 379.006758 -36.543522  L 378.858844 -36.54384  L 378.650124 -36.544311  L 378.408808 -36.544891  L 378.167491 -36.545511  L 377.958771 -36.546081  L 377.810857 -36.546506  L 377.744239 -36.546703  L 377.677621 -36.546904  L 377.529707 -36.547363  L 377.320987 -36.548044  L 377.07967 -36.548882  L 376.838354 -36.549779  L 376.629633 -36.550603  L 376.481719 -36.551218  L 376.415102 -36.551503  L 376.348484 -36.551793  L 376.20057 -36.552457  L 375.991849 -36.553442  L 375.750533 -36.554653  L 375.509216 -36.555949  L 375.300496 -36.557141  L 375.152582 -36.558029  L 375.085964 -36.558441  L 375.019347 -36.558861  L 374.871432 -36.559821  L 374.662712 -36.561244  L 374.421396 -36.562996  L 374.180079 -36.564868  L 373.971359 -36.566592  L 373.823445 -36.567876  L 373.756827 -36.568471  L 373.690209 -36.569078  L 373.542295 -36.570465  L 373.333575 -36.572522  L 373.092258 -36.575054  L 372.850942 -36.57776  L 372.642222 -36.580251  L 372.494307 -36.582106  L 372.42769 -36.582966  L 372.361072 -36.583843  L 372.213158 -36.585848  L 372.004437 -36.58882  L 371.763121 -36.592478  L 371.521804 -36.596388  L 371.313084 -36.599988  L 371.16517 -36.602667  L 371.098552 -36.60391  L 371.031935 -36.605177  L 370.88402 -36.608073  L 370.6753 -36.612367  L 370.433984 -36.61765  L 370.192667 -36.623297  L 369.983947 -36.628495  L 369.836033 -36.632365  L 369.769415 -36.63416  L 369.702797 -36.635988  L 369.554883 -36.64017  L 369.346163 -36.646369  L 369.104846 -36.653996  L 368.86353 -36.662149  L 368.65481 -36.669651  L 368.506895 -36.675235  L 368.440278 -36.677826  L 368.37366 -36.680464  L 368.225746 -36.686498  L 368.017026 -36.695442  L 367.775709 -36.706445  L 367.534393 -36.718203  L 367.325672 -36.729021  L 367.177758 -36.737073  L 367.11114 -36.740808  L 367.044523 -36.744611  L 366.896609 -36.753309  L 366.687888 -36.7662  L 366.446572 -36.782055  L 366.205255 -36.798994  L 365.996535 -36.814576  L 365.848621 -36.82617  L 365.782003 -36.831547  L 365.715385 -36.837023  L 365.567471 -36.849544  L 365.358751 -36.868096  L 365.117434 -36.890906  L 364.876118 -36.915268  L 364.667398 -36.93767  L 364.519483 -36.954335  L 364.452866 -36.962062  L 364.386248 -36.96993  L 364.238334 -36.987918  L 364.029614 -37.014561  L 363.788297 -37.047304  L 363.546981 -37.082258  L 363.33826 -37.114384  L 363.190346 -37.138271  L 363.123728 -37.149345  L 363.057111 -37.160619  L 362.909197 -37.186386  L 362.700476 -37.224532  L 362.45916 -37.271384  L 362.217843 -37.321361  L 362.009123 -37.367264  L 361.861209 -37.401375  L 361.794591 -37.417182  L 361.727973 -37.433271  L 361.580059 -37.470029  L 361.371339 -37.524411  L 361.130023 -37.591142  L 360.888706 -37.662254  L 360.679986 -37.727502  L 360.532072 -37.775948  L 360.465454 -37.798386  L 360.398836 -37.821217  L 360.250922 -37.873349  L 360.042202 -37.950404  L 359.800885 -38.044837  L 359.559569 -38.145328  L 359.350848 -38.237401  L 359.202934 -38.305686  L 359.136317 -38.337289  L 359.069699 -38.369432  L 358.921785 -38.442768  L 358.713064 -38.551022  L 358.471748 -38.683461  L 358.230431 -38.824119  L 358.021711 -38.952748  L 357.873797 -39.047992  L 357.807179 -39.09203  L 357.740562 -39.13679  L 357.592647 -39.23881  L 357.383927 -39.389138  L 357.142611 -39.572626  L 356.901294 -39.766993  L 356.692574 -39.94429  L 356.54466 -40.075297  L 356.478042 -40.135793  L 356.411424 -40.197232  L 356.26351 -40.33708  L 356.05479 -40.542685  L 355.813473 -40.792908  L 355.572157 -41.057112  L 355.363436 -41.297369  L 355.215522 -41.474456  L 355.148905 -41.556105  L 355.082287 -41.63895  L 354.934373 -41.827231  L 354.725652 -42.10333  L 354.484336 -42.438254  L 354.243019 -42.790668  L 354.034299 -43.110124  L 353.886385 -43.345009  L 353.819767 -43.453153  L 353.75315 -43.562782  L 353.605235 -43.811593  L 353.396515 -44.175654  L 353.155199 -44.616155  L 352.913882 -45.078548  L 352.705162 -45.496921  L 352.557248 -45.804183  L 352.49063 -45.945572  L 352.424012 -46.088864  L 352.276098 -46.413971  L 352.067378 -46.889559  L 351.826061 -47.465181  L 351.584745 -48.070096  L 351.376025 -48.61844  L 351.22811 -49.021971  L 351.161493 -49.20793  L 351.094875 -49.396582  L 350.946961 -49.825363  L 350.738241 -50.454691  L 350.496924 -51.220013  L 350.255608 -52.028815  L 350.046887 -52.766023  L 349.898973 -53.310907  L 349.832355 -53.562644  L 349.765738 -53.818416  L 349.617823 -54.401101  L 349.409103 -55.259221  L 349.167787 -56.306015  L 348.92647 -57.413736  L 348.71775 -58.42216  L 348.569836 -59.165233  L 348.503218 -59.507555  L 348.4366 -59.854584  L 348.288686 -60.641669  L 348.079966 -61.789758  L 347.838649 -63.167435  L 347.597333 -64.59109  L 347.388613 -65.850564  L 347.240698 -66.75327  L 347.174081 -67.161289  L 347.107463 -67.569612  L 346.959549 -68.474952  L 346.750829 -69.740211  L 346.509512 -71.163568  L 346.268196 -72.513848  L 346.059475 -73.594857  L 345.911561 -74.297319  L 345.844943 -74.593461  L 345.778326 -74.875768  L 345.630412 -75.448511  L 345.421691 -76.113555  L 345.180375 -76.640789  L 344.939058 -76.871573  L 344.730338 -76.807847  L 344.582424 -76.607361  L 344.515806 -76.474504  L 344.449188 -76.315391  L 344.301274 -75.87034  L 344.092554 -75.041816  L 343.851237 -73.847607  L 343.609921 -72.522366  L 343.401201 -71.427284  L 343.253287 -70.786558  L 343.186669 -70.559616  L 343.120051 -70.382327  L 342.972137 -70.208466  L 342.763417 -70.622826  L 342.5221 -72.303368  L 342.280784 -75.408483  L 342.072063 -79.193612  L 341.924149 -82.412512  L 341.857532 -83.98688  L 341.790914 -85.629319  L 341.643 -89.485155  L 341.434279 -95.295341  L 341.192963 -102.308405  L 340.951646 -109.352483  L 340.742926 -115.255126  L 340.595012 -119.234612  L 340.528394 -120.954394  L 340.461777 -122.622389  L 340.313862 -126.117952  L 340.105142 -130.488015  L 339.863826 -134.58402  L 339.622509 -137.516926  L 339.413789 -139.034603  L 339.265875 -139.512955  L 339.199257 -139.564122  L 339.132639 -139.512955  L 338.984725 -139.034603  L 338.776005 -137.516926  L 338.534688 -134.58402  L 338.293372 -130.488015  L 338.084651 -126.117952  L 337.936737 -122.622389  L 337.87012 -120.954394  L 337.803502 -119.234612  L 337.655588 -115.255126  L 337.446867 -109.352483  L 337.205551 -102.308405  L 336.964234 -95.295341  L 336.755514 -89.485155  L 336.6076 -85.629319  L 336.540982 -83.98688  L 336.474365 -82.412512  L 336.32645 -79.193612  L 336.11773 -75.408483  L 335.876414 -72.303368  L 335.635097 -70.622826  L 335.426377 -70.208466  L 335.278463 -70.382327  L 335.211845 -70.559616  L 335.145227 -70.786558  L 334.997313 -71.427284  L 334.788593 -72.522366  L 334.547276 -73.847607  L 334.30596 -75.041816  L 334.09724 -75.87034  L 333.949325 -76.315391  L 333.882708 -76.474504  L 333.81609 -76.607361  L 333.668176 -76.807847  L 333.459455 -76.871573  L 333.218139 -76.640789  L 332.976823 -76.113555  L 332.768102 -75.448511  L 332.620188 -74.875768  L 332.55357 -74.593461  L 332.486953 -74.297319  L 332.339038 -73.594857  L 332.130318 -72.513848  L 331.889002 -71.163568  L 331.647685 -69.740211  L 331.438965 -68.474952  L 331.291051 -67.569612  L 331.224433 -67.161289  L 331.157815 -66.75327  L 331.009901 -65.850564  L 330.801181 -64.59109  L 330.559864 -63.167435  L 330.318548 -61.789758  L 330.109828 -60.641669  L 329.961913 -59.854584  L 329.895296 -59.507555  L 329.828678 -59.165233  L 329.680764 -58.42216  L 329.472044 -57.413736  L 329.230727 -56.306015  L 328.989411 -55.259221  L 328.78069 -54.401101  L 328.632776 -53.818416  L 328.566158 -53.562644  L 328.499541 -53.310907  L 328.351627 -52.766023  L 328.142906 -52.028815  L 327.90159 -51.220013  L 327.660273 -50.454691  L 327.451553 -49.825363  L 327.303639 -49.396582  L 327.237021 -49.20793  L 327.170403 -49.021971  L 327.022489 -48.61844  L 326.813769 -48.070096  L 326.572452 -47.465181  L 326.331136 -46.889559  L 326.122416 -46.413971  L 325.974501 -46.088864  L 325.907884 -45.945572  L 325.841266 -45.804183  L 325.693352 -45.496921  L 325.484632 -45.078548  L 325.243315 -44.616155  L 325.001999 -44.175654  L 324.793278 -43.811593  L 324.645364 -43.562782  L 324.578746 -43.453153  L 324.512129 -43.345009  L 324.364215 -43.110124  L 324.155494 -42.790668  L 323.914178 -42.438254  L 323.672861 -42.10333  L 323.464141 -41.827231  L 323.316227 -41.63895  L 323.249609 -41.556105  L 323.182991 -41.474456  L 323.035077 -41.297369  L 322.826357 -41.057112  L 322.585041 -40.792908  L 322.343724 -40.542685  L 322.135004 -40.33708  L 321.98709 -40.197232  L 321.920472 -40.135793  L 321.853854 -40.075297  L 321.70594 -39.94429  L 321.49722 -39.766993  L 321.255903 -39.572626  L 321.014587 -39.389138  L 320.805866 -39.23881  L 320.657952 -39.13679  L 320.591335 -39.09203  L 320.524717 -39.047992  L 320.376803 -38.952748  L 320.168082 -38.824119  L 319.926766 -38.683461  L 319.685449 -38.551022  L 319.476729 -38.442768  L 319.328815 -38.369432  L 319.262197 -38.337289  L 319.19558 -38.305686  L 319.047665 -38.237401  L 318.838945 -38.145328  L 318.597629 -38.044837  L 318.356312 -37.950404  L 318.147592 -37.873349  L 317.999678 -37.821217  L 317.93306 -37.798386  L 317.866442 -37.775948  L 317.718528 -37.727502  L 317.509808 -37.662254  L 317.268491 -37.591142  L 317.027175 -37.524411  L 316.818455 -37.470029  L 316.67054 -37.433271  L 316.603923 -37.417182  L 316.537305 -37.401375  L 316.389391 -37.367264  L 316.18067 -37.321361  L 315.939354 -37.271384  L 315.698037 -37.224532  L 315.489317 -37.186386  L 315.341403 -37.160619  L 315.274785 -37.149345  L 315.208168 -37.138271  L 315.060253 -37.114384  L 314.851533 -37.082258  L 314.610217 -37.047304  L 314.3689 -37.014561  L 314.16018 -36.987918  L 314.012266 -36.96993  L 313.945648 -36.962062  L 313.87903 -36.954335  L 313.731116 -36.93767  L 313.522396 -36.915268  L 313.281079 -36.890906  L 313.039763 -36.868096  L 312.831043 -36.849544  L 312.683128 -36.837023  L 312.616511 -36.831547  L 312.549893 -36.82617  L 312.401979 -36.814576  L 312.193259 -36.798994  L 311.951942 -36.782055  L 311.710626 -36.7662  L 311.501905 -36.753309  L 311.353991 -36.744611  L 311.287373 -36.740808  L 311.220756 -36.737073  L 311.072842 -36.729021  L 310.864121 -36.718203  L 310.622805 -36.706445  L 310.381488 -36.695442  L 310.172768 -36.686498  L 310.024854 -36.680464  L 309.958236 -36.677826  L 309.891618 -36.675235  L 309.743704 -36.669651  L 309.534984 -36.662149  L 309.293667 -36.653996  L 309.052351 -36.646369  L 308.843631 -36.64017  L 308.695716 -36.635988  L 308.629099 -36.63416  L 308.562481 -36.632365  L 308.414567 -36.628495  L 308.205847 -36.623297  L 307.96453 -36.61765  L 307.723214 -36.612367  L 307.514493 -36.608073  L 307.366579 -36.605177  L 307.299961 -36.60391  L 307.233344 -36.602667  L 307.08543 -36.599988  L 306.876709 -36.596388  L 306.635393 -36.592478  L 306.394076 -36.58882  L 306.185356 -36.585848  L 306.037442 -36.583843  L 305.970824 -36.582966  L 305.904206 -36.582106  L 305.756292 -36.580251  L 305.547572 -36.57776  L 305.306256 -36.575054  L 305.064939 -36.572522  L 304.856219 -36.570465  L 304.708305 -36.569078  L 304.641687 -36.568471  L 304.575069 -36.567876  L 304.427155 -36.566592  L 304.218435 -36.564868  L 303.977118 -36.562996  L 303.735802 -36.561244  L 303.527081 -36.559821  L 303.379167 -36.558861  L 303.31255 -36.558441  L 303.245932 -36.558029  L 303.098018 -36.557141  L 302.889297 -36.555949  L 302.647981 -36.554653  L 302.406664 -36.553442  L 302.197944 -36.552457  L 302.05003 -36.551793  L 301.983412 -36.551503  L 301.916795 -36.551218  L 301.76888 -36.550603  L 301.56016 -36.549779  L 301.318844 -36.548882  L 301.077527 -36.548044  L 300.868807 -36.547363  L 300.720893 -36.546904  L 300.654275 -36.546703  L 300.587657 -36.546506  L 300.439743 -36.546081  L 300.231023 -36.545511  L 299.989706 -36.544891  L 299.74839 -36.544311  L 299.539669 -36.54384  L 299.391755 -36.543522  L 299.325138 -36.543384  L 299.25852 -36.543247  L 299.110606 -36.542953  L 298.901885 -36.542559  L 298.660569 -36.54213  L 298.419252 -36.541729  L 298.210532 -36.541403  L 298.062618 -36.541184  L 297.996 -36.541088  L 297.929383 -36.540993  L 297.781468 -36.54079  L 297.572748 -36.540517  L 297.331432 -36.540221  L 297.090115 -36.539944  L 296.881395 -36.539718  L 296.733481 -36.539566  L 296.666863 -36.5395  L 296.600245 -36.539435  L 296.452331 -36.539294  L 296.243611 -36.539106  L 296.002294 -36.5389  L 295.760978 -36.538709  L 295.552258 -36.538553  L 295.404343 -36.538448  L 295.337726 -36.538402  L 295.271108 -36.538357  L 295.123194 -36.53826  L 294.914474 -36.538129  L 294.673157 -36.537987  L 294.431841 -36.537855  L 294.22312 -36.537747  L 294.075206 -36.537674  L 294.008588 -36.537643  L 293.941971 -36.537611  L 293.794056 -36.537544  L 293.585336 -36.537454  L 293.34402 -36.537356  L 293.102703 -36.537264  L 292.893983 -36.53719  L 292.746069 -36.537139  L 292.679451 -36.537118  L 292.612833 -36.537096  L 292.464919 -36.537049  L 292.256199 -36.536987  L 292.014882 -36.536919  L 291.773566 -36.536856  L 291.564846 -36.536804  L 291.416931 -36.53677  L 291.350314 -36.536754  L 291.283696 -36.536739  L 291.135782 -36.536707  L 290.927062 -36.536664  L 290.685745 -36.536617  L 290.444429 -36.536573  L 290.235708 -36.536538  L 290.087794 -36.536514  L 290.021176 -36.536503  L 289.954559 -36.536493  L 289.806645 -36.536471  L 289.597924 -36.536441  L 289.356608 -36.536408  L 289.115291 -36.536378  L 288.906571 -36.536353  L 288.758657 -36.536337  L 288.692039 -36.53633  L 288.625421 -36.536322  L 288.477507 -36.536307  L 288.268787 -36.536286  L 288.02747 -36.536264  L 287.786154 -36.536243  L 287.577434 -36.536226  L 287.42952 -36.536215  L 287.362902 -36.53621  L 287.296284 -36.536205  L 287.14837 -36.536194  L 286.93965 -36.53618  L 286.698333 -36.536164  L 286.457017 -36.53615  L 286.248296 -36.536138  L 286.100382 -36.53613  L 286.033765 -36.536126  L 285.967147 -36.536123  L 285.819233 -36.536116  L 285.610512 -36.536106  L 285.369196 -36.536095  L 285.127879 -36.536085  L 284.919159 -36.536077  L 284.771245 -36.536071  L 284.704627 -36.536069  L 284.63801 -36.536067  L 284.490095 -36.536062  L 284.281375 -36.536055  L 284.040059 -36.536047  L 283.798742 -36.53604  L 283.590022 -36.536035  L 283.442108 -36.536031  L 283.37549 -36.536029  L 283.308872 -36.536028  L 283.160958 -36.536024  L 282.952238 -36.536019  L 282.710921 -36.536014  L 282.469605 -36.53601  L 282.260884 -36.536006  L 282.11297 -36.536003  L 282.046353 -36.536002  L 281.979735 -36.536001  L 281.831821 -36.535998  L 281.6231 -36.535995  L 281.381784 -36.535992  L 281.140467 -36.535988  L 280.931747 -36.535986  L 280.783833 -36.535984  L 280.717215 -36.535983  L 280.650598 -36.535982  L 280.502683 -36.53598  L 280.293963 -36.535978  L 280.052647 -36.535976  L 279.81133 -36.535973  L 279.60261 -36.535972  L 279.454696 -36.53597  L 279.388078 -36.53597  L 279.32146 -36.535969  L 279.173546 -36.535968  L 278.964826 -36.535967  L 278.723509 -36.535965  L 278.482193 -36.535963  L 278.273473 -36.535962  L 278.125558 -36.535961  L 278.058941 -36.535961  L 277.992323 -36.53596  L 277.844409 -36.53596  L 277.635688 -36.535958  L 277.394372 -36.535957  L 277.153056 -36.535956  L 276.944335 -36.535955  L 276.796421 -36.535955  L 276.729803 -36.535954  L 276.663186 -36.535954  L 276.515271 -36.535954  L 276.306551 -36.535953  L 276.065235 -36.535952  L 275.823918 -36.535951  L 275.615198 -36.535951  L 275.467284 -36.53595  L 275.400666 -36.53595  L 275.334048 -36.53595  L 275.186134 -36.53595  L 274.977414 -36.535949  L 274.736097 -36.535948  L 274.494781 -36.535948  L 274.286061 -36.535947  L 274.138146 -36.535947  L 274.071529 -36.535947  L 274.004911 -36.535947  L 273.856997 -36.535947  L 273.648277 -36.535946  L 273.40696 -36.535946  L 273.165644 -36.535946  L 272.956923 -36.535945  L 272.809009 -36.535945  L 272.742391 -36.535945  L 272.675774 -36.535945  L 272.52786 -36.535945  L 272.319139 -36.535944  L 272.077823 -36.535944  L 271.836506 -36.535944  L 271.627786 -36.535944  L 271.479872 -36.535944  L 271.413254 -36.535944  L 271.346636 -36.535944  L 271.198722 -36.535943  L 270.990002 -36.535943  L 270.748685 -36.535943  L 270.507369 -36.535943  L 270.298649 -36.535943  L 270.150734 -36.535943  L 270.084117 -36.535943  L 270.017499 -36.535943  L 269.869585 -36.535942  L 269.660865 -36.535942  L 269.419548 -36.535942  L 269.178232 -36.535942  L 268.969511 -36.535942  L 268.821597 -36.535942  L 268.754979 -36.535942  L 268.688362 -36.535942  L 268.540448 -36.535942  L 268.331727 -36.535942  L 268.090411 -36.535942  L 267.849094 -36.535942  L 267.640374 -36.535941  L 267.49246 -36.535941  L 267.425842 -36.535941  L 267.359224 -36.535941  L 267.21131 -36.535941  L 267.00259 -36.535941  L 266.761274 -36.535941  L 266.519957 -36.535941  L 266.311237 -36.535941  L 266.163323 -36.535941  L 266.096705 -36.535941  L 266.030087 -36.535941  L 265.882173 -36.535941  L 265.673453 -36.535941  L 265.432136 -36.535941  L 265.19082 -36.535941  L 264.982099 -36.535941  L 264.834185 -36.535941  L 264.767568 -36.535941  L 264.70095 -36.535941  L 264.553036 -36.535941  L 264.344315 -36.535941  L 264.102999 -36.535941  L 263.861682 -36.535941  L 263.652962 -36.535941  L 263.505048 -36.535941  L 263.43843 -36.535941  L 263.371813 -36.535941  L 263.223898 -36.535941  L 263.015178 -36.535941  L 262.773862 -36.535941  L 262.532545 -36.535941  L 262.323825 -36.535941  L 262.175911 -36.535941  L 262.109293 -36.535941  L 262.042675 -36.535941  L 261.894761 -36.535941  L 261.686041 -36.535941  L 261.444724 -36.535941  L 261.203408 -36.535941  L 260.994688 -36.535941  L 260.846773 -36.535941  L 260.780156 -36.535941  L 260.713538 -36.535941  L 260.565624 -36.53594  L 260.356903 -36.53594  L 260.115587 -36.53594  L 259.87427 -36.53594  L 259.66555 -36.53594  L 259.517636 -36.53594  L 259.451018 -36.53594  z " />
+    </defs>
+    <g clip-path="url(#homoclinic_rev_kdv-p5a6e00acb1)">
+     <use xlink:href="#homoclinic_rev_kdv-m1969bdbf8c" x="0" y="349.450234" fill="#007f86" fill-opacity="0.12" />
+    </g>
+   </g>
+   <g id="homoclinic_rev_kdv-line2d_44">
+    <path d="M 259.451018 312.914294  L 309.052351 312.803865  L 313.281079 312.559328  L 315.698037 312.225702  L 317.718528 311.722733  L 319.328815 311.080803  L 320.657952 310.313444  L 321.920472 309.314442  L 323.035077 308.152865  L 324.155494 306.659566  L 325.243315 304.834079  L 326.331136 302.560676  L 327.451553 299.624872  L 328.499541 296.139327  L 329.472044 292.036498  L 330.559864 286.282799  L 332.620188 274.574467  L 332.976823 273.336679  L 333.218139 272.809445  L 333.459455 272.578661  L 333.668176 272.642387  L 333.949325 273.134843  L 334.30596 274.408419  L 335.278463 279.067907  L 335.426377 279.241768  L 335.635097 278.827408  L 335.876414 277.146867  L 336.32645 270.256623  L 336.964234 254.154893  L 338.084651 223.332282  L 338.534688 214.866214  L 338.984725 210.415631  L 339.199257 209.886112  L 339.265875 209.93728  L 339.413789 210.415631  L 339.622509 211.933309  L 340.105142 218.962219  L 340.742926 234.195109  L 342.072063 270.256623  L 342.5221 277.146867  L 342.763417 278.827408  L 342.972137 279.241768  L 343.186669 278.890619  L 343.401201 278.022951  L 344.301274 273.579894  L 344.582424 272.842874  L 344.730338 272.642387  L 344.939058 272.578661  L 345.180375 272.809445  L 345.630412 274.001723  L 346.059475 275.855378  L 346.959549 280.975282  L 348.569836 290.285001  L 349.617823 295.049133  L 350.496924 298.230221  L 351.584745 301.380138  L 352.705162 303.953313  L 353.886385 306.105225  L 355.082287 307.811285  L 356.26351 309.113155  L 357.383927 310.061096  L 358.713064 310.899213  L 360.250922 311.576885  L 362.009123 312.08297  L 364.238334 312.462316  L 367.177758 312.713161  L 371.763121 312.857756  L 382.637536 312.911526  L 418.947495 312.914294  L 418.947495 312.914294  " clip-path="url(#homoclinic_rev_kdv-p5a6e00acb1)" fill="none" stroke="#007f86" stroke-width="1.35" stroke-linecap="square" />
+   </g>
+   <g id="homoclinic_rev_kdv-patch_14">
+    <path d="M 251.476194 318.065703  L 251.476194 204.734703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="homoclinic_rev_kdv-patch_15">
+    <path d="M 251.476194 318.065703  L 426.922319 318.065703  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="homoclinic_rev_kdv-text_46">
+    <g transform="translate(251.476194 197.734703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="homoclinic_rev_kdv-LinLibertineO-42" d="M 1222 3520  C 1222 3859 1222 3923 1779 3923  C 2138 3923 2605 3731 2605 3078  C 2605 2534 2227 2342 1696 2342  L 1222 2342  L 1222 3520  z M 1222 2125  L 1664 2125  C 2541 2125 2906 1632 2906 1056  C 2906 589 2726 198 1754 198  C 1306 198 1222 365 1222 755  L 1222 2125  z M 947 4128  C 717 4128 371 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1178 0 1350 -13 1888 -13  C 3162 -13 3501 627 3501 1178  C 3501 1792 3072 2144 2515 2304  L 2515 2317  C 2835 2477 3123 2803 3123 3155  C 3123 3584 2938 4141 1747 4141  C 1523 4141 1178 4128 947 4128  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-28" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-64" transform="translate(29.799988 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-29" transform="translate(80.399979 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(110.199966 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(135.199951 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-42" transform="translate(160.199936 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(218.999924 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-75" transform="translate(269.399918 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6e" transform="translate(322.499908 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-64" transform="translate(376.699905 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-65" transform="translate(427.299896 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-64" transform="translate(471.999893 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(522.599884 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-4b" transform="translate(547.599869 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-64" transform="translate(611.299866 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-56" transform="translate(661.899857 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-20" transform="translate(727.099854 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-61" transform="translate(752.099838 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-64" transform="translate(797.799835 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6a" transform="translate(848.399826 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6f" transform="translate(875.599823 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-69" transform="translate(925.999817 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-6e" transform="translate(953.099808 0)" />
+     <use xlink:href="#homoclinic_rev_kdv-LinLibertineO-74" transform="translate(1007.299805 0)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="homoclinic_rev_kdv-p1b16a193f2">
+   <rect x="37.6" y="40.765703" width="175.446125" height="113.331" />
+  </clipPath>
+  <clipPath id="homoclinic_rev_kdv-p85bbf59e9b">
+   <rect x="251.476194" y="40.765703" width="175.446125" height="113.331" />
+  </clipPath>
+  <clipPath id="homoclinic_rev_kdv-p25af115e55">
+   <rect x="37.6" y="204.734703" width="175.446125" height="113.331" />
+  </clipPath>
+  <clipPath id="homoclinic_rev_kdv-p5a6e00acb1">
+   <rect x="251.476194" y="204.734703" width="175.446125" height="113.331" />
+  </clipPath>
+ </defs>
+</svg>

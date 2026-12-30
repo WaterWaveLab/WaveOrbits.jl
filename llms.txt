@@ -1,0 +1,30 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+
+# WaveOrbits.jl
+
+> Pure-Julia Layer 0 library for differential-equation orbit boundary-value problems, periodic orbits, Harmonic Balance, and homoclinic/heteroclinic/multi-pulse continuation (`WaterWaveBase`, `WaveContinuation`, `AbstractFFTs`, `FFTW`, `LinearAlgebra`, `SparseArrays`): adaptive piecewise-polynomial Gauss–Legendre orthogonal collocation with `O(M)` local stage condensation, Russell–Christiansen mesh equidistribution, and Fairgrieve–Jepson periodic-QR Floquet multipliers; unbounded-domain rational Chebyshev (`TB_n`, `TL_n`) and Olver–Townsend ultraspherical (`C^{(λ)}`) spectral BVP solvers; real Fourier Harmonic Balance (`HBM`) with dual FFTW/generic/`ContinuationJet` AFT transforms for ODEs, native `ANM` arcs, PDE breathers, and Hill stability; `HomCont`-class asymptotic projection boundary conditions, smooth real Schur subspace continuation, `R₁`/`R₂` reversibility, Muñoz-Almaraz–Doedel Hamiltonian unfolding, codimension-two homoclinic test functions, and Lin multi-pulse branch switching; and COCO-style multi-segment and coupled variational/adjoint collocation across `Float32`, `Float64`, `Double64`, and `BigFloat`.
+
+Use Julia 1.10 or later with `WaveOrbits` in the active environment. All routines preserve the caller's units and floating-point precision.
+
+```julia
+using WaveOrbits
+basis = RationalChebyshevTB(32; L = 5.0, parity = :even)
+prob = SpectralBVPProblem(
+    (U, ops, c) -> ops.D2 * U[1, :] .- c .* U[1, :] .+ 1.5 .* (U[1, :] .^ 2);
+    state_dim = 1,
+)
+x = spectral_nodes(basis)
+sol = solve_spectral_bvp(prob, basis, reshape(1.4 .* sech.(0.5 .* x) .^ 2, 1, :), 1.6)
+@assert sol.converged && abs(spectral_evaluate(sol, 0.0)[1] - 1.6) < 1e-12
+```
+
+Key conventions: every orbit problem compiles into a `WaveContinuation.ZeroProblem` via `build_zero_problem` and works seamlessly with both `PALC` and native Taylor-jet `ANM`. Gauss–Legendre collocation uses `m` Gauss points on `M` intervals with shared Gauss–Lobatto or equidistant base nodes (`M * m + 1` columns), delivering `O(h^{2m})` endpoint and period superconvergence. Use `adapt_mesh` for stiff boundary layers and relaxation cycles, `floquet_multipliers` for product-free periodic-QR stability, `RationalChebyshevTB`/`RationalChebyshevTL`/`UltrasphericalBVP` for spectral accuracy without truncation artefacts, `HarmonicBalanceProblem`/`PDEHarmonicBalanceProblem` with `hill_floquet_exponents` for smooth cycles and PDE breathers, `HomoclinicProblem`/`HeteroclinicProblem` with `ReversibleSymmetry`, `bounded_adjoint_solution`, `homoclinic_test_functions`, and `switch_multipulse` for solitary-wave and multi-pulse branches, and `MultiSegmentProblem`/`VariationalCollocationProblem`/`parameter_sensitivity` for coupled orbit chains and variational systems.
+
+## Documentation
+
+- [Getting started](https://raw.githubusercontent.com/WaterWaveLab/WaveOrbits.jl/main/README.md): Install the library and run the first orbit examples.
+- [Conventions and tests](https://raw.githubusercontent.com/WaterWaveLab/WaveOrbits.jl/main/AGENTS.md): Engine selection, field contracts, precision rules, and verification commands.
+- [Agent guide](https://raw.githubusercontent.com/WaterWaveLab/WaveOrbits.jl/main/docs/agent/SKILL.md): Concise recipes for collocation, spectral BVPs, Harmonic Balance, homoclinics, Lin switching, and multi-segment orbits.
+- [Validation targets](https://raw.githubusercontent.com/WaterWaveLab/WaveOrbits.jl/main/VALIDATION.md): Reproducible numerical benchmarks and literature targets.
+- [Online manual and pages](https://waterwavelab.org/docs/WaveOrbits/): Searchable pages, four five-act illustrated and animated tutorials, eight-formulation model catalogue, plain-text twins, and Typst PDF manual (when working in a local checkout with built documentation, see `docs/build/llms.txt` and `docs/build/*.md`).
+- [Module](https://raw.githubusercontent.com/WaterWaveLab/WaveOrbits.jl/main/src/WaveOrbits.jl): Public exports and module help.

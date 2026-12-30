@@ -1,0 +1,1497 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 421.724013 355.320081" role="img" aria-label="Four phases of one Klein–Gordon breather period. The open marker at position 0 and the moving dot on the time trace show the same displacement. Wine indicates negative excursions and navy positive ones." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="tut_spectral_hbm_anim-figure_1">
+  <g id="tut_spectral_hbm_anim-patch_1">
+   <path d="M 0 355.320081  L 421.724013 355.320081  L 421.724013 0  L 0 0  L 0 355.320081  z " fill="none" />
+  </g>
+  <g id="tut_spectral_hbm_anim-axes_1">
+   <g id="tut_spectral_hbm_anim-patch_2">
+    <path d="M 31.26125 86.199078  L 198.31385 86.199078  L 198.31385 25.960998  L 31.26125 25.960998  L 31.26125 86.199078  z " fill="none" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_1">
+    <path d="M 31.26125 56.080038  L 198.31385 56.080038  " clip-path="url(#tut_spectral_hbm_anim-p2dbe04a168)" fill="none" stroke="#c7cdd4" stroke-width="0.8" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_1">
+    <g id="tut_spectral_hbm_anim-xtick_1">
+     <g id="tut_spectral_hbm_anim-line2d_2">
+      <defs>
+       <path id="tut_spectral_hbm_anim-m74918efaec" d="M 0 0  L 0 2.4  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="51.594533" y="86.199078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_1">
+      <g transform="translate(46.081533 95.498946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_spectral_hbm_anim-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="tut_spectral_hbm_anim-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+        <path id="tut_spectral_hbm_anim-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(101.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_2">
+     <g id="tut_spectral_hbm_anim-line2d_3">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="125.939259" y="86.199078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_2">
+      <g transform="translate(124.188509 95.498946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_3">
+     <g transform="translate(97.50755 103.826461) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_spectral_hbm_anim-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="tut_spectral_hbm_anim-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="tut_spectral_hbm_anim-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="tut_spectral_hbm_anim-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="tut_spectral_hbm_anim-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="tut_spectral_hbm_anim-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="tut_spectral_hbm_anim-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="tut_spectral_hbm_anim-LinLibertineOI-78" d="M 1376 1978  L 1600 1344  L 1005 467  C 934 365 870 346 826 346  C 774 346 704 358 653 384  C 595 410 531 422 467 422  C 326 422 224 320 224 179  C 224 13 448 -64 595 -64  C 813 -64 966 32 1248 435  L 1690 1069  L 1939 294  C 2016 38 2086 -64 2304 -64  C 2528 -64 2810 58 3008 390  C 2982 448 2925 499 2854 512  C 2688 301 2605 250 2534 250  C 2477 250 2432 326 2381 486  L 2035 1517  L 2522 2234  C 2618 2381 2778 2406 2822 2406  C 2874 2406 2957 2387 3014 2342  C 3059 2304 3162 2278 3226 2278  C 3315 2278 3430 2406 3430 2554  C 3430 2714 3258 2810 3110 2810  C 2790 2810 2579 2694 2266 2246  L 1946 1786  L 1766 2349  C 1658 2682 1587 2810 1427 2810  C 1274 2810 806 2541 582 2374  C 589 2304 614 2227 666 2176  C 742 2214 954 2317 1082 2317  C 1165 2317 1229 2298 1261 2246  C 1293 2195 1331 2086 1376 1978  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_2">
+    <g id="tut_spectral_hbm_anim-ytick_1">
+     <g id="tut_spectral_hbm_anim-line2d_4">
+      <defs>
+       <path id="tut_spectral_hbm_anim-md7f4e9370e" d="M 0 0  L -2.4 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="31.26125" y="75.299125" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_4">
+      <g transform="translate(14.49625 77.899058) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_spectral_hbm_anim-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+        <path id="tut_spectral_hbm_anim-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_2">
+     <g id="tut_spectral_hbm_anim-line2d_5">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="31.26125" y="56.080038" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_5">
+      <g transform="translate(18.59375 58.679972) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_3">
+     <g id="tut_spectral_hbm_anim-line2d_6">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="31.26125" y="36.860952" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_6">
+      <g transform="translate(18.59375 39.460886) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_7">
+     <g transform="translate(10.62375 68.080038) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_spectral_hbm_anim-LinLibertineO-46" d="M 1811 2067  C 2355 2067 2374 1920 2394 1632  C 2432 1594 2566 1594 2605 1632  C 2598 1792 2592 1971 2592 2195  C 2592 2406 2598 2579 2605 2746  C 2566 2784 2432 2784 2394 2746  C 2374 2394 2355 2310 1811 2310  L 1216 2310  L 1216 3462  C 1216 3808 1293 3872 1574 3872  L 1862 3872  C 2541 3872 2701 3616 2842 3174  C 2918 3174 2989 3187 3040 3206  C 3002 3469 2906 4083 2899 4134  C 2893 4147 2886 4154 2874 4154  C 2758 4128 2733 4128 2573 4128  L 941 4128  C 736 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 339 -6 659 0 947 0  C 1235 0 1549 -6 1773 -13  C 1811 26 1811 160 1773 198  C 1325 218 1216 250 1216 781  L 1216 2067  L 1811 2067  z " transform="scale(0.015625)" />
+       <path id="tut_spectral_hbm_anim-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="tut_spectral_hbm_anim-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="tut_spectral_hbm_anim-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+       <path id="tut_spectral_hbm_anim-LinLibertineOI-75" d="M 3238 2253  C 3258 2362 3322 2560 3322 2637  C 3322 2746 3258 2810 3053 2810  C 2810 2810 2822 2528 2758 2285  L 2573 1581  C 2099 774 1786 320 1466 320  C 1350 320 1274 384 1274 557  C 1274 659 1286 794 1331 966  L 1606 2010  C 1658 2214 1741 2477 1741 2598  C 1741 2720 1702 2810 1510 2810  C 1203 2810 838 2592 544 2214  C 563 2157 602 2106 691 2106  C 858 2298 1069 2426 1133 2426  C 1178 2426 1197 2394 1197 2317  C 1197 2259 1158 2118 1114 1952  L 832 877  C 787 710 768 570 768 448  C 768 83 973 -64 1197 -64  C 1696 -64 2016 333 2470 998  L 2490 986  L 2419 736  C 2362 531 2310 269 2310 147  C 2310 26 2355 -64 2547 -64  C 2854 -64 3142 154 3437 531  C 3418 589 3379 640 3290 640  C 3123 448 2938 320 2874 320  C 2829 320 2810 352 2810 429  C 2810 486 2842 627 2880 794  L 3238 2253  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-46" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(75.599976 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6c" transform="translate(120.299973 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-64" transform="translate(146.699966 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(197.299957 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(222.299942 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-75" transform="translate(247.299927 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-FillBetweenPolyCollection_1">
+    <defs>
+     <path id="tut_spectral_hbm_anim-m4c2a0ebe12" d="M 36.725587 -299.240043  L 36.725587 -299.240043  L 59.029005 -299.240043  L 81.332423 -299.240043  L 103.635841 -299.240043  L 125.939259 -299.240043  L 148.242677 -299.240043  L 170.546095 -299.240043  L 192.849513 -299.240043  L 192.849513 -299.240043  L 192.849513 -299.936891  L 170.546095 -301.567512  L 148.242677 -307.465448  L 125.939259 -325.660253  L 103.635841 -307.465448  L 81.332423 -301.567512  L 59.029005 -299.936891  L 36.725587 -299.6011  z " />
+    </defs>
+    <g clip-path="url(#tut_spectral_hbm_anim-p2dbe04a168)">
+     <use xlink:href="#tut_spectral_hbm_anim-m4c2a0ebe12" x="0" y="355.320081" fill="#17365d" fill-opacity="0.17" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-FillBetweenPolyCollection_2" />
+   <g id="tut_spectral_hbm_anim-line2d_7">
+    <path d="M 36.725587 55.718981  L 59.029005 55.383191  L 81.332423 53.752569  L 103.635841 47.854633  L 125.939259 29.659828  L 148.242677 47.854633  L 170.546095 53.752569  L 192.849513 55.383191  " clip-path="url(#tut_spectral_hbm_anim-p2dbe04a168)" fill="none" stroke="#17365d" stroke-width="1.55" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_8">
+    <defs>
+     <path id="tut_spectral_hbm_anim-m766dccca40" d="M 0 2.35  C 0.623227 2.35 1.221013 2.102389 1.661701 1.661701  C 2.102389 1.221013 2.35 0.623227 2.35 0  C 2.35 -0.623227 2.102389 -1.221013 1.661701 -1.661701  C 1.221013 -2.102389 0.623227 -2.35 0 -2.35  C -0.623227 -2.35 -1.221013 -2.102389 -1.661701 -1.661701  C -2.102389 -1.221013 -2.35 -0.623227 -2.35 0  C -2.35 0.623227 -2.102389 1.221013 -1.661701 1.661701  C -1.221013 2.102389 -0.623227 2.35 0 2.35  z " stroke-width="1.15" />
+    </defs>
+    <g clip-path="url(#tut_spectral_hbm_anim-p2dbe04a168)">
+     <use xlink:href="#tut_spectral_hbm_anim-m766dccca40" x="125.939259" y="29.659828" fill="#fbf9f4" stroke="#17365d" stroke-width="1.15" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_3">
+    <path d="M 31.26125 86.199078  L 31.26125 25.960998  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_4">
+    <path d="M 31.26125 86.199078  L 198.31385 86.199078  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-text_8">
+    <g transform="translate(31.26125 11.112328) scale(0.087 -0.087)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_spectral_hbm_anim-LinLibertineO-4b" d="M 1222 781  L 1222 1971  C 1434 1965 1619 1894 1754 1734  L 2758 467  C 2886 301 2976 128 2989 26  C 2989 6 2995 -13 3021 -13  C 3149 -6 3226 0 3366 0  C 3584 0 3802 -6 4013 -13  C 4051 26 4051 160 4013 198  C 3827 211 3642 230 3450 467  L 2048 2131  C 1997 2189 1965 2240 1965 2291  C 1965 2336 1971 2381 2189 2605  L 3130 3571  C 3424 3885 3680 3910 3936 3930  C 3974 3968 3974 4102 3936 4141  C 3738 4134 3533 4128 3328 4128  C 3091 4128 2842 4134 2605 4141  C 2566 4102 2566 3968 2605 3930  C 2835 3904 3053 3878 2784 3597  L 1728 2470  C 1587 2323 1446 2240 1222 2221  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1485 4134 1178 4128 947 4128  C 698 4128 410 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 410 -6 704 0 954 0  C 1197 0 1491 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  z " transform="scale(0.015625)" />
+      <path id="tut_spectral_hbm_anim-LinLibertineO-2013" d="M 422 1523  L 3008 1523  C 3091 1523 3174 1651 3174 1728  C 3174 1786 3155 1837 3085 1837  L 499 1837  C 422 1837 333 1709 333 1632  C 333 1581 352 1523 422 1523  z " transform="scale(0.015625)" />
+      <path id="tut_spectral_hbm_anim-LinLibertineO-47" d="M 2413 4211  C 1344 4211 237 3373 237 1965  C 237 813 1030 -64 2253 -64  C 3008 -64 3603 96 4038 467  C 3968 525 3936 576 3936 646  L 3936 1389  C 3936 1613 4045 1677 4230 1696  C 4269 1734 4269 1888 4230 1926  C 4077 1920 3917 1914 3661 1914  C 3443 1914 3149 1920 2867 1926  C 2829 1888 2829 1734 2867 1696  C 3213 1664 3392 1645 3392 1389  L 3392 410  C 3174 205 2746 166 2400 166  C 1389 166 851 1248 851 2093  C 851 3213 1574 3981 2323 3981  C 3251 3981 3514 3450 3680 2899  C 3750 2893 3814 2906 3891 2938  C 3872 3206 3846 3462 3744 3923  C 3360 3987 3123 4211 2413 4211  z " transform="scale(0.015625)" />
+      <path id="tut_spectral_hbm_anim-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+      <path id="tut_spectral_hbm_anim-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+      <path id="tut_spectral_hbm_anim-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+      <path id="tut_spectral_hbm_anim-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-4b" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6c" transform="translate(63.699997 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(90.099991 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(134.799988 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6e" transform="translate(161.899979 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2013" transform="translate(216.099976 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-47" transform="translate(270.899963 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(339.399948 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-72" transform="translate(389.799942 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-64" transform="translate(426.999939 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(477.59993 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6e" transform="translate(527.999924 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(582.199921 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-62" transform="translate(607.199905 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-72" transform="translate(656.499893 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(693.69989 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-61" transform="translate(738.399887 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-74" transform="translate(784.099884 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-68" transform="translate(815.699875 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(869.499863 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-72" transform="translate(914.19986 0)" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-text_9">
+    <g id="tut_spectral_hbm_anim-patch_5">
+     <path d="M 167.93585 15.286266  L 198.31385 15.286266  Q 200.63785 15.286266 200.63785 12.962266  L 200.63785 5.226406  Q 200.63785 2.902406 198.31385 2.902406  L 167.93585 2.902406  Q 165.61185 2.902406 165.61185 5.226406  L 165.61185 12.962266  Q 165.61185 15.286266 167.93585 15.286266  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(167.93585 11.019547) scale(0.083 -0.083)" fill="#17365d">
+     <defs>
+      <path id="tut_spectral_hbm_anim-LinLibertineOI-74" d="M 1190 2746  L 851 2726  C 730 2720 685 2669 672 2618  C 666 2598 646 2522 646 2509  C 646 2496 666 2496 685 2496  L 1133 2496  L 742 755  C 691 544 653 352 653 230  C 653 0 768 -64 966 -64  C 1248 -64 1670 198 1894 595  C 1875 678 1830 717 1754 717  C 1459 384 1344 320 1242 320  C 1222 320 1158 333 1158 410  C 1158 467 1178 595 1229 813  L 1606 2496  L 2234 2496  C 2310 2528 2368 2694 2298 2746  L 1664 2746  L 1728 3034  C 1754 3149 1811 3341 1811 3418  C 1811 3526 1760 3590 1555 3590  C 1325 3590 1331 3302 1274 3066  L 1190 2746  z " transform="scale(0.015625)" />
+      <path id="tut_spectral_hbm_anim-LinLibertineO-2f" d="M 1875 4134  L 1613 4134  L 96 -378  L 358 -378  L 1875 4134  z " transform="scale(0.015625)" />
+      <path id="tut_spectral_hbm_anim-LinLibertineOI-54" d="M 1466 4128  C 1293 4128 1158 4186 1011 4211  C 928 3898 851 3712 710 3373  C 755 3341 845 3328 902 3328  C 1088 3750 1248 3878 1587 3878  L 2029 3878  C 2278 3878 2310 3808 2285 3629  L 1677 486  C 1638 307 1542 218 1280 192  L 1082 173  C 1056 147 1043 45 1069 -13  C 1357 -6 1587 0 1837 0  C 2080 0 2368 -6 2650 -13  C 2669 13 2688 141 2669 173  L 2451 192  C 2202 211 2131 288 2170 486  L 2778 3610  C 2822 3827 2906 3878 3123 3878  L 3469 3878  C 3802 3878 3898 3712 4006 3283  C 4070 3283 4122 3283 4198 3315  C 4128 3680 4109 3955 4128 4211  C 3917 4173 3827 4128 3603 4128  L 1466 4128  z " transform="scale(0.015625)" />
+      <path id="tut_spectral_hbm_anim-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-74" transform="translate(0 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2f" transform="translate(30.699997 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-54" transform="translate(62.999985 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-3d" transform="translate(133.059976 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(203.719958 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(250.219943 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(272.219928 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(318.719913 0.203125)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_spectral_hbm_anim-axes_2">
+   <g id="tut_spectral_hbm_anim-patch_6">
+    <path d="M 31.26125 149.340198  L 198.31385 149.340198  L 198.31385 123.757158  L 31.26125 123.757158  L 31.26125 149.340198  z " fill="none" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_9">
+    <path d="M 31.26125 136.548678  L 198.31385 136.548678  " clip-path="url(#tut_spectral_hbm_anim-pc2a08a0745)" fill="none" stroke="#c7cdd4" stroke-width="0.8" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_3">
+    <g id="tut_spectral_hbm_anim-xtick_3">
+     <g id="tut_spectral_hbm_anim-line2d_10">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="36.725587" y="149.340198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_10">
+      <g transform="translate(30.691087 158.640066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_4">
+     <g id="tut_spectral_hbm_anim-line2d_11">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="75.756569" y="149.340198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_11">
+      <g transform="translate(69.722069 158.640066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_spectral_hbm_anim-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_5">
+     <g id="tut_spectral_hbm_anim-line2d_12">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="114.78755" y="149.340198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_12">
+      <g transform="translate(108.75305 158.640066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_6">
+     <g id="tut_spectral_hbm_anim-line2d_13">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="153.818531" y="149.340198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_13">
+      <g transform="translate(147.784031 158.640066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_spectral_hbm_anim-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_7">
+     <g id="tut_spectral_hbm_anim-line2d_14">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="192.849513" y="149.340198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_14">
+      <g transform="translate(186.815013 158.640066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_15">
+     <g transform="translate(99.66755 166.967581) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_spectral_hbm_anim-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
+       <path id="tut_spectral_hbm_anim-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-54" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(59.699997 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6d" transform="translate(86.799988 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(165.799973 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(210.499969 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(235.499954 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-74" transform="translate(260.499939 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2f" transform="translate(291.199936 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-54" transform="translate(323.499924 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_4">
+    <g id="tut_spectral_hbm_anim-ytick_4">
+     <g id="tut_spectral_hbm_anim-line2d_15">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="31.26125" y="143.597957" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_16">
+      <g transform="translate(14.49625 146.197891) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_5">
+     <g id="tut_spectral_hbm_anim-line2d_16">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="31.26125" y="136.548678" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_17">
+      <g transform="translate(18.59375 139.148612) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_6">
+     <g id="tut_spectral_hbm_anim-line2d_17">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="31.26125" y="129.4994" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_18">
+      <g transform="translate(18.59375 132.099333) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_19">
+     <g transform="translate(10.62375 152.408678) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_spectral_hbm_anim-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+       <path id="tut_spectral_hbm_anim-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+       <path id="tut_spectral_hbm_anim-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-53" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(48.499985 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-74" transform="translate(75.599976 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(107.199966 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(151.899963 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-76" transform="translate(176.899948 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-61" transform="translate(226.599945 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6c" transform="translate(272.299942 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-75" transform="translate(298.699936 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(351.799927 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_18">
+    <path d="M 36.725587 126.858133  L 41.60446 127.018625  L 46.483333 127.501803  L 51.362205 128.310764  L 56.241078 129.444069  L 61.119951 130.886758  L 65.998823 132.600852  L 70.877696 134.519492  L 75.756569 136.548678  L 80.635441 138.577865  L 85.514314 140.496505  L 90.393187 142.210599  L 95.272059 143.653288  L 100.150932 144.786592  L 105.029805 145.595553  L 109.908677 146.078732  L 114.78755 146.239224  L 119.666423 146.078732  L 124.545295 145.595553  L 129.424168 144.786592  L 134.303041 143.653288  L 139.181913 142.210599  L 144.060786 140.496505  L 148.939659 138.577865  L 153.818531 136.548678  L 158.697404 134.519492  L 163.576277 132.600852  L 168.455149 130.886758  L 173.334022 129.444069  L 178.212895 128.310764  L 183.091767 127.501803  L 187.97064 127.018625  L 192.849513 126.858133  " clip-path="url(#tut_spectral_hbm_anim-pc2a08a0745)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_19">
+    <path d="M 36.725587 126.858133  " clip-path="url(#tut_spectral_hbm_anim-pc2a08a0745)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_20">
+    <defs>
+     <path id="tut_spectral_hbm_anim-m22c030299f" d="M 0 2.5  C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767  C 2.236584 1.29895 2.5 0.663008 2.5 0  C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767  C 1.29895 -2.236584 0.663008 -2.5 0 -2.5  C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767  C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0  C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767  C -1.29895 2.236584 -0.663008 2.5 0 2.5  z " stroke-width="0.75" />
+    </defs>
+    <g clip-path="url(#tut_spectral_hbm_anim-pc2a08a0745)">
+     <use xlink:href="#tut_spectral_hbm_anim-m22c030299f" x="36.725587" y="126.858133" fill="#17365d" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_7">
+    <path d="M 31.26125 149.340198  L 31.26125 123.757158  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_8">
+    <path d="M 31.26125 149.340198  L 198.31385 149.340198  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="tut_spectral_hbm_anim-axes_3">
+   <g id="tut_spectral_hbm_anim-patch_9">
+    <path d="M 249.06125 86.199078  L 416.11385 86.199078  L 416.11385 25.960998  L 249.06125 25.960998  L 249.06125 86.199078  z " fill="none" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_21">
+    <path d="M 249.06125 56.080038  L 416.11385 56.080038  " clip-path="url(#tut_spectral_hbm_anim-pf0cacf15a2)" fill="none" stroke="#c7cdd4" stroke-width="0.8" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_5">
+    <g id="tut_spectral_hbm_anim-xtick_8">
+     <g id="tut_spectral_hbm_anim-line2d_22">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="269.394533" y="86.199078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_20">
+      <g transform="translate(263.881533 95.498946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(101.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_9">
+     <g id="tut_spectral_hbm_anim-line2d_23">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="343.739259" y="86.199078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_21">
+      <g transform="translate(341.988509 95.498946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_22">
+     <g transform="translate(315.30755 103.826461) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_6">
+    <g id="tut_spectral_hbm_anim-ytick_7">
+     <g id="tut_spectral_hbm_anim-line2d_24">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="249.06125" y="75.299125" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_23">
+      <g transform="translate(232.29625 77.899058) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_8">
+     <g id="tut_spectral_hbm_anim-line2d_25">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="249.06125" y="56.080038" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_24">
+      <g transform="translate(236.39375 58.679972) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_9">
+     <g id="tut_spectral_hbm_anim-line2d_26">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="249.06125" y="36.860952" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_25">
+      <g transform="translate(236.39375 39.460886) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_26">
+     <g transform="translate(228.42375 68.080038) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-46" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(75.599976 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6c" transform="translate(120.299973 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-64" transform="translate(146.699966 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(197.299957 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(222.299942 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-75" transform="translate(247.299927 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-FillBetweenPolyCollection_3">
+    <defs>
+     <path id="tut_spectral_hbm_anim-m6ee57ecdeb" d="M 325.320768 -299.240043  L 343.739259 -299.240043  L 359.488282 -299.240043  L 343.739259 -299.240043  z " />
+    </defs>
+    <g clip-path="url(#tut_spectral_hbm_anim-pf0cacf15a2)">
+     <use xlink:href="#tut_spectral_hbm_anim-m6ee57ecdeb" x="0" y="355.320081" fill="#17365d" fill-opacity="0.17" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-FillBetweenPolyCollection_4">
+    <path d="M 254.525587 56.080038  L 254.525587 56.080038  L 276.829005 56.080038  L 299.132423 56.080038  L 321.435841 56.080038  L 325.320768 56.080038  L 321.435841 56.080038  L 299.132423 56.080038  L 276.829005 56.080038  L 254.525587 56.080038  z " clip-path="url(#tut_spectral_hbm_anim-pf0cacf15a2)" fill="#8e2a3f" fill-opacity="0.17" />
+    <path d="M 359.488282 56.080038  L 366.042677 56.080038  L 388.346095 56.080038  L 410.649513 56.080038  L 410.649513 56.080038  L 410.649513 56.080038  L 388.346095 56.080038  L 366.042677 56.080038  z " clip-path="url(#tut_spectral_hbm_anim-pf0cacf15a2)" fill="#8e2a3f" fill-opacity="0.17" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_27">
+    <path d="M 254.525587 56.080038  L 276.829005 56.080038  L 299.132423 56.080038  L 321.435841 56.080038  L 343.739259 56.080038  L 366.042677 56.080038  L 388.346095 56.080038  L 410.649513 56.080038  " clip-path="url(#tut_spectral_hbm_anim-pf0cacf15a2)" fill="none" stroke="#17365d" stroke-width="1.55" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_28">
+    <g clip-path="url(#tut_spectral_hbm_anim-pf0cacf15a2)">
+     <use xlink:href="#tut_spectral_hbm_anim-m766dccca40" x="343.739259" y="56.080038" fill="#fbf9f4" stroke="#17365d" stroke-width="1.15" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_10">
+    <path d="M 249.06125 86.199078  L 249.06125 25.960998  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_11">
+    <path d="M 249.06125 86.199078  L 416.11385 86.199078  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-text_27">
+    <g transform="translate(249.06125 11.112328) scale(0.087 -0.087)" fill="#1c1c1c">
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-4b" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6c" transform="translate(63.699997 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(90.099991 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(134.799988 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6e" transform="translate(161.899979 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2013" transform="translate(216.099976 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-47" transform="translate(270.899963 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(339.399948 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-72" transform="translate(389.799942 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-64" transform="translate(426.999939 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(477.59993 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6e" transform="translate(527.999924 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(582.199921 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-62" transform="translate(607.199905 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-72" transform="translate(656.499893 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(693.69989 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-61" transform="translate(738.399887 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-74" transform="translate(784.099884 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-68" transform="translate(815.699875 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(869.499863 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-72" transform="translate(914.19986 0)" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-text_28">
+    <g id="tut_spectral_hbm_anim-patch_12">
+     <path d="M 385.73585 15.286266  L 416.11385 15.286266  Q 418.43785 15.286266 418.43785 12.962266  L 418.43785 5.226406  Q 418.43785 2.902406 416.11385 2.902406  L 385.73585 2.902406  Q 383.41185 2.902406 383.41185 5.226406  L 383.41185 12.962266  Q 383.41185 15.286266 385.73585 15.286266  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(385.73585 11.019547) scale(0.083 -0.083)" fill="#17365d">
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-74" transform="translate(0 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2f" transform="translate(30.699997 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-54" transform="translate(62.999985 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-3d" transform="translate(133.059976 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(203.719958 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(250.219943 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-32" transform="translate(272.219928 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(318.719913 0.203125)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_spectral_hbm_anim-axes_4">
+   <g id="tut_spectral_hbm_anim-patch_13">
+    <path d="M 249.06125 149.340198  L 416.11385 149.340198  L 416.11385 123.757158  L 249.06125 123.757158  L 249.06125 149.340198  z " fill="none" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_29">
+    <path d="M 249.06125 136.548678  L 416.11385 136.548678  " clip-path="url(#tut_spectral_hbm_anim-p77fa721a1e)" fill="none" stroke="#c7cdd4" stroke-width="0.8" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_7">
+    <g id="tut_spectral_hbm_anim-xtick_10">
+     <g id="tut_spectral_hbm_anim-line2d_30">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="254.525587" y="149.340198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_29">
+      <g transform="translate(248.491087 158.640066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_11">
+     <g id="tut_spectral_hbm_anim-line2d_31">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="293.556569" y="149.340198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_30">
+      <g transform="translate(287.522069 158.640066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_12">
+     <g id="tut_spectral_hbm_anim-line2d_32">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="332.58755" y="149.340198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_31">
+      <g transform="translate(326.55305 158.640066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_13">
+     <g id="tut_spectral_hbm_anim-line2d_33">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="371.618531" y="149.340198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_32">
+      <g transform="translate(365.584031 158.640066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_14">
+     <g id="tut_spectral_hbm_anim-line2d_34">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="410.649513" y="149.340198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_33">
+      <g transform="translate(404.615013 158.640066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_34">
+     <g transform="translate(317.46755 166.967581) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-54" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(59.699997 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6d" transform="translate(86.799988 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(165.799973 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(210.499969 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(235.499954 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-74" transform="translate(260.499939 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2f" transform="translate(291.199936 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-54" transform="translate(323.499924 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_8">
+    <g id="tut_spectral_hbm_anim-ytick_10">
+     <g id="tut_spectral_hbm_anim-line2d_35">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="249.06125" y="143.597957" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_35">
+      <g transform="translate(232.29625 146.197891) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_11">
+     <g id="tut_spectral_hbm_anim-line2d_36">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="249.06125" y="136.548678" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_36">
+      <g transform="translate(236.39375 139.148612) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_12">
+     <g id="tut_spectral_hbm_anim-line2d_37">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="249.06125" y="129.4994" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_37">
+      <g transform="translate(236.39375 132.099333) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_38">
+     <g transform="translate(228.42375 152.408678) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-53" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(48.499985 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-74" transform="translate(75.599976 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(107.199966 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(151.899963 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-76" transform="translate(176.899948 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-61" transform="translate(226.599945 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6c" transform="translate(272.299942 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-75" transform="translate(298.699936 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(351.799927 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_38">
+    <path d="M 254.525587 126.858133  L 259.40446 127.018625  L 264.283333 127.501803  L 269.162205 128.310764  L 274.041078 129.444069  L 278.919951 130.886758  L 283.798823 132.600852  L 288.677696 134.519492  L 293.556569 136.548678  L 298.435441 138.577865  L 303.314314 140.496505  L 308.193187 142.210599  L 313.072059 143.653288  L 317.950932 144.786592  L 322.829805 145.595553  L 327.708677 146.078732  L 332.58755 146.239224  L 337.466423 146.078732  L 342.345295 145.595553  L 347.224168 144.786592  L 352.103041 143.653288  L 356.981913 142.210599  L 361.860786 140.496505  L 366.739659 138.577865  L 371.618531 136.548678  L 376.497404 134.519492  L 381.376277 132.600852  L 386.255149 130.886758  L 391.134022 129.444069  L 396.012895 128.310764  L 400.891767 127.501803  L 405.77064 127.018625  L 410.649513 126.858133  " clip-path="url(#tut_spectral_hbm_anim-p77fa721a1e)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_39">
+    <path d="M 254.525587 126.858133  L 259.40446 127.018625  L 264.283333 127.501803  L 269.162205 128.310764  L 274.041078 129.444069  L 278.919951 130.886758  L 283.798823 132.600852  L 288.677696 134.519492  L 293.556569 136.548678  " clip-path="url(#tut_spectral_hbm_anim-p77fa721a1e)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_40">
+    <g clip-path="url(#tut_spectral_hbm_anim-p77fa721a1e)">
+     <use xlink:href="#tut_spectral_hbm_anim-m22c030299f" x="293.556569" y="136.548678" fill="#17365d" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_14">
+    <path d="M 249.06125 149.340198  L 249.06125 123.757158  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_15">
+    <path d="M 249.06125 149.340198  L 416.11385 149.340198  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="tut_spectral_hbm_anim-axes_5">
+   <g id="tut_spectral_hbm_anim-patch_16">
+    <path d="M 31.26125 267.639078  L 198.31385 267.639078  L 198.31385 207.400998  L 31.26125 207.400998  L 31.26125 267.639078  z " fill="none" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_41">
+    <path d="M 31.26125 237.520038  L 198.31385 237.520038  " clip-path="url(#tut_spectral_hbm_anim-pb4f17b814b)" fill="none" stroke="#c7cdd4" stroke-width="0.8" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_9">
+    <g id="tut_spectral_hbm_anim-xtick_15">
+     <g id="tut_spectral_hbm_anim-line2d_42">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="51.594533" y="267.639078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_39">
+      <g transform="translate(46.081533 276.938946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(101.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_16">
+     <g id="tut_spectral_hbm_anim-line2d_43">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="125.939259" y="267.639078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_40">
+      <g transform="translate(124.188509 276.938946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_41">
+     <g transform="translate(97.50755 285.266461) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_10">
+    <g id="tut_spectral_hbm_anim-ytick_13">
+     <g id="tut_spectral_hbm_anim-line2d_44">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="31.26125" y="256.739125" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_42">
+      <g transform="translate(14.49625 259.339058) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_14">
+     <g id="tut_spectral_hbm_anim-line2d_45">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="31.26125" y="237.520038" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_43">
+      <g transform="translate(18.59375 240.119972) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_15">
+     <g id="tut_spectral_hbm_anim-line2d_46">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="31.26125" y="218.300952" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_44">
+      <g transform="translate(18.59375 220.900886) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_45">
+     <g transform="translate(10.62375 249.520038) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-46" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(75.599976 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6c" transform="translate(120.299973 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-64" transform="translate(146.699966 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(197.299957 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(222.299942 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-75" transform="translate(247.299927 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-FillBetweenPolyCollection_5" />
+   <g id="tut_spectral_hbm_anim-FillBetweenPolyCollection_6">
+    <defs>
+     <path id="tut_spectral_hbm_anim-m774e8afb54" d="M 36.725587 -117.800043  L 36.725587 -117.800043  L 59.029005 -117.800043  L 81.332423 -117.800043  L 103.635841 -117.800043  L 125.939259 -117.800043  L 148.242677 -117.800043  L 170.546095 -117.800043  L 192.849513 -117.800043  L 192.849513 -117.800043  L 192.849513 -117.103195  L 170.546095 -115.472573  L 148.242677 -109.574638  L 125.939259 -91.379832  L 103.635841 -109.574638  L 81.332423 -115.472573  L 59.029005 -117.103195  L 36.725587 -117.438986  z " />
+    </defs>
+    <g clip-path="url(#tut_spectral_hbm_anim-pb4f17b814b)">
+     <use xlink:href="#tut_spectral_hbm_anim-m774e8afb54" x="0" y="355.320081" fill="#8e2a3f" fill-opacity="0.17" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_47">
+    <path d="M 36.725587 237.881095  L 59.029005 238.216886  L 81.332423 239.847508  L 103.635841 245.745443  L 125.939259 263.940249  L 148.242677 245.745443  L 170.546095 239.847508  L 192.849513 238.216886  " clip-path="url(#tut_spectral_hbm_anim-pb4f17b814b)" fill="none" stroke="#8e2a3f" stroke-width="1.55" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_48">
+    <defs>
+     <path id="tut_spectral_hbm_anim-me7373752fa" d="M 0 2.35  C 0.623227 2.35 1.221013 2.102389 1.661701 1.661701  C 2.102389 1.221013 2.35 0.623227 2.35 0  C 2.35 -0.623227 2.102389 -1.221013 1.661701 -1.661701  C 1.221013 -2.102389 0.623227 -2.35 0 -2.35  C -0.623227 -2.35 -1.221013 -2.102389 -1.661701 -1.661701  C -2.102389 -1.221013 -2.35 -0.623227 -2.35 0  C -2.35 0.623227 -2.102389 1.221013 -1.661701 1.661701  C -1.221013 2.102389 -0.623227 2.35 0 2.35  z " stroke-width="1.15" />
+    </defs>
+    <g clip-path="url(#tut_spectral_hbm_anim-pb4f17b814b)">
+     <use xlink:href="#tut_spectral_hbm_anim-me7373752fa" x="125.939259" y="263.940249" fill="#fbf9f4" stroke="#8e2a3f" stroke-width="1.15" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_17">
+    <path d="M 31.26125 267.639078  L 31.26125 207.400998  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_18">
+    <path d="M 31.26125 267.639078  L 198.31385 267.639078  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-text_46">
+    <g transform="translate(31.26125 192.552328) scale(0.087 -0.087)" fill="#1c1c1c">
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-4b" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6c" transform="translate(63.699997 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(90.099991 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(134.799988 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6e" transform="translate(161.899979 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2013" transform="translate(216.099976 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-47" transform="translate(270.899963 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(339.399948 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-72" transform="translate(389.799942 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-64" transform="translate(426.999939 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(477.59993 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6e" transform="translate(527.999924 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(582.199921 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-62" transform="translate(607.199905 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-72" transform="translate(656.499893 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(693.69989 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-61" transform="translate(738.399887 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-74" transform="translate(784.099884 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-68" transform="translate(815.699875 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(869.499863 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-72" transform="translate(914.19986 0)" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-text_47">
+    <g id="tut_spectral_hbm_anim-patch_19">
+     <path d="M 167.93585 196.726266  L 198.31385 196.726266  Q 200.63785 196.726266 200.63785 194.402266  L 200.63785 186.666406  Q 200.63785 184.342406 198.31385 184.342406  L 167.93585 184.342406  Q 165.61185 184.342406 165.61185 186.666406  L 165.61185 194.402266  Q 165.61185 196.726266 167.93585 196.726266  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(167.93585 192.459547) scale(0.083 -0.083)" fill="#8e2a3f">
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-74" transform="translate(0 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2f" transform="translate(30.699997 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-54" transform="translate(62.999985 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-3d" transform="translate(133.059976 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(203.719958 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(250.219943 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(272.219928 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(318.719913 0.203125)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_spectral_hbm_anim-axes_6">
+   <g id="tut_spectral_hbm_anim-patch_20">
+    <path d="M 31.26125 330.780198  L 198.31385 330.780198  L 198.31385 305.197158  L 31.26125 305.197158  L 31.26125 330.780198  z " fill="none" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_49">
+    <path d="M 31.26125 317.988678  L 198.31385 317.988678  " clip-path="url(#tut_spectral_hbm_anim-p112807b9a8)" fill="none" stroke="#c7cdd4" stroke-width="0.8" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_11">
+    <g id="tut_spectral_hbm_anim-xtick_17">
+     <g id="tut_spectral_hbm_anim-line2d_50">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="36.725587" y="330.780198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_48">
+      <g transform="translate(30.691087 340.080066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_18">
+     <g id="tut_spectral_hbm_anim-line2d_51">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="75.756569" y="330.780198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_49">
+      <g transform="translate(69.722069 340.080066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_19">
+     <g id="tut_spectral_hbm_anim-line2d_52">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="114.78755" y="330.780198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_50">
+      <g transform="translate(108.75305 340.080066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_20">
+     <g id="tut_spectral_hbm_anim-line2d_53">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="153.818531" y="330.780198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_51">
+      <g transform="translate(147.784031 340.080066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_21">
+     <g id="tut_spectral_hbm_anim-line2d_54">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="192.849513" y="330.780198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_52">
+      <g transform="translate(186.815013 340.080066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_53">
+     <g transform="translate(99.66755 348.407581) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-54" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(59.699997 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6d" transform="translate(86.799988 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(165.799973 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(210.499969 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(235.499954 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-74" transform="translate(260.499939 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2f" transform="translate(291.199936 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-54" transform="translate(323.499924 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_12">
+    <g id="tut_spectral_hbm_anim-ytick_16">
+     <g id="tut_spectral_hbm_anim-line2d_55">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="31.26125" y="325.037957" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_54">
+      <g transform="translate(14.49625 327.637891) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_17">
+     <g id="tut_spectral_hbm_anim-line2d_56">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="31.26125" y="317.988678" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_55">
+      <g transform="translate(18.59375 320.588612) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_18">
+     <g id="tut_spectral_hbm_anim-line2d_57">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="31.26125" y="310.9394" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_56">
+      <g transform="translate(18.59375 313.539333) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_57">
+     <g transform="translate(10.62375 333.848678) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-53" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(48.499985 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-74" transform="translate(75.599976 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(107.199966 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(151.899963 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-76" transform="translate(176.899948 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-61" transform="translate(226.599945 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6c" transform="translate(272.299942 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-75" transform="translate(298.699936 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(351.799927 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_58">
+    <path d="M 36.725587 308.298133  L 41.60446 308.458625  L 46.483333 308.941803  L 51.362205 309.750764  L 56.241078 310.884069  L 61.119951 312.326758  L 65.998823 314.040852  L 70.877696 315.959492  L 75.756569 317.988678  L 80.635441 320.017865  L 85.514314 321.936505  L 90.393187 323.650599  L 95.272059 325.093288  L 100.150932 326.226592  L 105.029805 327.035553  L 109.908677 327.518732  L 114.78755 327.679224  L 119.666423 327.518732  L 124.545295 327.035553  L 129.424168 326.226592  L 134.303041 325.093288  L 139.181913 323.650599  L 144.060786 321.936505  L 148.939659 320.017865  L 153.818531 317.988678  L 158.697404 315.959492  L 163.576277 314.040852  L 168.455149 312.326758  L 173.334022 310.884069  L 178.212895 309.750764  L 183.091767 308.941803  L 187.97064 308.458625  L 192.849513 308.298133  " clip-path="url(#tut_spectral_hbm_anim-p112807b9a8)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_59">
+    <path d="M 36.725587 308.298133  L 41.60446 308.458625  L 46.483333 308.941803  L 51.362205 309.750764  L 56.241078 310.884069  L 61.119951 312.326758  L 65.998823 314.040852  L 70.877696 315.959492  L 75.756569 317.988678  L 80.635441 320.017865  L 85.514314 321.936505  L 90.393187 323.650599  L 95.272059 325.093288  L 100.150932 326.226592  L 105.029805 327.035553  L 109.908677 327.518732  L 114.78755 327.679224  " clip-path="url(#tut_spectral_hbm_anim-p112807b9a8)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_60">
+    <defs>
+     <path id="tut_spectral_hbm_anim-m93806d01be" d="M 0 2.5  C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767  C 2.236584 1.29895 2.5 0.663008 2.5 0  C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767  C 1.29895 -2.236584 0.663008 -2.5 0 -2.5  C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767  C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0  C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767  C -1.29895 2.236584 -0.663008 2.5 0 2.5  z " stroke-width="0.75" />
+    </defs>
+    <g clip-path="url(#tut_spectral_hbm_anim-p112807b9a8)">
+     <use xlink:href="#tut_spectral_hbm_anim-m93806d01be" x="114.78755" y="327.679224" fill="#8e2a3f" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_21">
+    <path d="M 31.26125 330.780198  L 31.26125 305.197158  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_22">
+    <path d="M 31.26125 330.780198  L 198.31385 330.780198  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="tut_spectral_hbm_anim-axes_7">
+   <g id="tut_spectral_hbm_anim-patch_23">
+    <path d="M 249.06125 267.639078  L 416.11385 267.639078  L 416.11385 207.400998  L 249.06125 207.400998  L 249.06125 267.639078  z " fill="none" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_61">
+    <path d="M 249.06125 237.520038  L 416.11385 237.520038  " clip-path="url(#tut_spectral_hbm_anim-pc1119c6349)" fill="none" stroke="#c7cdd4" stroke-width="0.8" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_13">
+    <g id="tut_spectral_hbm_anim-xtick_22">
+     <g id="tut_spectral_hbm_anim-line2d_62">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="269.394533" y="267.639078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_58">
+      <g transform="translate(263.881533 276.938946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2212" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(101.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_23">
+     <g id="tut_spectral_hbm_anim-line2d_63">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="343.739259" y="267.639078" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_59">
+      <g transform="translate(341.988509 276.938946) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_60">
+     <g transform="translate(315.30755 285.266461) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_14">
+    <g id="tut_spectral_hbm_anim-ytick_19">
+     <g id="tut_spectral_hbm_anim-line2d_64">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="249.06125" y="256.739125" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_61">
+      <g transform="translate(232.29625 259.339058) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_20">
+     <g id="tut_spectral_hbm_anim-line2d_65">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="249.06125" y="237.520038" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_62">
+      <g transform="translate(236.39375 240.119972) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_21">
+     <g id="tut_spectral_hbm_anim-line2d_66">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="249.06125" y="218.300952" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_63">
+      <g transform="translate(236.39375 220.900886) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_64">
+     <g transform="translate(228.42375 249.520038) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-46" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(75.599976 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6c" transform="translate(120.299973 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-64" transform="translate(146.699966 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(197.299957 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(222.299942 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-75" transform="translate(247.299927 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-FillBetweenPolyCollection_7">
+    <defs>
+     <path id="tut_spectral_hbm_anim-m8daf30dc75" d="M 254.525587 -117.800043  L 254.525587 -117.800043  L 276.829005 -117.800043  L 299.132423 -117.800043  L 321.435841 -117.800043  L 343.739259 -117.800043  L 366.042677 -117.800043  L 388.346095 -117.800043  L 410.649513 -117.800043  L 410.649513 -117.800043  L 410.649513 -118.187199  L 388.346095 -119.09348  L 366.042677 -122.37993  L 343.739259 -133.236649  L 321.435841 -122.37993  L 299.132423 -119.09348  L 276.829005 -118.187199  L 254.525587 -118.000637  z " />
+    </defs>
+    <g clip-path="url(#tut_spectral_hbm_anim-pc1119c6349)">
+     <use xlink:href="#tut_spectral_hbm_anim-m8daf30dc75" x="0" y="355.320081" fill="#17365d" fill-opacity="0.17" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-FillBetweenPolyCollection_8" />
+   <g id="tut_spectral_hbm_anim-line2d_67">
+    <path d="M 254.525587 237.319444  L 276.829005 237.132882  L 299.132423 236.226601  L 321.435841 232.940151  L 343.739259 222.083432  L 366.042677 232.940151  L 388.346095 236.226601  L 410.649513 237.132882  " clip-path="url(#tut_spectral_hbm_anim-pc1119c6349)" fill="none" stroke="#17365d" stroke-width="1.55" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_68">
+    <g clip-path="url(#tut_spectral_hbm_anim-pc1119c6349)">
+     <use xlink:href="#tut_spectral_hbm_anim-m766dccca40" x="343.739259" y="222.083432" fill="#fbf9f4" stroke="#17365d" stroke-width="1.15" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_24">
+    <path d="M 249.06125 267.639078  L 249.06125 207.400998  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_25">
+    <path d="M 249.06125 267.639078  L 416.11385 267.639078  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-text_65">
+    <g transform="translate(249.06125 192.552328) scale(0.087 -0.087)" fill="#1c1c1c">
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-4b" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6c" transform="translate(63.699997 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(90.099991 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(134.799988 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6e" transform="translate(161.899979 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2013" transform="translate(216.099976 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-47" transform="translate(270.899963 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(339.399948 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-72" transform="translate(389.799942 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-64" transform="translate(426.999939 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6f" transform="translate(477.59993 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6e" transform="translate(527.999924 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(582.199921 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-62" transform="translate(607.199905 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-72" transform="translate(656.499893 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(693.69989 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-61" transform="translate(738.399887 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-74" transform="translate(784.099884 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-68" transform="translate(815.699875 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(869.499863 0)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-72" transform="translate(914.19986 0)" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-text_66">
+    <g id="tut_spectral_hbm_anim-patch_26">
+     <path d="M 385.73585 196.726266  L 416.11385 196.726266  Q 418.43785 196.726266 418.43785 194.402266  L 418.43785 186.666406  Q 418.43785 184.342406 416.11385 184.342406  L 385.73585 184.342406  Q 383.41185 184.342406 383.41185 186.666406  L 383.41185 194.402266  Q 383.41185 196.726266 385.73585 196.726266  z " fill="#fbf9f4" stroke="#c7cdd4" stroke-width="0.75" stroke-linejoin="miter" />
+    </g>
+    <g transform="translate(385.73585 192.459547) scale(0.083 -0.083)" fill="#17365d">
+     <defs>
+      <path id="tut_spectral_hbm_anim-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+      <path id="tut_spectral_hbm_anim-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-74" transform="translate(0 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2f" transform="translate(30.699997 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-54" transform="translate(62.999985 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-3d" transform="translate(133.059976 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(203.719958 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(250.219943 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-38" transform="translate(272.219928 0.203125)" />
+     <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-34" transform="translate(318.719913 0.203125)" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_spectral_hbm_anim-axes_8">
+   <g id="tut_spectral_hbm_anim-patch_27">
+    <path d="M 249.06125 330.780198  L 416.11385 330.780198  L 416.11385 305.197158  L 249.06125 305.197158  L 249.06125 330.780198  z " fill="none" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_69">
+    <path d="M 249.06125 317.988678  L 416.11385 317.988678  " clip-path="url(#tut_spectral_hbm_anim-p5b0ad856d7)" fill="none" stroke="#c7cdd4" stroke-width="0.8" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_15">
+    <g id="tut_spectral_hbm_anim-xtick_24">
+     <g id="tut_spectral_hbm_anim-line2d_70">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="254.525587" y="330.780198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_67">
+      <g transform="translate(248.491087 340.080066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_25">
+     <g id="tut_spectral_hbm_anim-line2d_71">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="293.556569" y="330.780198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_68">
+      <g transform="translate(287.522069 340.080066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_26">
+     <g id="tut_spectral_hbm_anim-line2d_72">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="332.58755" y="330.780198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_69">
+      <g transform="translate(326.55305 340.080066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_27">
+     <g id="tut_spectral_hbm_anim-line2d_73">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="371.618531" y="330.780198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_70">
+      <g transform="translate(365.584031 340.080066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-xtick_28">
+     <g id="tut_spectral_hbm_anim-line2d_74">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-m74918efaec" x="410.649513" y="330.780198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_71">
+      <g transform="translate(404.615013 340.080066) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-31" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_72">
+     <g transform="translate(317.46755 348.407581) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-54" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(59.699997 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6d" transform="translate(86.799988 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(165.799973 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(210.499969 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(235.499954 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-74" transform="translate(260.499939 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2f" transform="translate(291.199936 0.203125)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineOI-54" transform="translate(323.499924 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-matplotlib.axis_16">
+    <g id="tut_spectral_hbm_anim-ytick_22">
+     <g id="tut_spectral_hbm_anim-line2d_75">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="249.06125" y="325.037957" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_73">
+      <g transform="translate(232.29625 327.637891) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_23">
+     <g id="tut_spectral_hbm_anim-line2d_76">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="249.06125" y="317.988678" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_74">
+      <g transform="translate(236.39375 320.588612) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-ytick_24">
+     <g id="tut_spectral_hbm_anim-line2d_77">
+      <g>
+       <use xlink:href="#tut_spectral_hbm_anim-md7f4e9370e" x="249.06125" y="310.9394" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_spectral_hbm_anim-text_75">
+      <g transform="translate(236.39375 313.539333) scale(0.0745 -0.0745)" fill="#1c1c1c">
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_spectral_hbm_anim-text_76">
+     <g transform="translate(228.42375 333.848678) rotate(-90) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-53" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-69" transform="translate(48.499985 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-74" transform="translate(75.599976 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(107.199966 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-20" transform="translate(151.899963 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-76" transform="translate(176.899948 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-61" transform="translate(226.599945 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-6c" transform="translate(272.299942 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-75" transform="translate(298.699936 0)" />
+      <use xlink:href="#tut_spectral_hbm_anim-LinLibertineO-65" transform="translate(351.799927 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_78">
+    <path d="M 254.525587 308.298133  L 259.40446 308.458625  L 264.283333 308.941803  L 269.162205 309.750764  L 274.041078 310.884069  L 278.919951 312.326758  L 283.798823 314.040852  L 288.677696 315.959492  L 293.556569 317.988678  L 298.435441 320.017865  L 303.314314 321.936505  L 308.193187 323.650599  L 313.072059 325.093288  L 317.950932 326.226592  L 322.829805 327.035553  L 327.708677 327.518732  L 332.58755 327.679224  L 337.466423 327.518732  L 342.345295 327.035553  L 347.224168 326.226592  L 352.103041 325.093288  L 356.981913 323.650599  L 361.860786 321.936505  L 366.739659 320.017865  L 371.618531 317.988678  L 376.497404 315.959492  L 381.376277 314.040852  L 386.255149 312.326758  L 391.134022 310.884069  L 396.012895 309.750764  L 400.891767 308.941803  L 405.77064 308.458625  L 410.649513 308.298133  " clip-path="url(#tut_spectral_hbm_anim-p5b0ad856d7)" fill="none" stroke="#c7cdd4" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_79">
+    <path d="M 254.525587 308.298133  L 259.40446 308.458625  L 264.283333 308.941803  L 269.162205 309.750764  L 274.041078 310.884069  L 278.919951 312.326758  L 283.798823 314.040852  L 288.677696 315.959492  L 293.556569 317.988678  L 298.435441 320.017865  L 303.314314 321.936505  L 308.193187 323.650599  L 313.072059 325.093288  L 317.950932 326.226592  L 322.829805 327.035553  L 327.708677 327.518732  L 332.58755 327.679224  L 337.466423 327.518732  L 342.345295 327.035553  L 347.224168 326.226592  L 352.103041 325.093288  L 356.981913 323.650599  L 361.860786 321.936505  L 366.739659 320.017865  L 371.618531 317.988678  L 376.497404 315.959492  L 381.376277 314.040852  L 386.255149 312.326758  " clip-path="url(#tut_spectral_hbm_anim-p5b0ad856d7)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-line2d_80">
+    <g clip-path="url(#tut_spectral_hbm_anim-p5b0ad856d7)">
+     <use xlink:href="#tut_spectral_hbm_anim-m22c030299f" x="386.255149" y="312.326758" fill="#17365d" stroke="#fbf9f4" stroke-width="0.75" />
+    </g>
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_28">
+    <path d="M 249.06125 330.780198  L 249.06125 305.197158  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_spectral_hbm_anim-patch_29">
+    <path d="M 249.06125 330.780198  L 416.11385 330.780198  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="tut_spectral_hbm_anim-p2dbe04a168">
+   <rect x="31.26125" y="25.960998" width="167.0526" height="60.23808" />
+  </clipPath>
+  <clipPath id="tut_spectral_hbm_anim-pc2a08a0745">
+   <rect x="31.26125" y="123.757158" width="167.0526" height="25.58304" />
+  </clipPath>
+  <clipPath id="tut_spectral_hbm_anim-pf0cacf15a2">
+   <rect x="249.06125" y="25.960998" width="167.0526" height="60.23808" />
+  </clipPath>
+  <clipPath id="tut_spectral_hbm_anim-p77fa721a1e">
+   <rect x="249.06125" y="123.757158" width="167.0526" height="25.58304" />
+  </clipPath>
+  <clipPath id="tut_spectral_hbm_anim-pb4f17b814b">
+   <rect x="31.26125" y="207.400998" width="167.0526" height="60.23808" />
+  </clipPath>
+  <clipPath id="tut_spectral_hbm_anim-p112807b9a8">
+   <rect x="31.26125" y="305.197158" width="167.0526" height="25.58304" />
+  </clipPath>
+  <clipPath id="tut_spectral_hbm_anim-pc1119c6349">
+   <rect x="249.06125" y="207.400998" width="167.0526" height="60.23808" />
+  </clipPath>
+  <clipPath id="tut_spectral_hbm_anim-p5b0ad856d7">
+   <rect x="249.06125" y="305.197158" width="167.0526" height="25.58304" />
+  </clipPath>
+ </defs>
+</svg>

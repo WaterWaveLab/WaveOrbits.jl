@@ -1,0 +1,182 @@
+[
+  {
+    "key": "gauss-collocation",
+    "name": "Adaptive piecewise-polynomial Gauss–Legendre orthogonal collocation",
+    "equation": "\\begin{aligned} u'(\\tau) &= T f(u(\\tau), p), \\quad \\tau \\in [0, 1] \\\\ u'(\\tau_{j,k}) &= T f(u(\\tau_{j,k}), p), \\quad j = 1,\\ldots,M,\\, k = 1,\\ldots,m \\\\ b(u(0), u(1), T, p) &= 0, \\quad \\int_{\\tau_{j-1}}^{\\tau_j} \\phi(\\tau)^{1/(m+1)}\\,d\\tau = \\mathrm{const} \\end{aligned}",
+    "symbols": [
+      ["u", "Continuous piecewise-polynomial state of degree ``m`` on each subinterval", "1"],
+      ["τ", "Normalized orbit coordinate in ``[0, 1]``", "1"],
+      ["T", "Physical period or domain length", "1"],
+      ["p", "Active continuation parameter", "1"],
+      ["M", "Number of mesh subintervals", "1"],
+      ["m", "Number of Gauss–Legendre collocation points per interval", "1"],
+      ["τ_k", "Shifted ``k``-th Gauss–Legendre node ``\\tau_{j,k}`` on subinterval ``j``", "1"],
+      ["b", "Boundary and coupling residual vector", "1"],
+      ["φ", "Equidistribution monitor density built from local derivative jumps", "1"]
+    ],
+    "describes": "Each subinterval represents the trajectory as a degree-``m`` polynomial at Gauss–Lobatto or equidistant nodes, enforcing the differential equation exactly at the ``m`` interior Gauss–Legendre points while sharing endpoint values for continuous assembly. Local stage condensation eliminates the internal base values on every interval in ``O(M)`` work, leaving a compact block-bidiagonal shooting system.",
+    "assumes": "The vector field ``f`` is smooth of class ``C^{2m}`` on each subinterval and the linearized boundary-value problem is isolated. Adaptive equidistribution assumes the monitor density remains bounded away from zero by smoothing adjacent interval error estimates.",
+    "suits": "Use adaptive Gauss–Legendre collocation for general two-point boundary-value problems, stiff relaxation limit cycles, boundary layers and nonlinear orbits with sharp crests. On smooth solutions, endpoint values and free periods converge at the superconvergent rate ``O(h^{2m})`` while interior polynomial values converge at ``O(h^{m+1})``.",
+    "conserves": "Endpoint continuity holds identically through shared nodal storage, and composite Gauss–Legendre quadrature integrates polynomials up to degree ``2m-1`` exactly. Physical first integrals are preserved up to ``O(h^{2m})`` unless enforced explicitly through unfolding or monitors.",
+    "solutions": "On the scalar exponential problem ``u' = p u`` with ``u(0) = 1``, the condensed transition factor across an interval of width ``h`` equals the ``(m, m)`` diagonal Padé approximant to ``\\exp(p h)``, which is A-stable and matches the exact flow to ``O(h^{2m+1})`` per step.",
+    "source": "For superconvergence at Gaussian points see [DeBoor1973](@cite), [Ascher1979](@cite) and [Ascher1995b](@cite), Section 5.4, pp. 218–227. Local stage condensation follows [Ascher1995b](@cite), Section 5.6, and [Dankowicz2013](@cite), Chapters 6–8, pp. 121–206. Mesh equidistribution follows [Russell1978](@cite) and [Ascher1995b](@cite), Chapter 9, pp. 362–385.",
+    "use": "Build a mesh with [`CollocationDiscretization`](@ref) and a problem with [`OrbitBVPProblem`](@ref). Solve one parameter slice with [`solve_orbit`](@ref), adapt breakpoints with [`adapt_mesh`](@ref), or convert into a staged problem via [`build_zero_problem`](@ref) for `PALC` or native Taylor-jet `ANM` continuation.",
+    "covers": ["gauss-collocation"]
+  },
+  {
+    "key": "periodic-orbits-floquet",
+    "name": "Periodic orbits, Hamiltonian unfolding and product-free Floquet multipliers",
+    "equation": "\\begin{aligned} u'(\\tau) &= T(f(u(\\tau), p) + \\lambda\\nabla\\mathcal{H}(u(\\tau), p)), \\quad u(0) = u(1) \\\\ \\int_{0}^{1} \\langle u(\\tau) - u_r(\\tau), u'_r(\\tau) \\rangle\\,d\\tau &= 0 \\\\ \\Delta U_j &= \\Phi_j \\Delta U_{j-1}, \\quad \\Phi_M \\cdots \\Phi_1 v = \\mu v \\end{aligned}",
+    "symbols": [
+      ["u", "Periodic state profile with ``u(0) = u(1)``", "1"],
+      ["T", "Fundamental period of the limit cycle or conservative orbit", "1"],
+      ["λ", "Artificial Hamiltonian unfolding parameter (zero on physical orbits)", "1"],
+      ["ℋ", "Conserved first integral of a conservative or Hamiltonian vector field", "1"],
+      ["u_r", "Reference periodic profile pinning the temporal phase", "1"],
+      ["Φ_j", "Condensed discrete transition matrix across subinterval ``j``", "1"],
+      ["μ", "Floquet multiplier of the linearized return map", "1"]
+    ],
+    "describes": "An autonomous periodic orbit is invariant under arbitrary shifts in time, so an integral phase condition selects one representative while freeing the period ``T``. In conservative systems where periodic orbits form one-parameter energy families at fixed parameters, adding ``\\lambda\\nabla\\mathcal{H}`` restores a regular square Jacobian with ``\\lambda = 0`` along the physical branch. Periodic QR iteration on the condensed transition factors ``\\Phi_1, \\ldots, \\Phi_M`` extracts Floquet multipliers without ever multiplying unstable matrices together.",
+    "assumes": "The reference profile has nonzero overlap ``\\int_0^1 \\langle u'(\\tau), u'_r(\\tau) \\rangle\\,d\\tau \\neq 0`` so the phase hyperplane meets the group orbit transversely. For conservative unfolding, the gradient ``\\nabla\\mathcal{H}`` is nonvanishing along the orbit and orthogonal to the Hamiltonian vector field.",
+    "suits": "Use periodic collocation with integral phase pinning for limit cycles, stiff relaxation oscillations and Hamiltonian families across period or amplitude folds. For non-autonomous periodically forced systems, fix the forcing period and omit the phase condition.",
+    "conserves": "Every autonomous periodic orbit has a trivial unit Floquet multiplier ``\\mu = 1`` associated with the tangent vector ``f(u(0), p)``. In a conservative system, multiplying the differential equation by ``\\nabla\\mathcal{H}^T`` and integrating over one period forces ``\\lambda \\int_{0}^{1} \\lVert\\nabla\\mathcal{H}\\rVert^2 d\\tau = 0``, guaranteeing ``\\lambda = 0`` on every converged orbit.",
+    "solutions": "The Stuart–Landau normal form ``\\dot{x} = p x - y - x(x^2+y^2)``, ``\\dot{y} = x + p y - y(x^2+y^2)`` has the exact circular orbit of radius ``\\sqrt{p}`` and period ``2\\pi`` with exact Floquet multipliers ``1`` and ``\\exp(-4\\pi p)``. The nonlinear pendulum ``\\theta'' + \\sin\\theta = 0`` has exact period ``4 K(\\sin^2(\\theta_0/2))``.",
+    "source": "For periodic collocation and integral phase pinning see [Doedel1991a](@cite), [Doedel2012](@cite) and [Dankowicz2013](@cite), Section 8.2, pp. 191–200. For conservative unfolding see [Munoz-Almaraz2003](@cite), pp. 4–12, and [Krauskopf2007](@cite), Chapter 9. For product-free periodic QR Floquet extraction see [Fairgrieve1991](@cite) and [Watkins2005](@cite), pp. 10–25.",
+    "use": "Construct [`PeriodicOrbitProblem`](@ref) (passing `unfolding = HamiltonianUnfolding(...)` for conservative oscillators), trace branches with [`continue_orbit`](@ref), and compute stability via [`floquet_multipliers`](@ref) and [`monodromy_matrix`](@ref).",
+    "covers": ["periodic-orbits-floquet"]
+  },
+  {
+    "key": "rational-chebyshev-ultraspherical",
+    "name": "Rational Chebyshev unbounded-domain and ultraspherical spectral boundary-value solvers",
+    "equation": "\\begin{aligned} x &= L \\frac{\\cos\\theta}{\\sin\\theta}, \\quad \\mathrm{TB}_n(x) = \\cos(n\\theta) \\\\ x &= L \\frac{1+\\xi}{1-\\xi}, \\quad \\mathrm{TL}_n(x) = T_n(\\xi) \\\\ \\mathrm{D}_{\\lambda} u &= 2^{\\lambda-1}(\\lambda-1)! \\sum_{k\\geqslant\\lambda} k\\,u_k\\,C^{(\\lambda)}_{k-\\lambda}, \\quad \\mathrm{S}_{\\lambda}: C^{(\\lambda)} \\to C^{(\\lambda+1)} \\end{aligned}",
+    "symbols": [
+      ["x", "Physical spatial coordinate on the whole real line or half-line ``x \\geqslant 0``", "1"],
+      ["L", "Positive algebraic map length scale", "1"],
+      ["θ", "Mapped angular coordinate ``\\theta \\in (0, \\pi)``", "1"],
+      ["ξ", "Mapped Chebyshev coordinate ``\\xi \\in (-1, 1)``", "1"],
+      ["TB_n", "Rational Chebyshev function of degree ``n`` on the whole line", "1"],
+      ["TL_n", "Rational Chebyshev function of degree ``n`` on the half-line", "1"],
+      ["C_k", "Ultraspherical polynomial ``C^{(\\lambda)}_k`` of parameter ``\\lambda`` and degree ``k``", "1"],
+      ["D_λ", "Sparse differentiation operator from Chebyshev to ``C^{(\\lambda)}`` series", "1"],
+      ["S_λ", "Banded basis conversion operator from ``C^{(\\lambda)}`` to ``C^{(\\lambda+1)}``", "1"]
+    ],
+    "describes": "Algebraic mappings map the entire real line or positive half-line onto a finite Chebyshev grid so smooth solitary waves and fronts converge spectrally without artificial domain truncation. On finite intervals, the ultraspherical spectral method represents ``\\lambda``-th derivatives directly in the ``C^{(\\lambda)}`` basis, yielding sparse almost-banded linear operators whose diagonally preconditioned condition number stays ``O(1)`` with respect to mode count.",
+    "assumes": "The solution is smooth on the real line and approaches finite limits at infinity; for parity-reduced bases (`:even` or `:odd`), the solution obeys exact reflection symmetry around the origin. The map scale ``L`` is matched to the characteristic pulse width.",
+    "suits": "Use rational Chebyshev bases to compute smooth solitary waves and heteroclinic kinks to machine or extended precision with dozens of unknowns, cross-checking truncated Gauss collocation directly. Use the ultraspherical operator on finite intervals when solving high-order or high-resolution linear boundary-value problems.",
+    "conserves": "Even and odd parity reductions preserve spatial reflection symmetry identically. The spectral tail ratio monitors the highest modal coefficients to confirm resolved decay at infinity and warn against under-resolved tails.",
+    "solutions": "The Korteweg–de Vries travelling-wave equation ``u'' = c u - 3u^2/2`` has the exact even pulse ``u(x) = c\\,\\mathrm{sech}^2(\\sqrt{c}\\,x/2)``, while ``u'' = u^3 - u`` has the exact odd kink ``u(x) = \\tanh(x/\\sqrt{2})``.",
+    "source": "For rational Chebyshev ``\\mathrm{TB}_n`` on the whole line and ``\\mathrm{TL}_n`` on the half-line see [Boyd1987a](@cite), [Boyd1987](@cite) and [Boyd2001](@cite), Chapter 17, pp. 357–376. For ultraspherical differentiation, conversion, and diagonally preconditioned conditioning see [Olver2013](@cite), Sections 2–4, pp. 467–482 (noting the verified factor swap correction in Eq. (2.2) on p. 467, where ``g_0`` carries ``1/\\pi`` and ``g_k`` for ``k\\geqslant 1`` carries ``2/\\pi``).",
+    "use": "Choose [`RationalChebyshevTB`](@ref), [`RationalChebyshevTL`](@ref), or [`UltrasphericalBVP`](@ref), define [`SpectralBVPProblem`](@ref), solve with [`solve_spectral_bvp`](@ref) or [`ultraspherical_linear_bvp`](@ref), and continue via [`build_zero_problem`](@ref).",
+    "covers": ["rational-chebyshev-ultraspherical"]
+  },
+  {
+    "key": "harmonic-balance-aft",
+    "name": "Harmonic Balance with Alternating Frequency–Time transforms and Hill stability",
+    "equation": "\\begin{aligned} u(t) &= a_0 + \\sum_{k=1}^{H} (a_k \\cos(k\\omega t) + b_k \\sin(k\\omega t)) \\\\ k\\omega b_k &= \\hat{f}_{c,k}(u, p), \\quad -k\\omega a_k = \\hat{f}_{s,k}(u, p), \\quad 0 = -\\hat{f}_{0}(u, p) \\\\ \\mathcal{H}\\, w &= \\sigma\\, w \\end{aligned}",
+    "symbols": [
+      ["a_0", "Constant (mean) Fourier component in ``\\mathbb{R}^d``", "1"],
+      ["a_k", "Cosine amplitude of harmonic ``k``", "1"],
+      ["b_k", "Sine amplitude of harmonic ``k``", "1"],
+      ["H", "Harmonic truncation order", "1"],
+      ["ω", "Angular frequency ``2\\pi/T`` of the periodic orbit", "1"],
+      ["ℋ", "Frequency-domain Hill stability matrix ``\\mathcal{H}_{\\mathrm{Hill}}``", "1"],
+      ["σ", "Floquet exponent in the strip ``\\lvert\\mathrm{Im}(\\sigma)\\rvert \\leqslant \\omega/2`` with multiplier ``\\mu = \\exp(\\sigma T)``", "1"]
+    ],
+    "describes": "Harmonic Balance projects a periodic ordinary or partial differential equation onto ``2H+1`` real Fourier modes. Nonlinear terms are evaluated on an oversampled uniform time grid ``N_t \\geqslant (d_p + 1) H + B + 1`` (for polynomial degree ``d_p`` and coefficient bandwidth ``B``) and transformed back to frequency space by the Alternating Frequency–Time algorithm, using `FFTW` in `Float32`/`Float64` and an exact generic real Fourier transform in `Double64`, `BigFloat` and `ContinuationJet` arithmetic so native `ANM` continuation runs without manual quadratic recasting.",
+    "assumes": "The periodic orbit or breather is analytic in time so its Fourier coefficients decay geometrically with harmonic index ``k``. Oversampling prevents polynomial aliasing into the retained harmonics.",
+    "suits": "Use Harmonic Balance for smooth nonlinear oscillators (forced Duffing frequency responses, Van der Pol cycles) and spatially discretized time-periodic PDE breathers or standing waves where Fourier modes converge rapidly and matrix-free Krylov actions scale cleanly with spatial grid size.",
+    "conserves": "Every autonomous alias-free periodic solution has a zero Floquet exponent in the Hill spectrum, and exact dealiasing preserves cubic and higher-order Hamiltonian symmetries in the truncated Galerkin equations.",
+    "solutions": "The forced Duffing oscillator ``x'' + 2\\zeta x' + x + \\alpha x^3 = F\\cos(\\omega t)`` exhibits S-shaped bending frequency responses with two saddle-node folds; the 1D cubic Klein–Gordon PDE ``u_{tt} = u_{xx} - u + u^3`` admits spatially localized time-periodic breathers below the linear phonon band ``\\omega < 1``.",
+    "source": "For high-order frequency-based Harmonic Balance with ANM see [Cochelin2009](@cite) and [Karkar2012](@cite), Chapters 4–5. For bifurcation analysis and Hill stability see [Detroux2015](@cite), [Lazarus2010](@cite) and [Krack2019](@cite). For time-periodic PDE continuation see [HannesUecker2018](@cite).",
+    "use": "Set the truncation with [`HarmonicBalanceDiscretization`](@ref), define [`HarmonicBalanceProblem`](@ref) or [`PDEHarmonicBalanceProblem`](@ref), solve with [`solve_hbm`](@ref), continue with [`build_zero_problem`](@ref) under `PALC` or `ANM`, and check stability with [`hill_floquet_exponents`](@ref).",
+    "covers": ["harmonic-balance-aft"]
+  },
+  {
+    "key": "homoclinic-projection",
+    "name": "Asymptotic projection boundary conditions and homoclinic degeneracy monitors",
+    "equation": "\\begin{aligned} u'(\\tau) &= 2T f(u(\\tau), p), \\quad \\tau \\in [0, 1] \\\\ N_u(u_{-})^{T} (u(0) - u_{-}) &= 0, \\quad N_s(u_{+})^{T} (u(1) - u_{+}) = 0 \\\\ \\psi'(\\tau) &= -2T f_u(u(\\tau), p)^{T} \\psi(\\tau), \\quad Q_u(u_{-})^{T} \\psi(0) = 0, \\quad Q_s(u_{+})^{T} \\psi(1) = 0 \\end{aligned}",
+    "symbols": [
+      ["u_-", "Hyperbolic asymptotic equilibrium as ``t \\to -\\infty``", "1"],
+      ["u_+", "Hyperbolic asymptotic equilibrium as ``t \\to +\\infty``", "1"],
+      ["T", "Half-length of the truncated physical interval ``[-T, T]``", "1"],
+      ["Q_u", "Orthonormal real Schur basis of the unstable subspace ``E^u(u_{-})``", "1"],
+      ["Q_s", "Orthonormal real Schur basis of the stable subspace ``E^s(u_{+})``", "1"],
+      ["N_u", "Orthonormal complement enforcing ``u(0) - u_{-} \\in E^u(u_{-})``", "1"],
+      ["N_s", "Orthonormal complement enforcing ``u(1) - u_{+} \\in E^s(u_{+})``", "1"],
+      ["ψ", "Normalized bounded adjoint solution along the homoclinic orbit", "1"]
+    ],
+    "describes": "Truncating a homoclinic or heteroclinic orbit to ``[-T, T]`` and projecting the endpoints onto the linear unstable and stable eigenspaces of ``u_{\\pm}`` cuts the truncation error exponentially fast at rate ``O(\\exp(-2\\mu T))`` rather than the slower ``O(\\exp(-\\mu T))`` of scalar far-field clamping. Smooth orthogonal Procrustes continuation of the ordered real Schur bases prevents sign flips along parameter branches, while the unique bounded adjoint ``\\psi(\\tau)`` supplies both inclination-flip test functions and the Lin vector.",
+    "assumes": "The asymptotic equilibria ``u_{\\pm}`` are hyperbolic with constant Morse indices along the branch, and the half-length ``T`` is large enough that the orbit endpoints lie inside the linear neighborhood of ``u_{\\pm}``.",
+    "suits": "Use projection boundary conditions for solitary waves, fronts and bores of local spatial ODEs, and monitor codimension-two homoclinic degeneracies (neutral saddle, Belyakov real-to-focus transition, saddle-node, orbit flip and inclination flip) along one-parameter branches.",
+    "conserves": "Orthonormality of the continued Schur bases holds to machine roundoff in every precision, and the bounded adjoint satisfies the exact orthogonality identity ``\\langle \\psi(\\tau), f(u(\\tau), p) \\rangle = 0`` along the entire connecting orbit.",
+    "solutions": "The Allen–Cahn travelling-wave ODE ``u'' = u^3 - u`` has the exact heteroclinic kink ``u(x) = \\tanh(x/\\sqrt{2})`` connecting ``-1`` to ``+1``; the Korteweg–de Vries ODE ``u'' = c u - 3u^2/2`` has the exact homoclinic solitary wave ``u(x) = c\\,\\mathrm{sech}^2(\\sqrt{c}\\,x/2)``.",
+    "source": "For exponential error decay of projection boundary conditions see [BEYN1990](@cite). For codimension-two homoclinic test functions and the HomCont framework see [CHAMPNEYS1994](@cite), [CHAMPNEYS1996](@cite), [Sandstede1997](@cite) and [Champneys2007](@cite).",
+    "use": "Compute asymptotic subspaces with [`asymptotic_eigenspace`](@ref) and [`continue_schur_basis`](@ref), solve connecting orbits with [`HomoclinicProblem`](@ref), [`HeteroclinicProblem`](@ref) and [`solve_connecting_orbit`](@ref), and inspect degeneracies via [`bounded_adjoint_solution`](@ref) and [`homoclinic_test_functions`](@ref).",
+    "covers": ["homoclinic-projection"]
+  },
+  {
+    "key": "reversible-hamiltonian-solitary",
+    "name": "Reversible half-interval reduction and Hamiltonian unfolding of solitary waves",
+    "equation": "\\begin{aligned} u'''' + P u'' + u - u^3 &= 0, \\quad R_1(u_1, u_2, u_3, u_4) = (u_1, -u_2, u_3, -u_4) \\\\ \\frac{2}{15} r'''' - b r'' + a r + \\frac{3}{2} r^2 - \\frac{1}{2}(r')^2 + (r r')' &= 0 \\\\ \\dot{x} &= (\\lambda I + J)\\nabla\\mathcal{H}(x), \\quad u(0) \\in \\mathrm{Fix}(R), \\quad u(1) - u_0 \\in E^s(u_0) \\end{aligned}",
+    "symbols": [
+      ["P", "Bifurcation parameter of the reversible fourth-order equation (`rev`)", "1"],
+      ["R_1", "Linear reversing involution with two-dimensional fixed space", "1"],
+      ["r", "Free-surface solitary-wave elevation of fifth-order KdV (`kdv`)", "1"],
+      ["a", "Wave-speed detuning parameter of the Champneys–Groves model", "1"],
+      ["b", "Bond-number detuning parameter of the Champneys–Groves model", "1"],
+      ["λ", "Artificial friction unfolding parameter (vanishes on physical waves)", "1"],
+      ["ℋ", "Spatial Hamiltonian energy of the fourth-order water-wave ODE", "1"]
+    ],
+    "describes": "Symmetric solitary waves in reversible systems cross the fixed subspace ``\\mathrm{Fix}(R)`` at ``t = 0``, so solving on the half-interval ``[0, T]`` with ``u(0) \\in \\mathrm{Fix}(R)`` and ``u(1) \\in E^s(u_0)`` removes translation invariance and yields an exact square codimension-zero boundary-value problem. Without exploiting reversibility, adding artificial Hamiltonian unfolding ``\\dot{x} = (\\lambda I + J)\\nabla\\mathcal{H}(x)`` regularizes codimension-zero conservative homoclinics into smooth one-parameter branches with ``\\lambda = 0``.",
+    "assumes": "The involution satisfies ``R^2 = I`` and ``f(R u, p) = -R f(u, p)`` with ``\\mathrm{dim}\\,\\mathrm{Fix}(R) = \\mathrm{dim}\\,E^s(u_0)``. In the Hamiltonian unfolding form, ``\\nabla\\mathcal{H}`` vanishes at ``u_0`` and is nonzero along the homoclinic loop.",
+    "suits": "Use reversible reduction for symmetric elevation and depression solitary waves in capillary–gravity and fourth-order dispersive models, and Hamiltonian unfolding when tracking asymmetric orbits, orbit flips or bounded adjoints without imposing symmetry.",
+    "conserves": "Along any physical homoclinic orbit of ``\\dot{x} = (\\lambda I + J)\\nabla\\mathcal{H}(x)``, integrating ``d\\mathcal{H}/dt = \\lambda \\lVert\\nabla\\mathcal{H}\\rVert^2`` from ``-\\infty`` to ``+\\infty`` forces ``\\lambda = 0`` and preserves ``\\mathcal{H}(x(t)) = \\mathcal{H}(u_0)`` identically.",
+    "solutions": "In the reversible system ``u'''' + P u'' + u - u^3 = 0`` (`AUTO` demo `rev`), the origin undergoes a Belyakov transition from real saddle to saddle-focus at ``P = -2`` and a reversible Hamiltonian–Hopf bifurcation at ``P = +2``. In the Champneys–Groves fifth-order KdV equation (`AUTO` demo `kdv`), the curve ``a = (3/5)(2b+1)(b-2)`` carries the exact strong-tail solitary wave ``r(t) = 3(b+1/2)\\,\\mathrm{sech}^2(\\sqrt{3(2b+1)/4}\\,t)`` for ``b > 2``.",
+    "source": "For reversible homoclinic orbits and `AUTO` demo `rev` see [Champneys1998](@cite) and [Doedel2012](@cite), Chapter 26, pp. 244–247. For the fifth-order KdV water-wave model and exact strong-tail solution see [Champneys1997](@cite), pp. 1–10, and [Doedel2012](@cite), Section 27.3, p. 258 (noting that p. 258 of the manual misprints the parent PDE fifth derivative ``r_{xxxxx}`` as ``r_{xxxx}``). For Hamiltonian unfolding see [Munoz-Almaraz2003](@cite).",
+    "use": "Define [`ReversibleSymmetry`](@ref) and pass `reversibility = ...` or `unfolding = HamiltonianUnfolding(...)` to [`HomoclinicProblem`](@ref), then solve via [`solve_connecting_orbit`](@ref) or continue with [`build_zero_problem`](@ref).",
+    "covers": ["reversible-hamiltonian-solitary"]
+  },
+  {
+    "key": "lin-multipulse",
+    "name": "Lin's method multi-pulse solitary-wave branch switching",
+    "equation": "\\begin{aligned} u^{(k)'}(\\tau) &= L_k f(u^{(k)}(\\tau), p), \\quad k = 1, \\ldots, N+1 \\\\ u^{(j+1)}(0) - u^{(j)}(1) &= \\xi_j Z, \\quad \\langle u^{(j)}(1) - u_s, n_s \\rangle = 0 \\\\ \\xi_j(T_1, \\ldots, T_{N-1}, p) &= 0, \\quad Z = \\psi(\\tau_s) / \\lVert \\psi(\\tau_s) \\rVert \\end{aligned}",
+    "symbols": [
+      ["N", "Number of pulses in the multi-homoclinic bound state", "1"],
+      ["L_k", "Physical duration of segment ``k`` (inner durations ``L_2, \\ldots, L_N`` equal the return times ``T_1, \\ldots, T_{N-1}``)", "1"],
+      ["T_j", "Pulse-to-pulse return time ``T_j`` (``j = 1, \\ldots, N-1``) between consecutive junctions", "1"],
+      ["Z", "Normalized Lin vector given by the bounded adjoint ``\\psi`` projected into the section", "1"],
+      ["u_s", "Cross-section anchor point with unit normal ``n_s``", "1"],
+      ["ξ_j", "Signed Lin gap across the ``j``-th pulse junction (``j = 1, \\ldots, N``)", "1"]
+    ],
+    "describes": "Near a saddle-focus equilibrium or an orbit-flip bifurcation, an ``N``-pulse homoclinic solitary wave stays close to ``N`` translated copies of the primary pulse joined by long excursions near the equilibrium. Splitting the orbit into ``N+1`` coupled segments that meet inside a Poincaré cross-section orthogonal to ``n_s`` allows a one-dimensional signed jump ``u^{(j+1)}(0) - u^{(j)}(1) = \\xi_j Z`` along the unique bounded adjoint direction ``Z``; zeros of the gap functions ``\\xi_j = 0`` locate genuine smooth ``N``-pulse solitary waves.",
+    "assumes": "The primary 1-pulse homoclinic orbit is non-degenerate with a one-dimensional bounded adjoint kernel spanned by ``\\psi``, and the chosen pulse separations place intermediate turnarounds inside the linear oscillatory or flip tail of the equilibrium.",
+    "suits": "Use Lin's method to switch systematically from a primary solitary wave onto 2-pulse, 3-pulse and higher multi-pulse bound-state families in fifth-order Korteweg–de Vries and Kawahara water-wave equations.",
+    "conserves": "When every gap vanishes (``\\xi_j = 0``), the glued segments form a globally smooth ``C^1`` homoclinic trajectory sharing the exact asymptotic energy shell ``\\mathcal{H}(u_0)``.",
+    "solutions": "In the saddle-focus regime of the Kawahara and fourth-order Hamiltonian equations, infinitely many symmetric and asymmetric 2-pulse states ``2(1), 2(2), \\ldots`` and 3-pulse states ``3(1,1), \\ldots`` bifurcate with separations quantized by half the oscillatory tail wavelength ``\\pi / \\omega_{\\mathrm{tail}}``.",
+    "source": "For the functional-analytic bifurcation equation see [Lin1990](@cite). For the numerical continuation algorithm see [OLDEMAN2003](@cite), [Champneys2007](@cite) and [Doedel2012](@cite), Chapter 27, pp. 252–261. For Hamiltonian water-wave multi-pulses see [Buffoni1996](@cite), [Champneys1997](@cite) and [Chardard2009](@cite).",
+    "use": "Compute a primary orbit and its [`bounded_adjoint_solution`](@ref), assemble [`LinMultiPulseProblem`](@ref) and [`lin_gap_problem`](@ref), or jump directly onto converged ``N``-pulse waves with [`switch_multipulse`](@ref).",
+    "covers": ["lin-multipulse"]
+  },
+  {
+    "key": "multisegment-variational",
+    "name": "Multi-segment boundary-value chains and coupled variational collocation",
+    "equation": "\\begin{aligned} u^{(k)'}(\\tau) &= T_k f^{(k)}(u^{(k)}(\\tau), p), \\quad g(u^{(1)}(0), \\ldots, u^{(K)}(1), T_1, \\ldots, T_K, p) = 0 \\\\ v'(\\tau) &= T f_u(u(\\tau), p) v(\\tau), \\quad v(1) = \\mu v(0) \\\\ \\psi'(\\tau) &= -T f_u(u(\\tau), p)^{T} \\psi(\\tau) - T \\nabla_u L(u(\\tau), p) \\end{aligned}",
+    "symbols": [
+      ["u_k", "State trajectory ``u^{(k)}`` on segment ``k = 1, \\ldots, K``", "1"],
+      ["T_k", "Duration of segment ``k`` (fixed or free)", "1"],
+      ["g", "Algebraic coupling and switching-surface glue residual", "1"],
+      ["v", "Forward tangent variation (Floquet eigenbundle or sensitivity)", "1"],
+      ["ψ", "Adjoint or costate trajectory (PRC or optimal control)", "1"],
+      ["μ", "Scalar Floquet multiplier or adjoint normalization multiplier", "1"],
+      ["L", "Running cost density in boundary-value optimal control", "1"]
+    ],
+    "describes": "Multi-segment collocation couples an arbitrary chain of segments carrying distinct vector fields, durations and meshes through algebraic glue equations, capturing piecewise-smooth hybrid periodic orbits, heteroclinic cycles and saddle-to-cycle connections. Coupled variational collocation solves the state orbit simultaneously with its forward-tangent or adjoint equation for Floquet eigenbundles, periodic Phase Response Curves, exact parameter sensitivities and boundary-value optimal control.",
+    "assumes": "Each segment is smooth on its own subinterval, and the algebraic coupling rows together with integral constraints balance the total number of nodal, period and auxiliary unknowns.",
+    "suits": "Use multi-segment collocation for hybrid/impact cycles, heteroclinic loops and orbit families feeding higher-dimensional manifold continuation, and variational collocation whenever eigenvectors, adjoints, Phase Response Curves or exact sensitivities must be continued alongside the nonlinear orbit.",
+    "conserves": "On a periodic orbit with isolated unit multiplier, the unique periodic adjoint normalized by ``\\langle \\psi(0), f(u(0), p) \\rangle = 1`` maintains constant inner product ``\\langle \\psi(\\tau), f(u(\\tau), p) \\rangle = 1`` at every ``\\tau \\in [0, 1]``.",
+    "solutions": "On a piecewise-linear two-segment oscillator with stiffness ``p`` on ``u_1 \\geqslant 0`` and ``4p`` on ``u_1 \\leqslant 0``, the exact segment durations are ``T_1 = \\pi/\\sqrt{p}`` and ``T_2 = \\pi/(2\\sqrt{p})``. On the Stuart–Landau cycle of radius ``r_0 = \\sqrt{p}``, the exact periodic Phase Response Curve is ``\\psi(t) = r_0^{-1}(-\\sin t, \\cos t)``.",
+    "source": "For multi-segment and variational collocation see [Dankowicz2013](@cite), Chapters 9–10, pp. 213–287, and [Ahsan2022](@cite). For boundary-value optimal control via successive continuation see [Doedel1991a](@cite) and [Doedel2012](@cite), Section 17.3, pp. 194–196.",
+    "use": "Combine [`SegmentSpec`](@ref) entries in [`MultiSegmentProblem`](@ref) and solve with [`solve_multisegment`](@ref) or [`continue_multisegment`](@ref); solve coupled tangent, adjoint or optimal-control problems with [`VariationalCollocationProblem`](@ref), [`solve_variational`](@ref) and [`parameter_sensitivity`](@ref).",
+    "covers": ["multisegment-variational"]
+  }
+]

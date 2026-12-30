@@ -1,0 +1,782 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 434.426038 245.789531" role="img" aria-label="The Bratu errors compare polynomial degrees two, three and four. The lower right panel shows positive interior errors on the two grids. At fixed interval count the largest boundary layer errors are 0.00175 on the uniform grid and 2.63e-07 on the adapted grid." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="collocation_convergence-figure_1">
+  <g id="collocation_convergence-patch_1">
+   <path d="M 0 245.789531  L 434.426038 245.789531  L 434.426038 0  L 0 0  L 0 245.789531  z " fill="none" />
+  </g>
+  <g id="collocation_convergence-axes_1">
+   <g id="collocation_convergence-patch_2">
+    <path d="M 39.928281 214.405  L 211.563538 214.405  L 211.563538 40.785  L 39.928281 40.785  L 39.928281 214.405  z " fill="none" />
+   </g>
+   <g id="collocation_convergence-matplotlib.axis_1">
+    <g id="collocation_convergence-xtick_1">
+     <g id="collocation_convergence-line2d_1">
+      <defs>
+       <path id="collocation_convergence-m9d2646fa72" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#collocation_convergence-m9d2646fa72" x="47.729884" y="214.405" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_1">
+      <g transform="translate(45.869884 226.48875) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="collocation_convergence-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#collocation_convergence-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-xtick_2">
+     <g id="collocation_convergence-line2d_2">
+      <g>
+       <use xlink:href="#collocation_convergence-m9d2646fa72" x="99.740568" y="214.405" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_2">
+      <g transform="translate(97.880568 226.48875) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="collocation_convergence-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#collocation_convergence-LinLibertineO-38" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-xtick_3">
+     <g id="collocation_convergence-line2d_3">
+      <g>
+       <use xlink:href="#collocation_convergence-m9d2646fa72" x="151.751251" y="214.405" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_3">
+      <g transform="translate(148.031251 226.48875) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="collocation_convergence-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+        <path id="collocation_convergence-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#collocation_convergence-LinLibertineO-31" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-36" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-xtick_4">
+     <g id="collocation_convergence-line2d_4">
+      <g>
+       <use xlink:href="#collocation_convergence-m9d2646fa72" x="203.761935" y="214.405" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_4">
+      <g transform="translate(200.041935 226.48875) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="collocation_convergence-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+        <path id="collocation_convergence-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#collocation_convergence-LinLibertineO-33" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-32" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-text_5">
+     <g transform="translate(103.74091 238.642969) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="collocation_convergence-LinLibertineO-49" d="M 1222 781  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1498 4134 1190 4128 947 4128  C 730 4128 422 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 410 -6 717 0 954 0  C 1178 0 1491 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineOI-4d" d="M 4192 557  C 4173 390 4083 198 3917 186  L 3750 173  C 3718 166 3686 154 3686 122  L 3674 0  L 3686 -13  C 3981 -6 4166 0 4346 0  C 4531 0 4749 -6 5037 -13  L 5050 0  L 5062 122  C 5062 154 5043 166 5005 173  L 4838 186  C 4685 192 4646 282 4646 410  C 4646 454 4653 506 4659 557  L 5050 3674  C 5069 3840 5152 3930 5338 3942  L 5504 3955  C 5530 3955 5574 3955 5581 4000  L 5594 4128  L 5581 4141  L 4774 4141  L 2835 883  C 2797 819 2778 794 2765 794  C 2746 794 2739 819 2733 877  L 2106 4134  L 1184 4141  L 1171 4128  L 1158 4000  C 1152 3968 1165 3955 1210 3955  L 1382 3942  C 1530 3930 1587 3891 1587 3795  C 1587 3763 1581 3718 1568 3674  L 666 550  C 621 378 538 198 346 186  L 179 173  C 141 173 115 154 115 122  L 102 0  L 115 -13  C 301 -6 512 0 659 0  C 806 0 1043 -6 1222 -13  L 1242 0  L 1248 122  C 1248 154 1229 173 1197 173  L 1043 186  C 915 192 870 269 870 378  C 870 429 883 486 902 550  L 1709 3354  L 1722 3354  L 2342 32  C 2355 -13 2387 -38 2426 -38  C 2458 -38 2490 -19 2522 32  L 4563 3418  L 4576 3418  L 4192 557  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#collocation_convergence-LinLibertineO-49" transform="translate(0 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6e" transform="translate(29.699997 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-74" transform="translate(83.899994 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-65" transform="translate(115.499985 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-72" transform="translate(160.199982 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-76" transform="translate(197.399979 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-61" transform="translate(247.099976 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6c" transform="translate(292.799973 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-73" transform="translate(319.199966 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(358.199951 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(383.199936 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineOI-4d" transform="translate(408.199921 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="collocation_convergence-matplotlib.axis_2">
+    <g id="collocation_convergence-ytick_1">
+     <g id="collocation_convergence-line2d_5">
+      <path d="M 39.928281 172.19233  L 211.563538 172.19233  " clip-path="url(#collocation_convergence-pbf190e9293)" fill="none" stroke="#c7cdd4" stroke-width="0.5" stroke-linecap="square" />
+     </g>
+     <g id="collocation_convergence-line2d_6">
+      <defs>
+       <path id="collocation_convergence-mb32ab138d6" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#collocation_convergence-mb32ab138d6" x="39.928281" y="172.19233" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_6">
+      <g transform="translate(17.428281 174.984205) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="collocation_convergence-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+        <path id="collocation_convergence-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#collocation_convergence-LinLibertineO-31" transform="translate(0 0.565625)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(46.499985 0.565625)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-2212" transform="translate(93.768329 31.3) scale(0.7)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-31" transform="translate(132.268318 31.3) scale(0.7)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-32" transform="translate(164.818307 31.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-ytick_2">
+     <g id="collocation_convergence-line2d_7">
+      <path d="M 39.928281 131.881464  L 211.563538 131.881464  " clip-path="url(#collocation_convergence-pbf190e9293)" fill="none" stroke="#c7cdd4" stroke-width="0.5" stroke-linecap="square" />
+     </g>
+     <g id="collocation_convergence-line2d_8">
+      <g>
+       <use xlink:href="#collocation_convergence-mb32ab138d6" x="39.928281" y="131.881464" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_7">
+      <g transform="translate(19.988281 134.673339) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="collocation_convergence-LinLibertineO-39" d="M 2144 1869  C 1939 1728 1728 1722 1619 1722  C 992 1722 851 2336 851 2656  C 851 3360 1120 3680 1434 3680  C 1837 3680 2202 3462 2202 2368  C 2202 2221 2182 2048 2144 1869  z M 2086 1632  C 1914 1050 1510 403 659 90  C 659 13 685 -45 736 -77  C 1382 115 1779 384 2138 800  C 2534 1261 2733 1843 2733 2349  C 2733 3648 1997 3904 1504 3904  C 666 3904 320 3091 320 2541  C 320 1990 614 1498 1485 1498  C 1651 1498 1894 1549 2086 1632  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#collocation_convergence-LinLibertineO-31" transform="translate(0 0.565625)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(46.499985 0.565625)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-2212" transform="translate(93.768329 31.3) scale(0.7)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-39" transform="translate(132.268318 31.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-ytick_3">
+     <g id="collocation_convergence-line2d_9">
+      <path d="M 39.928281 91.570599  L 211.563538 91.570599  " clip-path="url(#collocation_convergence-pbf190e9293)" fill="none" stroke="#c7cdd4" stroke-width="0.5" stroke-linecap="square" />
+     </g>
+     <g id="collocation_convergence-line2d_10">
+      <g>
+       <use xlink:href="#collocation_convergence-mb32ab138d6" x="39.928281" y="91.570599" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_8">
+      <g transform="translate(19.988281 94.362474) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#collocation_convergence-LinLibertineO-31" transform="translate(0 0.5)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(46.499985 0.5)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-2212" transform="translate(93.768329 31.234375) scale(0.7)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-36" transform="translate(132.268318 31.234375) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-ytick_4">
+     <g id="collocation_convergence-line2d_11">
+      <path d="M 39.928281 51.259733  L 211.563538 51.259733  " clip-path="url(#collocation_convergence-pbf190e9293)" fill="none" stroke="#c7cdd4" stroke-width="0.5" stroke-linecap="square" />
+     </g>
+     <g id="collocation_convergence-line2d_12">
+      <g>
+       <use xlink:href="#collocation_convergence-mb32ab138d6" x="39.928281" y="51.259733" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_9">
+      <g transform="translate(19.988281 54.051608) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#collocation_convergence-LinLibertineO-31" transform="translate(0 0.565625)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(46.499985 0.565625)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-2212" transform="translate(93.768329 31.3) scale(0.7)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-33" transform="translate(132.268318 31.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-text_10">
+     <g transform="translate(11.321719 148.958047) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="collocation_convergence-LinLibertineO-4e" d="M 3558 3277  L 3558 1184  C 3558 1062 3558 992 3514 992  C 3488 992 3392 1107 3206 1344  L 1011 4128  L 147 4141  C 109 4102 109 3968 147 3930  C 422 3910 614 3686 653 3520  L 653 851  C 653 282 544 243 96 198  C 58 160 58 26 96 -13  C 371 -6 659 0 813 0  C 960 0 1254 -6 1523 -13  C 1562 26 1562 160 1523 198  C 1075 243 966 269 966 851  L 966 2810  C 966 3027 966 3123 1018 3123  C 1056 3123 1126 3053 1235 2912  L 3469 90  C 3539 -6 3622 -64 3725 -64  C 3814 -64 3872 13 3872 134  L 3872 3277  C 3872 3846 3981 3885 4429 3930  C 4467 3968 4467 4102 4429 4141  C 4166 4134 3859 4128 3712 4128  C 3571 4128 3283 4134 3002 4141  C 2963 4102 2963 3968 3002 3930  C 3450 3885 3558 3859 3558 3277  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#collocation_convergence-LinLibertineO-4e" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6f" transform="translate(69.899994 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-64" transform="translate(120.299988 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-61" transform="translate(170.899979 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6c" transform="translate(216.599976 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(242.999969 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-65" transform="translate(267.999954 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-72" transform="translate(312.699951 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-72" transform="translate(349.899948 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6f" transform="translate(387.099945 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-72" transform="translate(437.499939 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="collocation_convergence-line2d_13">
+    <path d="M 47.729884 50.771991  L 99.740568 66.714634  L 151.751251 82.838736  L 203.761935 99.004756  " clip-path="url(#collocation_convergence-pbf190e9293)" fill="none" stroke="#17365d" stroke-width="1.22" stroke-linecap="square" />
+    <defs>
+     <path id="collocation_convergence-m862c97be6a" d="M 0 1.8  C 0.477366 1.8 0.935244 1.610341 1.272792 1.272792  C 1.610341 0.935244 1.8 0.477366 1.8 0  C 1.8 -0.477366 1.610341 -0.935244 1.272792 -1.272792  C 0.935244 -1.610341 0.477366 -1.8 0 -1.8  C -0.477366 -1.8 -0.935244 -1.610341 -1.272792 -1.272792  C -1.610341 -0.935244 -1.8 -0.477366 -1.8 0  C -1.8 0.477366 -1.610341 0.935244 -1.272792 1.272792  C -0.935244 1.610341 -0.477366 1.8 0 1.8  z " stroke-width="0.85" />
+    </defs>
+    <g clip-path="url(#collocation_convergence-pbf190e9293)">
+     <use xlink:href="#collocation_convergence-m862c97be6a" x="47.729884" y="50.771991" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m862c97be6a" x="99.740568" y="66.714634" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m862c97be6a" x="151.751251" y="82.838736" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m862c97be6a" x="203.761935" y="99.004756" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+    </g>
+   </g>
+   <g id="collocation_convergence-line2d_14">
+    <path d="M 47.729884 78.812994  L 99.740568 103.023787  L 151.751251 127.274562  L 203.761935 151.538956  " clip-path="url(#collocation_convergence-pbf190e9293)" fill="none" stroke-dasharray="6.1,2.44" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.22" />
+    <defs>
+     <path id="collocation_convergence-m8dec2e65a1" d="M -1.8 1.8  L 1.8 1.8  L 1.8 -1.8  L -1.8 -1.8  z " stroke-width="0.85" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#collocation_convergence-pbf190e9293)">
+     <use xlink:href="#collocation_convergence-m8dec2e65a1" x="47.729884" y="78.812994" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m8dec2e65a1" x="99.740568" y="103.023787" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m8dec2e65a1" x="151.751251" y="127.274562" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m8dec2e65a1" x="203.761935" y="151.538956" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="collocation_convergence-line2d_15">
+    <path d="M 47.729884 110.685149  L 99.740568 142.638706  L 151.751251 174.928347  L 203.761935 204.418009  " clip-path="url(#collocation_convergence-pbf190e9293)" fill="none" stroke-dasharray="1.952,1.952" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.22" />
+    <defs>
+     <path id="collocation_convergence-me93c876a3b" d="M -0 2.545584  L 2.545584 0  L 0 -2.545584  L -2.545584 -0  z " stroke-width="0.85" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#collocation_convergence-pbf190e9293)">
+     <use xlink:href="#collocation_convergence-me93c876a3b" x="47.729884" y="110.685149" fill="#ffffff" stroke="#007f86" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-me93c876a3b" x="99.740568" y="142.638706" fill="#ffffff" stroke="#007f86" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-me93c876a3b" x="151.751251" y="174.928347" fill="#ffffff" stroke="#007f86" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-me93c876a3b" x="203.761935" y="204.418009" fill="#ffffff" stroke="#007f86" stroke-width="0.85" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="collocation_convergence-patch_3">
+    <path d="M 39.928281 214.405  L 39.928281 40.785  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="collocation_convergence-patch_4">
+    <path d="M 39.928281 214.405  L 211.563538 214.405  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="collocation_convergence-text_11">
+    <g transform="translate(39.928281 11.785) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="collocation_convergence-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+      <path id="collocation_convergence-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      <path id="collocation_convergence-LinLibertineO-42" d="M 1222 3520  C 1222 3859 1222 3923 1779 3923  C 2138 3923 2605 3731 2605 3078  C 2605 2534 2227 2342 1696 2342  L 1222 2342  L 1222 3520  z M 1222 2125  L 1664 2125  C 2541 2125 2906 1632 2906 1056  C 2906 589 2726 198 1754 198  C 1306 198 1222 365 1222 755  L 1222 2125  z M 947 4128  C 717 4128 371 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1178 0 1350 -13 1888 -13  C 3162 -13 3501 627 3501 1178  C 3501 1792 3072 2144 2515 2304  L 2515 2317  C 2835 2477 3123 2803 3123 3155  C 3123 3584 2938 4141 1747 4141  C 1523 4141 1178 4128 947 4128  z " transform="scale(0.015625)" />
+      <path id="collocation_convergence-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+      <path id="collocation_convergence-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+      <path id="collocation_convergence-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#collocation_convergence-LinLibertineO-28" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-61" transform="translate(29.799988 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-29" transform="translate(75.499985 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(105.299973 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(130.299957 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-42" transform="translate(155.299942 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-72" transform="translate(214.09993 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-61" transform="translate(251.299927 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-74" transform="translate(296.999924 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-75" transform="translate(328.599915 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(381.699905 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-63" transform="translate(406.69989 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-6f" transform="translate(449.499878 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-6e" transform="translate(499.899872 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-76" transform="translate(554.099869 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-65" transform="translate(603.799866 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-72" transform="translate(648.499863 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-67" transform="translate(685.69986 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-65" transform="translate(735.699844 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-6e" transform="translate(780.399841 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-63" transform="translate(834.599838 0)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-65" transform="translate(877.399826 0)" />
+    </g>
+   </g>
+   <g id="collocation_convergence-legend_1">
+    <g id="collocation_convergence-line2d_16">
+     <path d="M 67.30591 27.9763  L 73.70591 27.9763  L 80.10591 27.9763  " fill="none" stroke="#17365d" stroke-width="1.22" stroke-linecap="square" />
+     <g>
+      <use xlink:href="#collocation_convergence-m862c97be6a" x="73.70591" y="27.9763" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     </g>
+    </g>
+    <g id="collocation_convergence-text_12">
+     <g transform="translate(83.70591 30.7763) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="collocation_convergence-LinLibertineOI-6d" d="M 1165 2054  L 794 461  C 768 333 717 173 717 109  C 717 0 774 -64 979 -64  C 1222 -64 1210 218 1267 461  L 1530 1491  C 2029 2214 2387 2426 2592 2426  C 2720 2426 2758 2381 2758 2189  C 2758 2112 2752 1958 2707 1760  L 2394 461  C 2368 326 2317 173 2317 109  C 2317 0 2374 -64 2579 -64  C 2822 -64 2816 218 2867 461  L 3117 1466  C 3661 2227 3910 2426 4115 2426  C 4237 2426 4301 2381 4301 2189  C 4301 2118 4294 1933 4243 1734  L 3994 730  C 3923 461 3878 205 3878 147  C 3878 19 3994 -64 4083 -64  C 4461 -64 4813 122 5030 646  C 5018 704 4973 736 4890 736  C 4736 493 4557 320 4442 320  C 4403 320 4390 358 4390 390  C 4390 410 4410 570 4429 646  L 4730 1786  C 4768 1933 4794 2131 4794 2253  C 4794 2656 4602 2810 4403 2810  C 3949 2810 3597 2419 3226 1952  C 3245 2054 3251 2170 3251 2253  C 3251 2701 3059 2810 2880 2810  C 2419 2810 2003 2470 1626 1984  L 1613 1990  L 1626 2048  C 1690 2298 1766 2541 1766 2650  C 1766 2739 1722 2790 1638 2790  C 1434 2790 1146 2746 845 2707  C 800 2656 813 2586 851 2528  L 1107 2509  C 1184 2502 1222 2445 1222 2381  C 1222 2317 1203 2234 1165 2054  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#collocation_convergence-LinLibertineOI-6d" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-3d" transform="translate(93.959985 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-32" transform="translate(164.619968 0)" />
+     </g>
+    </g>
+    <g id="collocation_convergence-line2d_17">
+     <path d="M 109.06591 27.9763  L 115.46591 27.9763  L 121.86591 27.9763  " fill="none" stroke-dasharray="6.1,2.44" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.22" />
+     <g>
+      <use xlink:href="#collocation_convergence-m8dec2e65a1" x="115.46591" y="27.9763" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="collocation_convergence-text_13">
+     <g transform="translate(125.46591 30.7763) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#collocation_convergence-LinLibertineOI-6d" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-3d" transform="translate(93.959985 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-33" transform="translate(164.619968 0)" />
+     </g>
+    </g>
+    <g id="collocation_convergence-line2d_18">
+     <path d="M 150.82591 27.9763  L 157.22591 27.9763  L 163.62591 27.9763  " fill="none" stroke-dasharray="1.952,1.952" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.22" />
+     <g>
+      <use xlink:href="#collocation_convergence-me93c876a3b" x="157.22591" y="27.9763" fill="#ffffff" stroke="#007f86" stroke-width="0.85" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="collocation_convergence-text_14">
+     <g transform="translate(167.22591 30.7763) scale(0.08 -0.08)" fill="#1c1c1c">
+      <use xlink:href="#collocation_convergence-LinLibertineOI-6d" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-3d" transform="translate(93.959985 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-34" transform="translate(164.619968 0)" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="collocation_convergence-axes_2">
+   <g id="collocation_convergence-patch_5">
+    <path d="M 257.750781 93.338333  L 429.386038 93.338333  L 429.386038 40.785  L 257.750781 40.785  L 257.750781 93.338333  z " fill="none" />
+   </g>
+   <g id="collocation_convergence-matplotlib.axis_3">
+    <g id="collocation_convergence-xtick_5">
+     <g id="collocation_convergence-line2d_19">
+      <g>
+       <use xlink:href="#collocation_convergence-m9d2646fa72" x="265.552384" y="93.338333" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-xtick_6">
+     <g id="collocation_convergence-line2d_20">
+      <g>
+       <use xlink:href="#collocation_convergence-m9d2646fa72" x="304.560397" y="93.338333" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-xtick_7">
+     <g id="collocation_convergence-line2d_21">
+      <g>
+       <use xlink:href="#collocation_convergence-m9d2646fa72" x="343.56841" y="93.338333" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-xtick_8">
+     <g id="collocation_convergence-line2d_22">
+      <g>
+       <use xlink:href="#collocation_convergence-m9d2646fa72" x="382.576422" y="93.338333" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-xtick_9">
+     <g id="collocation_convergence-line2d_23">
+      <g>
+       <use xlink:href="#collocation_convergence-m9d2646fa72" x="421.584435" y="93.338333" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="collocation_convergence-matplotlib.axis_4">
+    <g id="collocation_convergence-ytick_5">
+     <g id="collocation_convergence-line2d_24">
+      <g>
+       <use xlink:href="#collocation_convergence-mb32ab138d6" x="257.750781" y="88.958889" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_15">
+      <g transform="translate(247.490781 91.750764) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-ytick_6">
+     <g id="collocation_convergence-line2d_25">
+      <g>
+       <use xlink:href="#collocation_convergence-mb32ab138d6" x="257.750781" y="45.164444" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_16">
+      <g transform="translate(247.490781 47.956319) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#collocation_convergence-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-text_17">
+     <g transform="translate(241.384219 83.846667) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="collocation_convergence-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineOI-75" d="M 3238 2253  C 3258 2362 3322 2560 3322 2637  C 3322 2746 3258 2810 3053 2810  C 2810 2810 2822 2528 2758 2285  L 2573 1581  C 2099 774 1786 320 1466 320  C 1350 320 1274 384 1274 557  C 1274 659 1286 794 1331 966  L 1606 2010  C 1658 2214 1741 2477 1741 2598  C 1741 2720 1702 2810 1510 2810  C 1203 2810 838 2592 544 2214  C 563 2157 602 2106 691 2106  C 858 2298 1069 2426 1133 2426  C 1178 2426 1197 2394 1197 2317  C 1197 2259 1158 2118 1114 1952  L 832 877  C 787 710 768 570 768 448  C 768 83 973 -64 1197 -64  C 1696 -64 2016 333 2470 998  L 2490 986  L 2419 736  C 2362 531 2310 269 2310 147  C 2310 26 2355 -64 2547 -64  C 2854 -64 3142 154 3437 531  C 3418 589 3379 640 3290 640  C 3123 448 2938 320 2874 320  C 2829 320 2810 352 2810 429  C 2810 486 2842 627 2880 794  L 3238 2253  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#collocation_convergence-LinLibertineO-50" transform="translate(0 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-72" transform="translate(54.099991 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6f" transform="translate(91.299988 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-66" transform="translate(141.699982 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-69" transform="translate(172.699966 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6c" transform="translate(199.799957 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-65" transform="translate(226.199951 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(270.899948 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(295.899933 0.203125)" />
+      <use xlink:href="#collocation_convergence-LinLibertineOI-75" transform="translate(320.899918 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="collocation_convergence-line2d_26">
+    <path d="M 265.552384 88.958889  L 266.207718 73.95446  L 266.831847 64.387043  L 267.455975 58.049526  L 268.080103 53.868814  L 268.735438 50.934447  L 269.421979 48.835327  L 270.046107 47.556915  L 270.607822 46.884104  L 271.356776 46.226063  L 272.199349 45.781319  L 273.291574 45.475072  L 274.945513 45.268127  L 277.941329 45.180187  L 290.954402 45.164448  L 412.284925 45.274732  L 414.032484 45.51362  L 415.155915 45.873851  L 415.967281 46.362887  L 416.685029 47.063179  L 417.277951 47.878437  L 417.839666 49.160178  L 418.463794 51.167774  L 419.056716 53.868814  L 419.618431 57.549695  L 420.14894 62.546534  L 420.710656 70.159793  L 421.272371 81.071561  L 421.584435 88.958889  L 421.584435 88.958889  " clip-path="url(#collocation_convergence-p039bb05084)" fill="none" stroke-dasharray="6.1,2.44" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.22" />
+    <defs>
+     <path id="collocation_convergence-m9c4e4b31b3" d="M -1.5 1.5  L 1.5 1.5  L 1.5 -1.5  L -1.5 -1.5  z " stroke-width="0.85" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#collocation_convergence-p039bb05084)">
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="273.353986" y="45.463156" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="288.957192" y="45.164458" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="304.560397" y="45.164444" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="320.163602" y="45.164444" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="335.766807" y="45.164444" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="351.370012" y="45.164444" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="366.973217" y="45.164444" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="382.576422" y="45.164444" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="398.179628" y="45.164458" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="413.782833" y="45.463156" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="collocation_convergence-line2d_27">
+    <path d="M 265.552384 88.958889  L 266.176512 74.520731  L 266.80064 64.842552  L 267.424768 58.355078  L 268.048897 54.006396  L 268.673025 51.091377  L 269.328359 49.058713  L 269.983694 47.723165  L 270.670235 46.812358  L 271.419189 46.184139  L 272.292968 45.746907  L 273.416399 45.447957  L 275.070339 45.262672  L 278.222186 45.177475  L 293.23247 45.164445  L 412.253719 45.27519  L 414.032484 45.510733  L 415.155915 45.875861  L 415.998488 46.385246  L 416.685029 47.05999  L 417.309157 47.992266  L 417.902079 49.299526  L 418.463794 51.091377  L 419.02551 53.659696  L 419.587225 57.340933  L 420.14894 62.617364  L 420.710656 70.18022  L 421.272371 81.020301  L 421.584435 88.958889  L 421.584435 88.958889  " clip-path="url(#collocation_convergence-p039bb05084)" fill="none" stroke="#17365d" stroke-width="1.22" stroke-linecap="square" />
+    <defs>
+     <path id="collocation_convergence-m8332632505" d="M 0 1.5  C 0.397805 1.5 0.77937 1.341951 1.06066 1.06066  C 1.341951 0.77937 1.5 0.397805 1.5 0  C 1.5 -0.397805 1.341951 -0.77937 1.06066 -1.06066  C 0.77937 -1.341951 0.397805 -1.5 0 -1.5  C -0.397805 -1.5 -0.77937 -1.341951 -1.06066 -1.06066  C -1.341951 -0.77937 -1.5 -0.397805 -1.5 0  C -1.5 0.397805 -1.341951 0.77937 -1.06066 1.06066  C -0.77937 1.341951 -0.397805 1.5 0 1.5  z " stroke-width="0.85" />
+    </defs>
+    <g clip-path="url(#collocation_convergence-p039bb05084)">
+     <use xlink:href="#collocation_convergence-m8332632505" x="265.552384" y="88.958889" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="281.155589" y="45.166432" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="296.758794" y="45.164445" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="312.361999" y="45.164444" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="327.965204" y="45.164444" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="343.56841" y="45.164445" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="359.171615" y="45.164444" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="374.77482" y="45.164444" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="390.378025" y="45.164445" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="405.98123" y="45.166432" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="421.584435" y="88.958889" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+    </g>
+   </g>
+   <g id="collocation_convergence-patch_6">
+    <path d="M 257.750781 93.338333  L 257.750781 40.785  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="collocation_convergence-patch_7">
+    <path d="M 257.750781 93.338333  L 429.386038 93.338333  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="collocation_convergence-text_18">
+    <g transform="translate(257.750781 11.785) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="collocation_convergence-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+      <path id="collocation_convergence-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#collocation_convergence-LinLibertineO-28" transform="translate(0 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-62" transform="translate(29.799988 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-29" transform="translate(79.099976 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(108.899963 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(133.899948 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-42" transform="translate(158.899933 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-6f" transform="translate(217.699921 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-75" transform="translate(268.099915 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-6e" transform="translate(321.199905 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-64" transform="translate(375.399902 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-61" transform="translate(425.999893 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-72" transform="translate(471.69989 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-79" transform="translate(508.899887 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(560.399872 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-6c" transform="translate(585.399857 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-61" transform="translate(611.79985 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-79" transform="translate(657.499847 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-65" transform="translate(708.999832 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-72" transform="translate(753.699829 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-73" transform="translate(790.899826 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(829.899811 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-61" transform="translate(854.899796 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-74" transform="translate(900.599792 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(932.199783 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineOI-4d" transform="translate(957.199768 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-3d" transform="translate(1053.25976 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-33" transform="translate(1123.919742 0.203125)" />
+     <use xlink:href="#collocation_convergence-LinLibertineO-32" transform="translate(1170.419727 0.203125)" />
+    </g>
+   </g>
+   <g id="collocation_convergence-legend_2">
+    <g id="collocation_convergence-line2d_28">
+     <path d="M 295.38466 29.186967  L 301.78466 29.186967  L 308.18466 29.186967  " fill="none" stroke-dasharray="6.1,2.44" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.22" />
+     <g>
+      <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="301.78466" y="29.186967" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="collocation_convergence-text_19">
+     <g transform="translate(311.78466 31.986967) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="collocation_convergence-LinLibertineO-55" d="M 1101 3347  C 1101 3878 1197 3910 1690 3930  C 1728 3968 1728 4102 1690 4141  C 1389 4134 1075 4128 826 4128  C 576 4128 314 4134 64 4141  C 26 4102 26 3968 64 3930  C 448 3910 557 3878 557 3347  L 557 1491  C 557 186 1395 -64 2054 -64  C 3366 -64 3680 749 3680 1888  L 3680 3347  C 3680 3859 3789 3885 4173 3930  C 4211 3968 4211 4102 4173 4141  C 3930 4134 3667 4128 3520 4128  C 3379 4128 3072 4134 2778 4141  C 2739 4102 2739 3968 2778 3930  C 3258 3885 3366 3866 3366 3347  L 3366 1773  C 3366 1056 3270 198 2189 198  C 1882 198 1619 314 1427 499  C 1114 800 1101 1286 1101 1702  L 1101 3347  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#collocation_convergence-LinLibertineO-55" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6e" transform="translate(66.099991 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-69" transform="translate(120.299988 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-66" transform="translate(147.399979 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6f" transform="translate(178.399963 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-72" transform="translate(228.799957 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6d" transform="translate(265.999954 0)" />
+     </g>
+    </g>
+    <g id="collocation_convergence-line2d_29">
+     <path d="M 347.78466 29.186967  L 354.18466 29.186967  L 360.58466 29.186967  " fill="none" stroke="#17365d" stroke-width="1.22" stroke-linecap="square" />
+     <g>
+      <use xlink:href="#collocation_convergence-m8332632505" x="354.18466" y="29.186967" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     </g>
+    </g>
+    <g id="collocation_convergence-text_20">
+     <g transform="translate(364.18466 31.986967) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="collocation_convergence-LinLibertineO-41" d="M 1683 1811  C 1542 1811 1498 1830 1517 1894  L 2176 3552  L 2214 3552  L 2816 1811  L 1683 1811  z M 992 506  L 1344 1434  C 1376 1517 1414 1542 1568 1542  L 2918 1542  L 3290 461  C 3360 237 3117 218 2816 198  C 2778 160 2778 26 2816 -13  C 3053 -6 3405 0 3654 0  C 3917 0 4160 -6 4384 -13  C 4422 26 4422 160 4384 198  C 4134 218 3917 237 3808 550  L 2490 4211  C 2394 4154 2221 4083 2138 4083  L 685 653  C 518 256 320 218 45 198  C 6 160 6 26 45 -13  C 211 -6 416 0 614 0  C 877 0 1197 -6 1434 -13  C 1472 26 1472 160 1434 198  C 1190 211 890 237 992 506  z " transform="scale(0.015625)" />
+       <path id="collocation_convergence-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#collocation_convergence-LinLibertineO-41" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-64" transform="translate(69.499985 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-61" transform="translate(120.099976 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-70" transform="translate(165.799973 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-74" transform="translate(217.699966 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-65" transform="translate(249.299957 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-64" transform="translate(293.999954 0)" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="collocation_convergence-axes_3">
+   <g id="collocation_convergence-patch_8">
+    <path d="M 257.750781 214.405  L 429.386038 214.405  L 429.386038 109.298333  L 257.750781 109.298333  L 257.750781 214.405  z " fill="none" />
+   </g>
+   <g id="collocation_convergence-matplotlib.axis_5">
+    <g id="collocation_convergence-xtick_10">
+     <g id="collocation_convergence-line2d_30">
+      <g>
+       <use xlink:href="#collocation_convergence-m9d2646fa72" x="265.552384" y="214.405" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_21">
+      <g transform="translate(259.072384 226.48875) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="collocation_convergence-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-xtick_11">
+     <g id="collocation_convergence-line2d_31">
+      <g>
+       <use xlink:href="#collocation_convergence-m9d2646fa72" x="304.560397" y="214.405" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_22">
+      <g transform="translate(298.080397 226.48875) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="collocation_convergence-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-xtick_12">
+     <g id="collocation_convergence-line2d_32">
+      <g>
+       <use xlink:href="#collocation_convergence-m9d2646fa72" x="343.56841" y="214.405" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_23">
+      <g transform="translate(337.08841 226.48875) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-xtick_13">
+     <g id="collocation_convergence-line2d_33">
+      <g>
+       <use xlink:href="#collocation_convergence-m9d2646fa72" x="382.576422" y="214.405" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_24">
+      <g transform="translate(376.096422 226.48875) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="collocation_convergence-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-xtick_14">
+     <g id="collocation_convergence-line2d_34">
+      <g>
+       <use xlink:href="#collocation_convergence-m9d2646fa72" x="421.584435" y="214.405" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_25">
+      <g transform="translate(415.104435 226.48875) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#collocation_convergence-LinLibertineO-31" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-text_26">
+     <g transform="translate(324.12841 238.642969) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="collocation_convergence-LinLibertineOI-78" d="M 1376 1978  L 1600 1344  L 1005 467  C 934 365 870 346 826 346  C 774 346 704 358 653 384  C 595 410 531 422 467 422  C 326 422 224 320 224 179  C 224 13 448 -64 595 -64  C 813 -64 966 32 1248 435  L 1690 1069  L 1939 294  C 2016 38 2086 -64 2304 -64  C 2528 -64 2810 58 3008 390  C 2982 448 2925 499 2854 512  C 2688 301 2605 250 2534 250  C 2477 250 2432 326 2381 486  L 2035 1517  L 2522 2234  C 2618 2381 2778 2406 2822 2406  C 2874 2406 2957 2387 3014 2342  C 3059 2304 3162 2278 3226 2278  C 3315 2278 3430 2406 3430 2554  C 3430 2714 3258 2810 3110 2810  C 2790 2810 2579 2694 2266 2246  L 1946 1786  L 1766 2349  C 1658 2682 1587 2810 1427 2810  C 1274 2810 806 2541 582 2374  C 589 2304 614 2227 666 2176  C 742 2214 954 2317 1082 2317  C 1165 2317 1229 2298 1261 2246  C 1293 2195 1331 2086 1376 1978  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#collocation_convergence-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+      <use xlink:href="#collocation_convergence-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="collocation_convergence-matplotlib.axis_6">
+    <g id="collocation_convergence-ytick_7">
+     <g id="collocation_convergence-line2d_35">
+      <path d="M 257.750781 201.630724  L 429.386038 201.630724  " clip-path="url(#collocation_convergence-p0287b983b2)" fill="none" stroke="#c7cdd4" stroke-width="0.5" stroke-linecap="square" />
+     </g>
+     <g id="collocation_convergence-line2d_36">
+      <g>
+       <use xlink:href="#collocation_convergence-mb32ab138d6" x="257.750781" y="201.630724" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_27">
+      <g transform="translate(235.250781 204.422599) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#collocation_convergence-LinLibertineO-31" transform="translate(0 0.5)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(46.499985 0.5)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-2212" transform="translate(93.768329 31.234375) scale(0.7)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-31" transform="translate(132.268318 31.234375) scale(0.7)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-35" transform="translate(164.818307 31.234375) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-ytick_8">
+     <g id="collocation_convergence-line2d_37">
+      <path d="M 257.750781 166.388794  L 429.386038 166.388794  " clip-path="url(#collocation_convergence-p0287b983b2)" fill="none" stroke="#c7cdd4" stroke-width="0.5" stroke-linecap="square" />
+     </g>
+     <g id="collocation_convergence-line2d_38">
+      <g>
+       <use xlink:href="#collocation_convergence-mb32ab138d6" x="257.750781" y="166.388794" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_28">
+      <g transform="translate(235.250781 169.180669) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#collocation_convergence-LinLibertineO-31" transform="translate(0 0.565625)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(46.499985 0.565625)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-2212" transform="translate(93.768329 31.3) scale(0.7)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-31" transform="translate(132.268318 31.3) scale(0.7)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(164.818307 31.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-ytick_9">
+     <g id="collocation_convergence-line2d_39">
+      <path d="M 257.750781 131.146864  L 429.386038 131.146864  " clip-path="url(#collocation_convergence-p0287b983b2)" fill="none" stroke="#c7cdd4" stroke-width="0.5" stroke-linecap="square" />
+     </g>
+     <g id="collocation_convergence-line2d_40">
+      <g>
+       <use xlink:href="#collocation_convergence-mb32ab138d6" x="257.750781" y="131.146864" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="collocation_convergence-text_29">
+      <g transform="translate(237.810781 133.938739) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#collocation_convergence-LinLibertineO-31" transform="translate(0 0.5)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-30" transform="translate(46.499985 0.5)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-2212" transform="translate(93.768329 31.234375) scale(0.7)" />
+       <use xlink:href="#collocation_convergence-LinLibertineO-35" transform="translate(132.268318 31.234375) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="collocation_convergence-text_30">
+     <g transform="translate(229.144219 188.65901) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <use xlink:href="#collocation_convergence-LinLibertineO-41" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-62" transform="translate(69.499985 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-73" transform="translate(118.799973 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6f" transform="translate(157.799957 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6c" transform="translate(208.199951 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-75" transform="translate(234.599945 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-74" transform="translate(287.699936 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-65" transform="translate(319.299927 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-20" transform="translate(363.999924 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-65" transform="translate(388.999908 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-72" transform="translate(433.699905 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-72" transform="translate(470.899902 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-6f" transform="translate(508.099899 0)" />
+      <use xlink:href="#collocation_convergence-LinLibertineO-72" transform="translate(558.499893 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="collocation_convergence-line2d_41">
+    <path d="M 265.58359 121.156868  L 265.739622 116.934147  L 265.864448 116.568386  L 265.895654 116.613658  L 266.02048 117.244573  L 266.176512 119.459721  L 266.270131 123.768109  L 266.301338 132.756947  L 266.36375 121.425616  L 266.582195 117.128749  L 266.831847 115.801038  L 267.019085 115.574595  L 267.143911 115.68697  L 267.331149 116.265604  L 267.549594 117.875686  L 267.705626 120.763477  L 267.768039 124.079058  L 267.799245 136.974559  L 267.861658 122.026276  L 268.080103 117.52458  L 268.360961 115.814696  L 268.610612 115.35239  L 268.766644 115.419617  L 268.953883 115.895815  L 269.141121 117.012319  L 269.328359 119.760113  L 269.421979 124.878435  L 269.453185 127.184269  L 269.484392 122.841007  L 269.67163 117.692474  L 269.921281 115.959432  L 270.046107 115.798314  L 270.077313 115.829557  L 270.170933 116.145805  L 270.295758 117.475048  L 270.389377 121.14646  L 270.420584 133.808496  L 270.482997 124.715258  L 270.670235 123.925451  L 270.763854 123.995635  L 270.919886 124.558659  L 271.138331 126.38257  L 271.294363 129.347588  L 271.387983 136.51975  L 271.450395 131.780239  L 271.637634 127.633235  L 271.856079 126.538036  L 271.980904 126.478688  L 272.10573 126.740469  L 272.292968 127.88171  L 272.449 130.373851  L 272.54262 136.69197  L 272.605033 132.584221  L 272.823477 127.358464  L 273.135542 125.242559  L 273.416399 124.603962  L 273.572431 124.58882  L 273.728463 124.819439  L 273.915702 125.506817  L 274.134147 127.337655  L 274.290179 131.107635  L 274.321385 133.261599  L 274.352592 144.603269  L 274.415004 131.041896  L 274.633449 126.695261  L 274.8831 125.54124  L 274.97672 125.607836  L 275.101545 126.303927  L 275.226371 128.87976  L 275.257577 130.788995  L 275.288784 142.299499  L 275.351197 132.572647  L 275.538435 132.192449  L 275.663261 132.352406  L 275.881706 133.183733  L 276.131357 135.05607  L 276.349802 138.348407  L 276.474627 144.232427  L 276.505834 148.838263  L 276.53704 143.326374  L 276.724279 138.786898  L 276.880311 138.301291  L 276.97393 138.542288  L 277.098756 139.598855  L 277.223581 142.909322  L 277.285994 147.887699  L 277.317201 143.441096  L 277.504439 137.890598  L 277.816503 135.137357  L 278.128567 134.042466  L 278.347012 133.820184  L 278.503044 133.910302  L 278.690283 134.333722  L 278.908727 135.464229  L 279.095966 137.647692  L 279.220792 142.058024  L 279.251998 147.205004  L 279.314411 140.973658  L 279.501649 136.669353  L 279.751301 135.30017  L 279.813713 135.287262  L 279.84492 135.333187  L 279.969745 135.998777  L 280.094571 138.555083  L 280.125777 140.462687  L 280.156984 152.22294  L 280.219397 141.039258  L 280.406635 140.841076  L 280.562667 141.081569  L 280.812318 142.007824  L 281.124383 144.095914  L 281.436447 147.819385  L 281.686098 153.74051  L 281.779717 156.138875  L 281.84213 155.50005  L 282.247813 147.216885  L 282.591084 144.582418  L 282.934354 143.382146  L 283.184006 143.100265  L 283.340038 143.160644  L 283.527276 143.507754  L 283.745721 144.436266  L 283.964166 146.507671  L 284.088992 149.457804  L 284.151404 154.675623  L 284.213817 150.914088  L 284.401056 146.341592  L 284.619501 145.076594  L 284.681913 145.037051  L 284.71312 145.072067  L 284.806739 145.45369  L 284.931565 147.206943  L 284.993977 150.170783  L 285.025184 164.437396  L 285.087597 149.790859  L 285.243629 149.677729  L 285.399661 149.870707  L 285.649312 150.627618  L 286.023789 152.632756  L 286.71033 157.135711  L 286.772743 157.079548  L 286.928775 156.447514  L 287.646522 152.958635  L 287.958586 152.432759  L 288.145825 152.418357  L 288.333063 152.65751  L 288.551508 153.354018  L 288.769953 154.811909  L 288.957192 157.757832  L 289.082017 164.90201  L 289.113224 160.866686  L 289.300462 156.02062  L 289.518907 154.819928  L 289.58132 154.826365  L 289.612526 154.892301  L 289.737352 155.766314  L 289.830971 157.968167  L 289.862177 159.918019  L 289.893384 172.859274  L 289.955797 158.708361  L 290.111829 158.656314  L 290.299067 158.92207  L 290.579925 159.790757  L 291.016815 161.990852  L 291.57853 164.678642  L 291.703356 164.680421  L 291.859388 164.329684  L 292.733167 161.808259  L 292.951612 161.715541  L 293.138851 161.871211  L 293.357295 162.398371  L 293.606947 163.716413  L 293.794185 165.838844  L 293.919011 169.462833  L 293.981424 176.403087  L 294.01263 170.837092  L 294.199868 165.708787  L 294.418313 164.589316  L 294.480726 164.652629  L 294.574345 165.161703  L 294.667965 166.650071  L 294.730377 169.711236  L 294.761584 178.654743  L 294.823997 167.734567  L 294.980029 167.724982  L 295.167267 167.994806  L 295.479331 168.918807  L 296.00984 171.371809  L 296.44673 173.024817  L 296.602762 173.107637  L 296.758794 172.90843  L 297.788606 171.043947  L 297.975844 171.169166  L 298.194289 171.619973  L 298.44394 172.734176  L 298.662385 174.806012  L 298.818417 178.768387  L 298.88083 190.91981  L 298.912036 180.834051  L 299.099275 175.40888  L 299.286513 174.397814  L 299.348926 174.432146  L 299.442545 174.914859  L 299.536165 176.403803  L 299.598577 179.560566  L 299.629784 186.219102  L 299.692197 176.837556  L 299.848229 176.858995  L 300.066674 177.197699  L 300.409944 178.227271  L 301.470962 181.858919  L 301.626994 181.780621  L 301.939058 181.236388  L 302.438361 180.456882  L 302.688012 180.399184  L 302.906457 180.612973  L 303.156108 181.268258  L 303.40576 182.641929  L 303.624204 185.324142  L 303.74903 190.143677  L 303.780236 197.389621  L 303.842649 188.637942  L 304.029888 184.829716  L 304.18592 184.209961  L 304.217126 184.23415  L 304.310745 184.688336  L 304.404365 186.186104  L 304.466777 189.47981  L 304.497984 194.355507  L 304.52919 188.086348  L 304.591603 185.989094  L 304.654016 185.997311  L 304.841254 186.20586  L 305.090906 186.762199  L 305.715034 189.049478  L 306.120717 190.471513  L 306.432781 190.798962  L 306.651226 190.644914  L 307.05691 190.041763  L 307.431386 189.754922  L 307.587418 189.790229  L 307.83707 190.08056  L 308.211547 191.49439  L 308.429992 193.366386  L 308.586024 196.384045  L 308.679643 204.11549  L 308.742056 198.385763  L 308.929294 194.550961  L 309.05412 194.026686  L 309.116533 194.142212  L 309.210152 194.795978  L 309.303771 197.067104  L 309.366184 202.402464  L 309.39739 197.564587  L 309.459803 195.142886  L 309.522216 195.225623  L 309.615835 195.225623  L 309.83428 195.775348  L 309.896693 195.676595  L 310.052725 196.384045  L 310.115138 196.384045  L 310.302376 197.144604  L 310.520821 197.947721  L 310.770472 198.897128  L 310.801679 198.63078  L 310.832885 199.686362  L 310.926504 199.18888  L 311.020124 199.511396  L 311.05133 199.039529  L 311.113743 199.345892  L 311.207362 200.280689  L 311.238568 200.069496  L 311.363394 199.511396  L 311.394601 200.280689  L 311.457013 199.345892  L 311.48822 200.069496  L 311.613045 199.511396  L 311.644252 199.686362  L 311.675458 199.686362  L 311.769077 199.18888  L 311.83149 199.039529  L 311.862697 199.686362  L 312.018729 198.897128  L 312.112348 199.511396  L 312.143554 199.345892  L 312.26838 198.761058  L 312.424412 199.686362  L 312.518031 199.18888  L 312.580444 199.511396  L 312.642857 199.345892  L 312.674063 199.345892  L 312.767683 199.18888  L 313.329398 202.402464  L 313.516636 208.359041  M 313.579049 208.359041  L 313.610256 206.237266  L 313.672668 208.359041  L 313.703875 208.359041  L 313.859907 203.432431  L 313.984733 204.11549  L 314.015939 204.11549  L 314.078352 203.432431  L 314.109558 204.996107  L 314.140765 204.11549  M 314.26559 208.359041  L 314.35921 203.432431  L 314.390416 204.996107  L 314.452829 204.996107  L 314.484035 208.359041  L 314.515242 204.11549  L 314.546448 206.237266  L 314.640067 204.11549  L 314.70248 206.237266  L 314.733686 204.11549  L 314.796099 202.402464  L 314.858512 206.237266  L 314.920925 204.996107  L 314.952131 203.432431  L 314.983338 206.237266  L 315.014544 206.237266  L 315.045751 204.996107  L 315.076957 206.237266  L 315.108163 208.359041  L 315.13937 206.237266  L 315.170576 204.996107  L 315.295402 208.359041  L 315.326608 208.359041  L 315.357815 206.237266  M 315.420227 204.996107  L 315.451434 208.359041  M 315.57626 208.359041  L 315.669879 208.359041  L 315.701085 204.996107  L 315.732292 208.359041  M 315.825911 206.237266  L 315.857117 206.237266  L 315.950736 208.359041  L 315.981943 206.237266  M 316.044356 208.359041  L 316.106768 204.996107  M 316.169181 206.237266  L 316.231594 208.359041  M 316.294007 206.237266  L 316.35642 204.996107  L 316.418833 208.359041  L 316.450039 208.359041  M 316.512452 208.359041  L 316.574865 208.359041  M 316.637277 206.237266  L 316.668484 208.359041  M 316.730897 208.359041  L 316.79331 206.237266  M 316.855722 208.359041  L 316.886929 208.359041  M 316.949342 208.359041  L 317.105374 208.359041  M 317.230199 208.359041  L 317.261406 204.996107  M 317.386231 206.237266  L 317.511057 208.359041  L 317.635883 208.359041  M 317.760708 208.359041  L 317.791915 204.11549  M 317.885534 208.359041  L 317.91674 208.359041  M 317.979153 206.237266  L 318.01036 208.359041  M 318.072772 206.237266  L 318.197598 208.359041  L 318.228804 206.237266  M 318.291217 208.359041  L 318.322424 206.237266  L 318.35363 208.359041  M 318.447249 208.359041  L 318.478456 208.359041  M 318.665694 208.359041  L 318.696901 208.359041  M 318.759313 208.359041  L 318.821726 208.359041  M 318.884139 208.359041  L 318.946552 208.359041  M 319.071377 208.359041  L 319.13379 208.359041  M 319.196203 208.359041  L 319.22741 208.359041  L 319.352235 206.237266  L 319.414648 206.237266  L 319.445854 208.359041  M 319.508267 208.359041  L 319.57068 206.237266  M 319.633093 208.359041  L 319.664299 208.359041  M 319.789125 208.359041  L 319.820331 208.359041  L 319.851538 204.996107  M 320.069983 208.359041  L 320.132395 208.359041  L 320.163602 206.237266  L 320.226015 208.359041  M 320.319634 208.359041  L 320.382047 208.359041  M 320.44446 206.237266  L 320.475666 206.237266  L 320.600492 208.359041  L 320.631698 206.237266  L 320.694111 208.359041  L 320.756524 208.359041  L 320.78773 204.996107  L 320.881349 206.237266  L 320.943762 208.359041  M 321.006175 208.359041  L 321.037381 208.359041  L 321.131001 206.237266  L 321.162207 208.359041  M 321.318239 208.359041  L 321.380652 208.359041  M 321.755129 208.359041  L 321.786335 208.359041  L 321.911161 206.237266  M 322.00478 208.359041  L 322.035986 206.237266  L 322.067193 208.359041  M 322.254431 204.996107  L 322.285638 206.237266  M 322.379257 208.359041  L 322.44167 208.359041  M 322.566495 208.359041  L 322.597702 208.359041  M 322.816147 208.359041  L 322.847353 208.359041  M 322.940972 208.359041  L 322.972179 208.359041  M 323.034592 208.359041  L 323.097004 208.359041  M 323.190624 208.359041  L 323.22183 208.359041  M 323.346656 208.359041  L 323.565101 208.359041  M 323.627513 208.359041  L 323.689926 208.359041  M 323.814752 208.359041  L 323.845958 208.359041  M 324.09561 206.237266  L 324.126816 208.359041  L 324.189229 206.237266  M 324.282848 206.237266  L 324.376467 206.237266  M 324.532499 208.359041  L 324.563706 204.11549  L 324.594912 208.359041  M 324.657325 206.237266  L 324.750944 206.237266  L 324.782151 208.359041  M 325.125421 206.237266  L 325.156627 206.237266  M 325.21904 206.237266  L 325.31266 208.359041  L 325.343866 206.237266  M 325.437485 206.237266  L 325.468692 206.237266  L 325.593517 208.359041  L 325.624724 208.359041  M 325.687136 206.237266  L 325.718343 204.996107  L 325.780756 208.359041  M 325.999201 206.237266  L 326.061613 206.237266  M 326.498503 208.359041  L 326.52971 206.237266  M 326.592122 208.359041  L 326.654535 208.359041  M 326.716948 204.996107  L 326.779361 206.237266  M 326.841774 204.996107  L 326.904186 206.237266  M 327.029012 206.237266  L 327.060219 204.11549  M 327.185044 206.237266  L 327.216251 204.11549  L 327.247457 206.237266  M 327.372283 206.237266  L 327.403489 206.237266  L 327.434695 208.359041  L 327.497108 206.237266  L 327.528315 206.237266  M 327.590727 208.359041  L 327.621934 206.237266  L 327.684347 208.359041  M 327.809172 208.359041  L 327.871585 208.359041  M 327.933998 204.996107  L 327.996411 206.237266  M 328.09003 208.359041  L 328.121236 208.359041  L 328.152443 206.237266  L 328.214856 208.359041  M 328.589333 206.237266  L 328.620539 206.237266  L 328.651745 208.359041  M 328.714158 208.359041  L 328.776571 208.359041  M 328.96381 206.237266  L 329.026222 206.237266  M 329.151048 208.359041  L 329.244667 206.237266  L 329.275874 208.359041  M 329.369493 204.996107  L 329.400699 206.237266  M 329.494319 206.237266  L 329.525525 208.359041  L 329.556731 206.237266  M 329.931208 208.359041  L 329.962415 208.359041  M 330.024827 206.237266  L 330.056034 206.237266  M 330.18086 208.359041  L 330.212066 206.237266  M 330.274479 208.359041  L 330.336892 206.237266  M 330.461717 206.237266  L 330.586543 208.359041  L 330.648956 208.359041  M 330.711369 206.237266  L 330.742575 206.237266  M 330.836194 208.359041  L 330.867401 204.996107  M 331.117052 208.359041  L 331.179465 208.359041  L 331.273084 206.237266  M 331.335497 208.359041  L 331.39791 206.237266  M 331.460322 204.996107  L 331.491529 208.359041  L 331.553942 206.237266  M 331.772386 206.237266  L 331.803593 206.237266  M 331.897212 206.237266  L 331.928419 206.237266  M 331.990831 206.237266  L 332.053244 208.359041  L 332.084451 206.237266  M 332.240483 208.359041  L 332.271689 204.996107  M 332.458927 206.237266  L 332.490134 206.237266  M 332.770992 208.359041  L 332.802198 206.237266  M 333.800803 208.359041  L 333.863216 206.237266  M 333.925629 208.359041  L 333.956835 206.237266  M 334.050454 206.237266  L 334.081661 206.237266  L 334.112867 208.359041  M 334.17528 208.359041  L 334.206486 206.237266  M 334.268899 206.237266  L 334.300106 204.11549  L 334.331312 208.359041  L 334.362519 206.237266  M 334.424931 208.359041  L 334.456138 208.359041  M 334.861821 208.359041  L 334.924234 208.359041  M 335.329917 208.359041  L 335.361124 206.237266  M 335.579569 208.359041  L 335.610775 206.237266  M 336.17249 206.237266  L 336.203697 208.359041  M 336.26611 206.237266  L 336.297316 208.359041  M 336.546967 206.237266  L 336.578174 208.359041  M 336.734206 208.359041  L 336.765412 206.237266  M 336.983857 206.237266  L 337.015063 208.359041  M 337.295921 204.996107  L 337.327127 208.359041  L 337.358334 206.237266  M 337.420747 206.237266  L 337.48316 206.237266  M 337.545572 206.237266  L 337.607985 208.359041  M 338.887448 208.359041  L 338.918654 208.359041  M 339.605195 206.237266  L 339.636402 206.237266  M 339.886053 206.237266  L 339.91726 208.359041  M 340.135704 206.237266  L 340.198117 208.359041  L 340.229324 204.11549  M 340.385356 206.237266  L 340.416562 206.237266  M 340.541388 206.237266  L 340.572594 208.359041  L 340.603801 206.237266  L 340.635007 204.996107  L 340.666213 206.237266  M 340.884658 206.237266  L 340.947071 206.237266  M 341.321548 206.237266  L 341.352754 206.237266  L 341.383961 208.359041  M 341.789644 208.359041  L 341.852057 208.359041  L 341.945676 206.237266  L 341.976883 208.359041  M 342.101708 206.237266  L 342.132915 206.237266  M 342.382566 206.237266  L 342.413772 208.359041  M 343.662029 206.237266  L 343.693235 206.237266  M 343.849267 206.237266  L 343.880474 206.237266  M 343.942886 206.237266  L 343.974093 208.359041  M 344.036506 208.359041  L 344.067712 204.11549  M 344.130125 206.237266  L 344.254951 206.237266  M 344.879079 208.359041  L 344.972698 206.237266  L 345.003904 208.359041  M 345.12873 206.237266  L 345.191143 208.359041  L 345.222349 206.237266  M 345.284762 208.359041  L 345.378381 208.359041  L 345.409588 206.237266  M 345.503207 206.237266  L 345.596826 206.237266  M 345.971303 208.359041  L 346.00251 206.237266  M 346.220954 204.996107  L 346.283367 206.237266  M 346.751463 206.237266  L 346.78267 208.359041  L 346.813876 206.237266  M 347.157147 208.359041  L 347.21956 206.237266  M 347.313179 206.237266  L 347.344385 208.359041  M 348.467816 206.237266  L 348.499022 204.996107  M 348.717467 204.11549  L 348.77988 208.359041  M 348.967119 208.359041  L 349.060738 206.237266  M 349.185563 206.237266  L 349.21677 208.359041  M 349.528834 206.237266  L 349.591247 206.237266  M 349.65366 206.237266  L 349.684866 208.359041  L 349.716072 206.237266  L 349.747279 204.11549  M 349.809692 206.237266  L 349.840898 206.237266  M 349.99693 208.359041  L 350.028136 206.237266  M 350.340201 208.359041  L 350.371407 206.237266  M 350.43382 206.237266  L 350.465026 206.237266  M 350.527439 206.237266  L 350.558645 206.237266  M 350.621058 208.359041  L 350.683471 208.359041  M 350.839503 208.359041  L 350.87071 206.237266  M 350.964329 204.996107  L 350.995535 208.359041  M 351.276393 206.237266  L 351.432425 206.237266  M 351.526044 208.359041  L 351.557251 208.359041  L 351.588457 206.237266  M 351.744489 208.359041  L 351.775695 204.996107  L 351.806902 206.237266  M 352.618269 206.237266  L 352.649475 208.359041  M 352.930333 206.237266  L 352.961539 208.359041  M 353.30481 208.359041  L 353.367222 206.237266  M 353.429635 208.359041  L 353.460842 206.237266  M 353.585667 206.237266  L 353.616874 208.359041  M 353.679286 208.359041  L 353.710493 206.237266  M 353.772906 206.237266  L 353.804112 204.11549  M 353.928938 208.359041  L 353.960144 208.359041  L 353.991351 206.237266  M 354.053763 208.359041  L 354.08497 208.359041  M 354.397034 208.359041  L 354.42824 208.359041  M 354.52186 206.237266  L 354.553066 206.237266  M 354.833924 206.237266  L 354.86513 206.237266  M 354.958749 206.237266  L 354.989956 206.237266  M 355.239607 208.359041  L 355.270813 208.359041  M 355.582878 208.359041  L 355.614084 208.359041  M 355.676497 206.237266  L 355.707703 208.359041  M 355.894942 208.359041  L 355.926148 206.237266  M 356.207006 206.237266  L 356.238212 206.237266  M 356.487863 206.237266  L 356.51907 208.359041  M 356.675102 208.359041  L 356.706308 208.359041  L 356.737515 206.237266  M 356.86234 206.237266  L 356.95596 206.237266  M 357.080785 208.359041  L 357.111992 208.359041  M 357.205611 208.359041  L 357.236817 206.237266  M 357.611294 208.359041  L 357.642501 208.359041  M 358.391454 208.359041  L 358.453867 206.237266  M 358.734725 208.359041  L 358.765931 206.237266  M 359.109202 206.237266  L 359.140408 206.237266  M 359.202821 206.237266  L 359.265234 206.237266  M 359.39006 208.359041  L 359.421266 208.359041  M 359.514885 208.359041  L 359.577298 204.996107  M 359.639711 206.237266  L 359.702124 208.359041  L 359.73333 204.11549  M 359.826949 206.237266  L 359.920569 206.237266  M 360.045394 206.237266  L 360.139013 208.359041  M 360.295045 206.237266  L 360.419871 206.237266  M 360.669522 206.237266  L 360.700729 206.237266  M 360.763142 206.237266  L 360.794348 206.237266  M 360.856761 206.237266  L 360.887967 208.359041  L 360.919174 206.237266  M 360.981586 208.359041  L 361.012793 206.237266  M 361.200031 206.237266  L 361.231238 208.359041  L 361.262444 206.237266  M 361.324857 208.359041  L 361.356063 208.359041  M 361.543302 206.237266  L 361.574508 206.237266  M 361.699334 206.237266  L 361.73054 208.359041  M 361.855366 208.359041  L 361.886572 208.359041  M 362.791558 206.237266  L 362.822765 206.237266  L 362.885178 208.359041  M 362.94759 206.237266  L 363.072416 208.359041  L 363.103622 208.359041  L 363.197242 206.237266  M 363.322067 204.11549  L 363.353274 208.359041  L 363.38448 206.237266  M 363.509306 208.359041  L 363.540512 206.237266  L 363.571719 208.359041  M 363.634131 208.359041  L 363.665338 208.359041  M 363.82137 208.359041  L 363.852576 208.359041  M 363.914989 208.359041  L 364.133434 208.359041  M 364.25826 208.359041  L 364.289466 208.359041  L 364.320672 206.237266  M 364.383085 208.359041  L 364.414292 208.359041  L 364.476704 204.996107  M 364.570324 208.359041  L 364.695149 204.11549  L 364.726356 204.996107  L 364.851181 208.359041  L 364.882388 206.237266  L 364.913594 208.359041  M 365.03842 206.237266  L 365.100833 208.359041  L 365.132039 206.237266  L 365.163245 204.996107  M 365.225658 206.237266  L 365.350484 208.359041  L 365.444103 208.359041  L 365.506516 204.11549  L 365.537722 206.237266  M 365.600135 208.359041  L 365.631342 206.237266  L 365.662548 208.359041  M 365.724961 204.996107  L 365.787374 208.359041  M 365.849786 208.359041  L 365.880993 204.996107  L 365.943406 208.359041  M 366.005819 206.237266  L 366.037025 206.237266  M 366.130644 208.359041  L 366.193057 206.237266  M 366.25547 208.359041  L 366.286676 206.237266  L 366.349089 208.359041  M 366.505121 208.359041  L 366.567534 208.359041  M 366.629947 208.359041  L 366.661153 208.359041  M 366.817185 208.359041  L 366.848392 204.996107  L 366.910804 206.237266  M 366.973217 208.359041  L 367.004424 208.359041  M 367.066836 206.237266  L 367.098043 206.237266  L 367.129249 208.359041  L 367.160456 206.237266  M 367.285281 208.359041  L 367.347694 208.359041  M 367.47252 206.237266  L 367.503726 208.359041  M 367.597345 208.359041  L 367.659758 208.359041  M 367.722171 208.359041  L 367.753378 208.359041  M 367.971822 206.237266  L 368.065442 208.359041  L 368.096648 206.237266  M 368.159061 208.359041  L 368.190267 208.359041  L 368.221474 206.237266  M 368.283886 206.237266  L 368.408712 208.359041  L 368.439919 208.359041  M 368.502331 208.359041  L 368.564744 204.996107  L 368.595951 208.359041  M 368.658363 208.359041  L 368.68957 208.359041  M 368.751983 208.359041  L 368.783189 204.996107  L 368.845602 208.359041  L 368.939221 208.359041  M 369.001634 208.359041  L 369.03284 208.359041  M 369.095253 208.359041  L 369.157666 208.359041  L 369.188872 206.237266  M 369.282492 208.359041  L 369.344904 206.237266  L 369.376111 208.359041  M 369.438524 208.359041  L 369.500936 206.237266  L 369.532143 208.359041  M 369.625762 208.359041  L 369.781794 208.359041  L 369.813001 206.237266  M 369.875413 204.11549  L 369.90662 208.359041  M 370.093858 206.237266  L 370.125065 206.237266  L 370.187478 208.359041  M 370.24989 206.237266  L 370.281097 203.432431  L 370.34351 206.237266  M 370.405922 206.237266  L 370.468335 204.996107  L 370.530748 208.359041  L 370.561954 208.359041  L 370.593161 206.237266  M 370.655574 208.359041  L 370.780399 203.432431  L 370.936431 208.359041  L 371.030051 204.11549  M 371.092463 208.359041  L 371.217289 204.11549  L 371.342115 208.359041  L 371.373321 203.432431  L 371.46694 204.996107  L 371.56056 208.359041  M 371.622972 206.237266  L 371.716592 206.237266  M 371.779004 206.237266  L 371.841417 204.996107  L 371.90383 208.359041  L 371.997449 204.996107  L 372.028656 206.237266  L 372.122275 208.359041  L 372.247101 204.11549  L 372.371926 204.996107  L 372.434339 204.11549  L 372.465545 204.996107  L 372.559165 206.237266  L 372.68399 204.11549  L 372.715197 204.996107  L 372.77761 204.11549  L 372.808816 204.11549  L 372.840022 204.996107  M 372.902435 208.359041  L 372.964848 208.359041  L 373.089674 202.874331  L 373.245706 206.237266  L 373.339325 204.11549  L 373.308119 208.359041  L 373.370531 204.996107  L 373.432944 208.359041  M 373.495357 208.359041  L 373.526563 204.11549  L 373.55777 208.359041  M 373.620183 208.359041  L 373.776215 203.432431  L 373.932247 201.018904  L 373.99466 201.018904  L 374.025866 200.507539  L 374.057072 201.310655  L 374.088279 200.752555  L 374.119485 201.018904  L 374.181898 199.345892  L 374.244311 200.069496  L 374.275517 200.069496  L 374.400343 199.345892  L 374.431549 199.345892  L 374.462756 198.897128  L 374.493962 199.511396  L 374.525169 199.345892  L 374.556375 199.345892  L 374.618788 199.511396  L 374.77482 199.039529  L 374.837233 199.18888  L 374.868439 198.897128  L 374.962058 199.345892  L 374.993265 199.18888  L 375.055678 199.345892  L 375.086884 199.039529  L 375.242916 199.511396  L 375.305329 199.18888  L 375.336535 199.345892  L 375.492567 199.686362  L 375.523774 199.345892  L 375.55498 200.069496  L 375.586187 199.686362  L 375.617393 199.686362  L 375.648599 199.871939  L 375.679806 199.511396  L 375.773425 199.345892  L 375.867044 200.069496  L 375.960663 199.871939  L 376.147902 199.18888  L 376.179108 199.345892  L 376.210315 199.18888  L 376.366347 198.63078  L 376.397553 198.761058  L 376.42876 198.505821  L 377.271333 195.676595  L 377.333745 195.580928  L 377.55219 195.225623  L 377.677016 195.183975  L 377.739429 197.655969  L 377.770635 202.402464  L 377.833048 197.144604  L 377.98908 194.324111  L 378.051493 194.026686  L 378.113906 194.112919  L 378.207525 194.584786  L 378.363557 197.144604  L 378.457176 204.11549  L 378.488383 199.511396  L 378.675621 193.729785  L 378.956479 191.290642  L 379.362162 189.973143  L 379.674226 189.740912  L 379.892671 189.840353  L 380.173529 190.151659  L 380.641625 190.769482  L 380.828863 190.740282  L 381.078515 190.282285  L 381.484198 188.803175  L 382.139533 186.521044  L 382.482803 185.999369  L 382.576422 185.995255  L 382.638835 194.324111  L 382.701248 187.300816  L 382.888487 184.318567  L 382.950899 184.212257  L 382.982106 184.235307  L 383.075725 184.60106  L 383.231757 186.57771  L 383.325376 190.868876  L 383.356583 197.389621  L 383.418995 188.119087  L 383.63744 183.504952  L 383.949504 181.389562  L 384.261569 180.565862  L 384.51122 180.386325  L 384.760871 180.512944  L 385.104142 181.048972  L 385.634651 181.861049  L 385.790683 181.760969  L 386.009128 181.220792  L 386.570843 178.842388  L 387.070145 177.198047  L 387.351003 176.823963  L 387.444622 176.837556  L 387.507035 186.221314  L 387.538242 179.560063  L 387.694274 174.914749  L 387.819099 174.391262  L 387.850306 174.39786  L 387.943925 174.683645  L 388.099957 176.251699  L 388.193576 178.820808  L 388.224783 180.834432  L 388.255989 190.909555  L 388.318402 178.768581  L 388.536847 174.030431  L 388.848911 171.943964  L 389.160975 171.169182  L 389.410626 171.046747  L 389.629071 171.210379  L 389.941135 171.798973  L 390.565263 173.116407  L 390.690089 173.024847  L 390.877328 172.511677  L 391.37663 170.126573  L 391.907139 168.137251  L 392.187997 167.707008  L 392.312822 167.734572  L 392.344029 169.036701  L 392.375235 178.655117  L 392.437648 167.711487  L 392.624887 164.757724  L 392.718506 164.589318  L 392.749712 164.621856  L 392.874538 165.157484  L 393.03057 167.137627  L 393.124189 170.837078  L 393.155395 176.402997  L 393.217808 169.462861  L 393.436253 164.57133  L 393.748317 162.512348  L 394.060381 161.792723  L 394.278826 161.721556  L 394.497271 161.929367  L 394.778129 162.563272  L 395.527083 164.707305  L 395.558289 164.678647  L 395.714321 164.256164  L 396.088798 162.176704  L 396.650513 159.446914  L 396.993784 158.679235  L 397.149816 158.672266  L 397.181022 158.70836  L 397.212229 159.465353  L 397.243435 172.859331  L 397.305848 157.968167  L 397.493087 155.007317  L 397.586706 154.803515  L 397.617912 154.819928  L 397.742738 155.254153  L 397.89877 156.853565  L 398.023596 160.866687  L 398.054802 164.90201  L 398.117215 160.222169  L 398.33566 155.13115  L 398.616517 153.219542  L 398.897375 152.503281  L 399.11582 152.402021  L 399.303058 152.568996  L 399.55271 153.138817  L 399.89598 154.602138  L 400.426489 157.135711  L 400.457696 157.109312  L 400.582521 156.650475  L 400.988204 153.525099  L 401.487507 150.627618  L 401.830778 149.724498  L 401.98681 149.699749  L 402.080429 149.865101  L 402.111635 164.437398  L 402.174048 148.250415  L 402.361287 145.272675  L 402.486112 145.039412  L 402.517319 145.076594  L 402.642144 145.562854  L 402.798176 147.164705  L 402.923002 150.914088  L 402.985415 154.675623  L 403.016621 151.072666  L 403.20386 146.080434  L 403.484717 143.95079  L 403.765575 143.196186  L 403.98402 143.11046  L 404.171258 143.321733  L 404.42091 144.022392  L 404.701767 145.537667  L 404.982625 148.38927  L 405.232276 153.689281  L 405.357102 156.138875  L 405.388308 155.617102  L 405.825198 146.040799  L 406.199675 142.70662  L 406.574152 141.081569  L 406.792597 140.835622  L 406.917422 141.039258  L 406.948629 141.149713  L 406.979835 152.22294  L 407.042248 138.555083  L 407.229487 135.551878  L 407.354312 135.277202  L 407.385519 135.30017  L 407.510344 135.70223  L 407.666376 137.0369  L 407.791202 139.624747  L 407.884821 147.205004  L 407.916028 142.058024  L 408.103266 136.692634  L 408.384124 134.570373  L 408.664981 133.874835  L 408.85222 133.842812  L 409.039458 134.107574  L 409.28911 134.977014  L 409.538761 136.758081  L 409.725999 139.630474  L 409.819619 143.441096  L 409.850825 147.887699  L 409.913238 142.909322  L 410.100476 138.93906  L 410.287715 138.304913  L 410.381334 138.585578  L 410.50616 139.913959  L 410.599779 143.326374  L 410.630985 148.838263  L 410.693398 141.656692  L 410.911843 136.15301  L 411.223907 133.357768  L 411.535971 132.240576  L 411.660797 132.218367  L 411.785622 132.572647  L 411.816829 132.751301  L 411.848035 142.299499  L 411.910448 128.87976  L 412.097687 125.843355  L 412.222512 125.530831  L 412.253719 125.54124  L 412.378544 125.871593  L 412.534576 127.001903  L 412.690608 129.827383  L 412.753021 133.118309  L 412.784228 144.603269  L 412.84664 131.107635  L 413.065085 126.63118  L 413.345943 124.991047  L 413.595594 124.573067  L 413.751626 124.634918  L 413.938865 125.025681  L 414.15731 126.030774  L 414.375754 128.165467  L 414.50058 131.065308  L 414.594199 136.69197  L 414.625406 132.991392  L 414.812644 128.205459  L 415.062296 126.64398  L 415.218328 126.467649  L 415.343153 126.698101  L 415.499185 127.633235  L 415.655217 130.413384  L 415.748837 136.51975  L 415.780043 132.249267  L 415.967281 126.794731  L 416.248139 124.403518  L 416.466584 123.925451  L 416.560203 124.114756  L 416.685029 125.069827  L 416.716235 133.808496  L 416.747442 121.14646  L 416.93468 116.348439  L 417.121919 115.797491  L 417.215538 115.959432  L 417.37157 116.773732  L 417.558808 119.233738  L 417.652428 122.841007  L 417.683634 127.184269  L 417.746047 122.122822  L 417.933285 117.633473  L 418.214143 115.781211  L 418.463794 115.346821  L 418.619826 115.44062  L 418.807065 115.928004  L 419.02551 117.232631  L 419.212748 119.91021  L 419.306367 124.167764  L 419.337574 136.974559  L 419.399987 121.986773  L 419.618431 117.54798  L 419.899289 115.909212  L 420.117734 115.574595  L 420.24256 115.669191  L 420.398592 116.124047  L 420.58583 117.434805  L 420.741862 120.227413  L 420.804275 123.461787  L 420.835481 132.756947  L 420.897894 121.576252  L 421.116339 117.244573  L 421.303578 116.570793  L 421.397197 116.934147  L 421.490816 118.274082  L 421.553229 121.156868  L 421.553229 121.156868  " clip-path="url(#collocation_convergence-p0287b983b2)" fill="none" stroke-dasharray="6.1,2.44" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.22" />
+    <g clip-path="url(#collocation_convergence-p0287b983b2)">
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="265.58359" y="121.156868" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="281.186795" y="144.670277" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="296.790001" y="172.844229" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="312.393206" y="199.18888" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="327.996411" y="206.237266" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="343.599616" y="206.237266" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="359.202821" y="206.237266" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="374.806026" y="198.897128" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="390.409231" y="172.965983" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+     <use xlink:href="#collocation_convergence-m9c4e4b31b3" x="406.012437" y="144.095914" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.85" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="collocation_convergence-line2d_42">
+    <path d="M 265.58359 143.520432  L 265.614797 143.619672  L 265.677209 147.007455  L 265.708416 143.644826  L 265.770829 142.340037  L 265.802035 142.770624  L 265.864448 147.799685  L 265.926861 143.64036  L 265.989274 142.28407  L 266.02048 142.62563  L 266.082893 148.021006  L 266.145306 143.429002  L 266.176512 143.426874  L 266.207718 154.663146  L 266.270131 144.660408  L 266.332544 148.605255  L 266.36375 144.879122  L 266.426163 143.420311  L 266.45737 143.768414  L 266.550989 148.397693  L 266.582195 145.028781  L 266.644608 143.381145  L 266.675815 143.578189  L 266.769434 148.162399  L 266.80064 144.859029  L 266.831847 144.285967  L 266.987879 161.60215  L 267.081498 144.502321  L 267.112704 144.57688  L 267.175117 147.086568  L 267.206324 157.488464  L 267.268736 145.358746  L 267.331149 144.42885  L 267.362356 144.907  L 267.424768 151.829359  L 267.455975 147.414727  L 267.487181 145.488616  L 267.518388 145.601308  L 267.549594 158.447035  L 267.612007 145.576093  L 267.643213 147.097041  L 267.67442 159.82747  L 267.736833 145.336205  L 267.799245 144.5218  L 267.830452 144.92992  L 267.924071 151.083533  L 267.955277 146.713428  L 268.048897 144.460253  L 268.080103 144.849288  L 268.173722 149.241911  L 268.204929 146.099635  L 268.236135 145.317678  L 268.267342 146.421229  L 268.329754 145.941172  L 268.423374 159.204456  L 268.548199 144.823869  L 268.610612 145.737473  L 268.673025 151.457678  L 268.735438 146.540258  L 268.829057 144.783334  L 268.860263 145.137358  L 268.922676 148.400753  L 268.953883 152.073199  L 268.985089 147.091599  L 269.016295 145.782009  L 269.047502 145.842764  L 269.078708 148.982969  L 269.141121 145.956817  L 269.172327 146.287093  L 269.203534 147.929342  L 269.23474 156.653178  L 269.297153 146.262632  L 269.359566 145.003882  L 269.421979 145.40263  L 269.484392 147.908145  L 269.515598 153.261815  L 269.578011 146.767577  L 269.67163 144.903501  L 269.702836 145.062828  L 269.765249 146.860436  L 269.827662 150.369525  L 269.858868 147.030097  L 269.921281 145.897613  L 269.983694 148.606127  L 270.0149 146.163901  L 270.046107 145.922762  L 270.10852 148.644135  L 270.139726 155.923418  L 270.202139 146.341367  L 270.295758 144.920211  L 270.326965 145.09314  L 270.420584 148.103696  L 270.45179 152.950858  L 270.514203 147.130511  L 270.639029 144.85475  L 270.670235 145.066155  L 270.732648 146.676982  L 270.795061 153.681487  L 270.826267 147.917834  L 270.88868 145.719045  L 270.919886 145.997418  L 270.982299 148.888183  L 271.013506 146.435395  L 271.044712 146.009429  L 271.075918 146.391175  L 271.169538 151.646852  L 271.200744 147.894458  L 271.32557 145.047449  L 271.356776 145.104715  L 271.450395 146.819956  L 271.512808 152.591599  L 271.575221 147.754635  L 271.731253 144.977525  L 271.793666 145.626007  L 271.856079 147.938716  L 271.887285 151.812077  L 271.949698 147.484908  L 272.012111 145.821859  L 272.043317 146.002372  L 272.10573 153.234395  L 272.136936 147.220421  L 272.199349 146.021069  L 272.230556 146.422594  L 272.292968 149.409511  L 272.324175 160.425501  L 272.386588 147.275056  L 272.54262 145.044435  L 272.605033 145.511599  L 272.698652 148.163784  L 272.761065 153.298009  L 272.792271 148.911705  L 272.948303 145.011992  L 272.979509 144.933932  L 273.010716 145.005382  L 273.104335 146.38112  L 273.166748 149.878403  L 273.197954 154.748338  L 273.229161 148.859708  L 273.32278 145.796471  L 273.353986 145.843517  L 273.447606 149.82136  L 273.478812 147.14835  L 273.541225 146.18281  L 273.572431 146.41742  L 273.66605 150.324975  L 273.697257 157.088508  L 273.75967 147.830987  L 273.946908 145.207995  L 274.009321 145.497853  L 274.10294 147.024986  L 274.165353 149.889481  L 274.196559 155.440766  L 274.258972 148.638041  L 274.446211 145.138777  L 274.477417 145.091765  L 274.508624 145.149525  L 274.602243 146.083474  L 274.695862 149.780808  L 274.727068 157.657215  L 274.789481 148.086261  L 274.914307 145.919058  L 274.945513 146.285157  L 275.007926 151.280024  L 275.070339 147.433364  L 275.132752 146.327955  L 275.195165 146.591074  L 275.288784 149.241971  L 275.351197 154.142284  L 275.382403 149.908577  L 275.569642 145.528898  L 275.632054 145.32368  L 275.694467 145.417905  L 275.819293 146.599142  L 275.912912 149.305243  L 275.975325 157.414166  L 276.006531 150.813301  L 276.19377 145.683678  L 276.318595 145.184661  L 276.349802 145.230525  L 276.443421 145.829315  L 276.568247 148.73224  L 276.599453 150.827079  L 276.630659 163.558267  L 276.693072 148.674217  L 276.849104 145.944354  L 276.911517 146.496527  L 277.005136 152.372257  L 277.036343 148.881421  L 277.161168 146.707885  L 277.192375 146.791106  L 277.285994 147.948429  L 277.379613 152.133982  L 277.41082 160.529203  L 277.473233 149.76662  L 277.660471 146.19238  L 277.816503 145.736633  L 277.910122 146.010562  L 278.066154 147.607629  L 278.159774 150.255887  L 278.19098 152.329185  L 278.222186 164.681448  L 278.284599 150.298415  L 278.471838 146.387591  L 278.659076 145.561995  L 278.721489 145.615425  L 278.846315 146.261524  L 278.97114 148.151904  L 279.095966 154.858625  L 279.127172 150.960136  L 279.314411 146.451157  L 279.376824 146.260756  L 279.40803 146.343713  L 279.501649 147.866424  L 279.532856 149.54798  L 279.564062 158.591297  L 279.626475 149.671357  L 279.782507 147.607799  L 279.84492 147.721495  L 279.969745 148.930778  L 280.094571 153.189965  L 280.125777 158.386269  L 280.18819 152.060922  L 280.375429 147.860661  L 280.593874 146.711244  L 280.687493 146.654437  L 280.718699 146.681919  L 280.843525 147.028301  L 281.030763 148.485056  L 281.155589 150.926807  L 281.218002 154.220331  L 281.249208 166.365481  L 281.311621 152.188111  L 281.530066 147.786692  L 281.779717 146.522272  L 281.904543 146.440582  L 281.935749 146.470147  L 282.060575 146.809006  L 282.216607 147.908891  L 282.372639 150.913821  L 282.466258 156.995014  L 282.497465 152.908272  L 282.684703 147.978348  L 282.871942 147.024798  L 282.934354 147.160908  L 283.027974 148.065138  L 283.121593 151.998551  L 283.152799 157.707156  L 283.215212 151.683963  L 283.402451 149.038543  L 283.49607 148.841647  L 283.558483 148.89268  L 283.683308 149.362664  L 283.870547 151.232433  L 283.995372 154.799177  L 284.057785 160.83553  L 284.088992 155.859011  L 284.27623 150.59888  L 284.557088 148.58605  L 284.806739 148.02206  L 284.993977 148.020738  L 285.181216 148.343249  L 285.399661 149.215963  L 285.618106 151.06273  L 285.774138 154.476911  L 285.836551 160.205064  L 285.898963 155.589739  L 286.117408 150.571879  L 286.429472 148.52269  L 286.741536 147.783102  L 286.959981 147.723632  L 287.14722 147.960456  L 287.365665 148.661851  L 287.584109 150.161127  L 287.740142 152.584096  L 287.833761 157.149586  L 287.864967 162.618929  L 287.92738 154.330517  L 288.145825 149.978701  L 288.426683 148.319314  L 288.613921 148.067189  L 288.70754 148.193596  L 288.832366 148.750181  L 288.957192 150.214394  L 289.050811 153.754489  L 289.082017 160.20754  L 289.14443 155.189085  L 289.394081 152.954257  L 289.643733 152.345232  L 289.830971 152.298074  L 290.018209 152.487221  L 290.267861 153.072128  L 290.548718 154.292599  L 290.79837 156.378217  L 290.954402 159.375045  L 291.016815 162.673843  L 291.048021 172.673281  L 291.110434 160.762384  L 291.328879 156.209895  L 291.640943 154.125727  L 292.01542 152.974305  L 292.421103 152.39728  L 292.79558 152.23276  L 293.138851 152.325072  L 293.513327 152.682562  L 293.887804 153.357372  L 294.262281 154.516805  L 294.574345 156.260017  L 294.79279 158.800606  L 294.917616 163.029658  L 294.948822 167.23015  L 295.011235 162.374749  L 295.22968 157.338056  L 295.541744 155.051824  L 295.947427 153.579129  L 296.415524 152.651587  L 296.88362 152.165975  L 297.320509 151.997305  L 297.726193 152.0607  L 298.131876 152.350208  L 298.537559 152.925153  L 298.912036 153.842851  L 299.255307 155.325252  L 299.504958 157.442244  L 299.66099 160.656379  L 299.754609 166.824198  L 299.785816 162.698076  L 299.973054 157.501108  L 300.285118 154.891118  L 300.690802 153.287393  L 301.127692 152.373319  L 301.533375 151.983018  L 301.845439 151.959235  L 302.126297 152.189165  L 302.407154 152.780178  L 302.656806 153.895461  L 302.844044 155.707116  L 302.96887 158.908788  L 303.031283 170.45308  L 303.062489 160.681573  L 303.249727 154.717303  L 304.497984 156.233856  L 305.465383 157.752726  L 306.214336 159.336311  L 306.776052 161.03685  L 307.181735 162.956424  L 307.462593 165.349314  L 307.618625 168.254036  L 307.681038 171.137674  L 307.712244 175.637857  L 307.774657 170.368888  L 307.993102 165.487609  L 308.305166 163.316458  L 308.710849 161.930025  L 309.210152 160.972277  L 309.803074 160.311371  L 310.489615 159.888745  L 311.269775 159.681318  L 312.112348 159.686942  L 313.017334 159.911975  L 313.92232 160.361134  L 314.764893 161.020477  L 315.513847 161.886829  L 316.137975 162.948332  L 316.637277 164.23226  L 317.011754 165.772116  L 317.292612 167.83882  L 317.479851 170.975868  L 317.57347 177.748633  L 317.635883 173.203509  L 317.854327 168.114575  L 318.197598 165.622319  L 318.634488 164.012777  L 319.196203 162.764228  L 319.882744 161.777339  L 320.694111 161.000701  L 321.630303 160.410734  L 322.691321 160.003465  L 323.845958 159.79609  L 325.031802 159.80338  L 326.186439 160.026254  L 327.247457 160.451836  L 328.183649 161.065635  L 328.96381 161.838722  L 329.619144 162.803357  L 330.149653 163.990502  L 330.555336 165.441422  L 330.867401 167.42909  L 331.054639 169.910921  L 331.148258 172.940681  L 331.210671 179.184015  L 331.241877 174.050255  L 331.429116 168.621046  L 331.74118 165.954537  L 332.17807 164.131617  L 332.739785 162.751591  L 333.426326 161.663494  L 334.237693 160.803448  L 335.142679 160.170325  L 336.110077 159.766864  L 337.04627 159.613366  L 337.888843 159.691168  L 338.637797 159.983446  L 339.261925 160.466919  L 339.792434 161.166835  L 340.229324 162.120315  L 340.572594 163.388947  L 340.853452 165.360255  L 341.04069 168.635342  L 341.103103 172.003634  L 341.13431 184.112848  L 341.196722 169.746147  L 341.415167 165.049871  L 341.758438 162.433051  L 342.25774 160.386412  L 342.913075 158.666248  L 343.56841 157.405016  L 344.34857 158.947702  L 344.941492 160.591909  L 345.378381 162.433052  L 345.690445 164.711817  L 345.877684 167.605733  L 345.971303 171.856221  L 346.00251 184.116184  L 346.064922 169.869437  L 346.283367 165.36025  L 346.595431 163.240556  L 347.001115 161.872223  L 347.500417 160.92261  L 348.093339 160.265439  L 348.77988 159.843967  L 349.56004 159.635666  L 350.43382 159.642383  L 351.370012 159.881049  L 352.306204 160.357474  L 353.148778 161.032619  L 353.897731 161.918152  L 354.52186 163.006441  L 355.021162 164.333888  L 355.395639 165.954537  L 355.676497 168.223419  L 355.832529 171.092331  L 355.894942 174.050255  L 355.926148 179.184015  L 355.988561 172.940768  L 356.207006 168.054011  L 356.550276 165.589975  L 356.987166 163.9905  L 357.548881 162.747683  L 358.235422 161.764774  L 359.046789 160.991327  L 359.982981 160.404189  L 361.043999 159.999611  L 362.198636 159.794878  L 363.38448 159.804799  L 364.539117 160.030334  L 365.600135 160.458639  L 366.536328 161.07533  L 367.316488 161.851585  L 367.971822 162.820139  L 368.502331 164.012777  L 368.908015 165.472642  L 369.220079 167.48036  L 369.407317 170.013465  L 369.500936 173.203509  L 369.563349 177.748633  L 369.594556 173.73498  L 369.781794 168.575762  L 370.093858 165.943897  L 370.530748 164.133374  L 371.092463 162.760276  L 371.779004 161.677556  L 372.590371 160.822918  L 373.495357 160.196141  L 374.431549 159.809808  L 375.367742 159.659482  L 376.210315 159.743665  L 376.928062 160.028422  L 377.55219 160.51381  L 378.082699 161.218295  L 378.519589 162.180785  L 378.86286 163.467377  L 379.143717 165.487604  L 379.299749 168.021008  L 379.393369 173.070059  L 379.424575 175.637857  L 379.455781 171.137674  L 379.64302 165.758535  L 379.955084 162.956424  L 380.42318 160.810312  L 381.047308 159.033435  L 381.858675 157.424089  L 382.85728 155.940277  L 383.887092 154.717303  L 384.011917 157.306131  L 384.07433 160.681573  L 384.105537 170.453054  L 384.167949 158.908788  L 384.386394 154.617318  L 384.698458 152.879276  L 385.041729 152.14907  L 385.353793 151.943053  L 385.634651 151.999013  L 385.977921 152.329051  L 386.352398 153.039128  L 386.726875 154.278589  L 387.038939 156.172603  L 387.257384 159.110393  L 387.351003 162.698074  L 387.38221 166.824187  L 387.444622 162.102637  L 387.663067 157.073877  L 387.975131 154.823364  L 388.380815 153.4006  L 388.848911 152.532149  L 389.317007 152.106176  L 389.753897 151.993317  L 390.15958 152.108546  L 390.565263 152.449801  L 390.970947 153.076218  L 391.37663 154.146214  L 391.719901 155.759854  L 391.969552 158.134172  L 392.094378 160.933136  L 392.187997 167.230155  L 392.219203 163.029658  L 392.406442 157.831244  L 392.718506 155.249457  L 393.124189 153.675414  L 393.561079 152.770522  L 393.997969 152.325072  L 394.372445 152.235432  L 394.715716 152.39728  L 395.058987 152.850991  L 395.371051 153.644795  L 395.651908 154.948131  L 395.870353 156.950427  L 396.026385 160.762386  L 396.088798 172.673281  L 396.120004 162.673844  L 396.307243 156.786594  L 396.619307 154.116959  L 396.993784 152.730919  L 397.305848 152.298074  L 397.493087 152.345232  L 397.680325 152.720048  L 397.867563 153.699449  L 398.023596 155.825393  L 398.054802 160.20754  L 398.086008 153.754489  L 398.273247 148.994691  L 398.491692 148.087821  L 398.616517 148.116704  L 398.772549 148.538725  L 398.990994 149.978701  L 399.147026 152.320298  L 399.240646 156.255431  L 399.271852 162.618927  L 399.334265 154.792437  L 399.55271 150.161127  L 399.833567 148.403515  L 400.114425 147.771333  L 400.301663 147.715036  L 400.488902 147.916919  L 400.707347 148.52269  L 400.956998 149.975943  L 401.144237 152.420381  L 401.237856 155.589738  L 401.300269 160.205065  L 401.331475 156.155833  L 401.518713 151.06273  L 401.799571 148.898882  L 402.080429 148.091281  L 402.267667 147.985702  L 402.423699 148.14885  L 402.610938 148.714884  L 402.829383 150.239227  L 402.985415 152.952781  L 403.047828 155.859011  L 403.079034 160.835528  L 403.141447 154.799177  L 403.359892 150.068273  L 403.609543 148.851131  L 403.703162 148.930507  L 403.827988 149.737172  L 403.921607 151.683963  L 403.98402 157.707156  L 404.015226 151.998551  L 404.171258 147.343682  L 404.264878 147.024798  L 404.296084 147.048858  L 404.389703 147.4392  L 404.545735 149.404541  L 404.639354 152.908272  L 404.670561 156.995014  L 404.732974 152.343979  L 404.920212 147.908891  L 405.169863 146.520581  L 405.294689 146.441739  L 405.325896 146.47202  L 405.450721 146.799321  L 405.63796 148.096192  L 405.793992 150.95013  L 405.856404 154.332963  L 405.887611 166.365484  L 405.950024 152.139698  L 406.168469 147.830429  L 406.41812 146.681919  L 406.511739 146.668587  L 406.542946 146.711244  L 406.667771 147.152543  L 406.823803 148.624598  L 406.948629 152.060922  L 407.011042 158.386269  L 407.042248 153.189965  L 407.229487 148.147562  L 407.354312 147.607799  L 407.385519 147.681166  L 407.479138 148.740409  L 407.541551 151.53016  L 407.572757 158.591297  L 407.63517 147.866424  L 407.759996 146.260756  L 407.791202 146.301082  L 407.884821 147.085152  L 408.009647 150.960136  L 408.040853 154.858625  L 408.103266 150.518568  L 408.290504 146.261524  L 408.477743 145.561995  L 408.571362 145.77649  L 408.727394 147.100631  L 408.85222 150.298415  L 408.883426 152.432934  L 408.914633 164.681448  L 408.977046 150.255887  L 409.164284 146.437109  L 409.351522 145.733093  L 409.445142 145.998302  L 409.569967 147.234816  L 409.663587 149.76662  L 409.725999 160.529204  L 409.757206 152.133982  L 409.944444 146.791106  L 409.975651 146.707885  L 410.006857 146.784925  L 410.06927 147.664413  L 410.131683 152.372257  L 410.162889 149.910304  L 410.287715 145.944354  L 410.318921 146.032813  L 410.41254 147.530659  L 410.474953 150.724692  L 410.50616 163.558271  L 410.568572 148.73224  L 410.755811 145.347215  L 410.818224 145.184661  L 410.880637 145.293692  L 411.005462 146.43143  L 411.099081 148.903761  L 411.161494 157.414166  L 411.192701 151.61705  L 411.379939 145.815489  L 411.504765 145.32368  L 411.535971 145.386627  L 411.62959 146.10146  L 411.72321 148.256515  L 411.785622 154.142284  L 411.848035 149.241971  L 412.004067 146.327955  L 412.06648 147.433364  L 412.128893 151.280024  L 412.160099 147.368479  L 412.222512 145.919058  L 412.284925 146.283628  L 412.378544 150.265094  L 412.409751 157.657216  L 412.472163 147.856655  L 412.659402 145.091765  L 412.721815 145.291079  L 412.815434 146.532178  L 412.909053 151.067053  L 412.94026 155.440767  L 412.971466 149.889481  L 413.158704 145.295433  L 413.189911 145.207995  L 413.221117 145.232252  L 413.314737 146.093323  L 413.408356 149.728268  L 413.439562 157.088508  L 413.501975 148.136984  L 413.595594 146.18281  L 413.626801 146.349318  L 413.689213 149.82136  L 413.72042 149.154509  L 413.814039 145.796471  L 413.845246 146.205596  L 413.907658 148.859708  L 413.938865 154.748338  L 414.001278 147.557526  L 414.15731 144.933932  L 414.219722 145.242804  L 414.313342 147.253366  L 414.375754 153.298009  L 414.438167 148.163784  L 414.594199 145.044435  L 414.625406 145.053403  L 414.687819 145.596657  L 414.781438 149.24485  L 414.812644 160.425502  L 414.875057 147.393488  L 414.93747 146.021069  L 414.968676 146.166127  L 414.999883 147.220421  L 415.031089 153.234395  L 415.093502 146.002372  L 415.124708 145.821859  L 415.187121 147.484908  L 415.249534 151.812077  L 415.28074 147.938716  L 415.405566 144.977525  L 415.436772 144.994314  L 415.530392 146.448762  L 415.624011 152.591599  L 415.655217 148.411812  L 415.811249 145.047449  L 415.873662 145.636434  L 415.936075 147.894458  L 415.967281 151.646852  L 416.029694 147.547935  L 416.092107 146.009429  L 416.123313 146.435395  L 416.15452 148.888183  L 416.216933 145.997418  L 416.248139 145.719045  L 416.279346 146.311121  L 416.341758 153.681487  L 416.372965 148.93994  L 416.49779 144.85475  L 416.528997 144.917982  L 416.622616 147.130511  L 416.685029 152.950858  L 416.716235 148.103696  L 416.841061 144.920211  L 416.872267 145.028152  L 416.93468 146.341367  L 416.997093 155.923418  L 417.028299 148.644135  L 417.090712 145.922762  L 417.121919 146.163901  L 417.153125 148.606127  L 417.215538 145.897613  L 417.246744 145.915152  L 417.309157 150.369525  L 417.37157 146.860436  L 417.465189 144.903501  L 417.496396 145.090898  L 417.558808 146.767577  L 417.621221 153.261815  L 417.652428 147.908145  L 417.777253 145.003882  L 417.80846 145.368925  L 417.870872 148.246836  L 417.902079 156.653177  L 417.964492 146.287093  L 417.995698 145.956817  L 418.058111 148.982969  L 418.089317 145.842764  L 418.120524 145.782009  L 418.182937 152.0732  L 418.214143 148.400753  L 418.307762 144.783334  L 418.338969 144.868625  L 418.401381 146.540258  L 418.463794 151.457678  L 418.495001 147.222564  L 418.58862 144.823869  L 418.619826 145.052657  L 418.682239 147.711378  L 418.713446 159.204454  L 418.775858 146.005282  L 418.807065 145.941172  L 418.838271 149.014136  L 418.900684 145.317678  L 418.963097 149.241911  L 419.02551 145.972963  L 419.087922 144.460253  L 419.150335 145.237877  L 419.212748 151.083533  L 419.275161 145.995683  L 419.337574 144.5218  L 419.399987 145.336205  L 419.431193 147.148455  L 419.462399 159.827471  L 419.524812 145.576093  L 419.556019 145.859853  L 419.587225 158.447033  L 419.649638 145.488616  L 419.712051 151.829359  L 419.743257 146.350058  L 419.80567 144.42885  L 419.868083 145.358746  L 419.899289 147.272639  L 419.930496 157.488466  L 419.992908 145.297954  L 420.055321 144.502321  L 420.086528 145.088051  L 420.117734 146.798883  L 420.14894 161.602154  L 420.211353 145.454968  L 420.273766 146.953124  L 420.304972 144.285967  L 420.367385 148.162398  L 420.492211 143.381145  L 420.554624 145.028781  L 420.58583 148.397692  L 420.648243 144.895064  L 420.710656 143.420311  L 420.741862 143.713696  L 420.804275 148.605255  L 420.866688 144.660407  L 420.897894 144.643297  L 420.929101 154.663147  L 420.960307 143.426874  L 420.991513 143.429002  L 421.053926 148.021006  L 421.085133 143.870287  L 421.147546 142.28407  L 421.178752 142.585244  L 421.272371 147.799685  L 421.303578 144.054062  L 421.36599 142.340037  L 421.397197 142.56702  L 421.45961 147.007455  L 421.522022 143.619672  L 421.553229 143.520432  L 421.553229 143.520432  " clip-path="url(#collocation_convergence-p0287b983b2)" fill="none" stroke="#17365d" stroke-width="1.22" stroke-linecap="square" />
+    <g clip-path="url(#collocation_convergence-p0287b983b2)">
+     <use xlink:href="#collocation_convergence-m8332632505" x="265.58359" y="143.520432" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="281.186795" y="152.139698" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="296.790001" y="152.235715" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="312.393206" y="159.73346" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="327.996411" y="160.920254" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="343.599616" y="157.458585" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="359.202821" y="160.874592" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="374.806026" y="159.721292" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="390.409231" y="152.289323" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+     <use xlink:href="#collocation_convergence-m8332632505" x="406.012437" y="150.076122" fill="#ffffff" stroke="#17365d" stroke-width="0.85" />
+    </g>
+   </g>
+   <g id="collocation_convergence-patch_9">
+    <path d="M 257.750781 214.405  L 257.750781 109.298333  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="collocation_convergence-patch_10">
+    <path d="M 257.750781 214.405  L 429.386038 214.405  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="collocation_convergence-pbf190e9293">
+   <rect x="39.928281" y="40.785" width="171.635257" height="173.62" />
+  </clipPath>
+  <clipPath id="collocation_convergence-p039bb05084">
+   <rect x="257.750781" y="40.785" width="171.635257" height="52.553333" />
+  </clipPath>
+  <clipPath id="collocation_convergence-p0287b983b2">
+   <rect x="257.750781" y="109.298333" width="171.635257" height="105.106667" />
+  </clipPath>
+ </defs>
+</svg>
